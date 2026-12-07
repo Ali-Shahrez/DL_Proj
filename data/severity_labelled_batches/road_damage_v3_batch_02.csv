@@ -1,0 +1,151 @@
+rel,path,cls,severity,confidence,criteria_met,cue
+Validation/Pothole/Pothole_1521.jpg,Training/Pothole/Pothole_1521.jpg,pothole,Low,high,none,Isolated oval gravel patch has a feathered lower edge and no visible wall.
+Validation/Pothole/Pothole_1536.jpg,Training/Pothole/Pothole_1536.jpg,pothole,Low,medium,none,Oblique elongated scrape exposes pale aggregate beneath a ragged but unshadowed boundary.
+Validation/Pothole/Pothole_1548.jpg,Training/Pothole/Pothole_1548.jpg,pothole,Low,low,none,Diffuse brown erosion beside fine cracks has no clearly defined hole wall or detached surrounding slabs.
+Validation/Pothole/Pothole_1553.jpg,Validation/Pothole/Pothole_1553.jpg,pothole,Low,high,none,Rounded pale granular patch blends into the gray pavement without a distinct drop.
+Validation/Pothole/Pothole_1555.jpg,Training/Pothole/Pothole_1555.jpg,pothole,Low,high,none,Pinkish worn strip has embedded stones and a gradual transition into intact surfacing.
+Validation/Pothole/Pothole_1566.jpg,Training/Pothole/Pothole_1566.jpg,pothole,Low,high,none,Broad pale abrasion below a curved upper boundary shows no distinct recess.
+Validation/Pothole/Pothole_1584.jpg,Training/Pothole/Pothole_1584.jpg,pothole,Low,medium,none,Coarse angular gravel occupies a single eroded patch without an evident steep wall.
+Validation/Pothole/Pothole_1587.jpg,Training/Pothole/Pothole_1587.jpg,pothole,Low,high,none,Faded yellow marking lies above a roughly circular shallow-looking aggregate exposure.
+Validation/Pothole/Pothole_1591.jpg,Training/Pothole/Pothole_1591.jpg,pothole,Low,medium,none,Jagged diagonal scar contains loose grit but no discernible step through layers.
+Validation/Pothole/Pothole_1623.jpg,Training/Pothole/Pothole_1623.jpg,pothole,Low,high,none,Single triangular beige patch has a smooth interior and indistinct depth.
+Validation/Pothole/Pothole_1653.jpg,Training/Pothole/Pothole_1653.jpg,pothole,Low,high,none,Flat pale rectangular abrasion intersects dark linear shadows without a visible pavement drop.
+Validation/Pothole/Pothole_1666.jpg,Training/Pothole/Pothole_1666.jpg,pothole,Low,medium,none,Brown oval depression beside a twig has cracked edges but no definite steep wall.
+Validation/Pothole/Pothole_1668.jpg,Training/Pothole/Pothole_1668.jpg,pothole,Low,low,none,"Polygonal pieces remain around a central worn spot, but detachment beyond its rim is unclear."
+Validation/Pothole/Pothole_1670.jpg,Training/Pothole/Pothole_1670.jpg,pothole,High,high,P3,"Two separate brown eroded cavities lie along the diagonal road track, divided by remaining pavement."
+Validation/Pothole/Pothole_1673.jpg,Training/Pothole/Pothole_1673.jpg,pothole,Low,high,none,One oblique tan scar between dark tire tracks has gently blending margins.
+Validation/Pothole/Pothole_1719.jpg,Training/Pothole/Pothole_1719.jpg,pothole,Low,low,none,Rounded gravel exposure has a narrow side lobe but a merged second cavity is not clear.
+Validation/Pothole/Pothole_1731.jpg,Training/Pothole/Pothole_1731.jpg,pothole,Low,medium,none,Tapered leaf-shaped hole beside a linear shadow shows gravel without an obvious vertical face.
+Validation/Pothole/Pothole_1738.jpg,Training/Pothole/Pothole_1738.jpg,pothole,Low,low,none,Faint elongated abrasion near the upper edge lacks a clearly visible cavity boundary.
+Validation/Pothole/Pothole_1739.jpg,Training/Pothole/Pothole_1739.jpg,pothole,Low,high,none,Flat angular gravel patch beside a straw fragment has no definite layer step.
+Validation/Pothole/Pothole_1751.jpg,Training/Pothole/Pothole_1751.jpg,pothole,Low,high,none,Rust-colored streak of worn surfacing shows scattered grit and no steep edge.
+Validation/Pothole/Pothole_1757.jpg,Training/Pothole/Pothole_1757.jpg,pothole,High,high,P3,"Two bulbous aggregate-filled holes are connected by a narrow neck, visibly forming merged cavities."
+Validation/Pothole/Pothole_1763.jpg,Training/Pothole/Pothole_1763.jpg,pothole,Low,low,none,"Uniform dusty pitted surface lacks a distinct pothole outline, suggesting a possible class mismatch."
+Validation/Pothole/Pothole_1772.jpg,Training/Pothole/Pothole_1772.jpg,pothole,Low,low,none,"Tan patch retains polygonal surface pieces near its broken upper lip, but external detachment and depth are uncertain."
+Validation/Pothole/Pothole_1788.jpg,Training/Pothole/Pothole_1788.jpg,pothole,Low,low,none,"Long dark crack borders an eroded strip without a clearly defined hole, suggesting a class mismatch."
+Validation/Pothole/Pothole_1789.jpg,Training/Pothole/Pothole_1789.jpg,pothole,Low,low,none,"Horizontal seam above a narrow gravel strip resembles an open crack more than a defined pothole, with no certain layer drop."
+Validation/Pothole/Pothole_1790.jpg,Training/Pothole/Pothole_1790.jpg,pothole,High,high,P3,Two separate pale worn holes are divided by a darker intact strip of pavement.
+Validation/Pothole/Pothole_1793.jpg,Training/Pothole/Pothole_1793.jpg,pothole,Low,medium,none,Single rounded sandy depression has a scalloped dark margin but no unambiguous wall.
+Validation/Pothole/Pothole_1798.jpg,Training/Pothole/Pothole_1798.jpg,pothole,Low,high,none,"Diffuse ochre aggregate exposure has a worn, poorly bounded edge rather than a steep rim."
+Validation/Pothole/Pothole_1819.jpg,Training/Pothole/Pothole_1819.jpg,pothole,Low,low,none,Circular gritty patch beside rough surfacing and a green scrap lacks definite external pavement detachment.
+Validation/Pothole/Pothole_1827.jpg,Training/Pothole/Pothole_1827.jpg,pothole,Low,low,none,"Interlocking cracked plates surround a worn center, but a distinct pothole or detached slabs are unclear."
+Validation/Pothole/Pothole_1831.jpg,Training/Pothole/Pothole_1831.jpg,pothole,High,high,P2,"A cluster of sizable angular pavement pieces lies beside the sandy cavity, indicating breakup beyond ordinary grit."
+Validation/Pothole/Pothole_1859.jpg,Training/Pothole/Pothole_1859.jpg,pothole,Low,low,none,"Dark worn depression sits among polygonal cracks, with no clear detached zone or steep face."
+Validation/Pothole/Pothole_1863.jpg,Training/Pothole/Pothole_1863.jpg,pothole,High,high,P1,A pronounced dark ledge beneath the intact asphalt tongue shows a visible step down into the exposed base.
+Validation/Pothole/Pothole_1884.jpg,Training/Pothole/Pothole_1884.jpg,pothole,Low,high,none,Compact angular gravel-filled cavity has a ragged perimeter without obvious deep shadow.
+Validation/Pothole/Pothole_1892.jpg,Training/Pothole/Pothole_1892.jpg,pothole,Low,high,none,Small oval aggregate exposure has a softly defined lower margin and no discernible vertical wall.
+Validation/Pothole/Pothole_1913.jpg,Training/Pothole/Pothole_1913.jpg,pothole,High,high,P1,The gravel-filled opening has a strongly shadowed upper interior beneath a distinct pavement lip.
+Validation/Pothole/Pothole_1918.jpg,Validation/Pothole/Pothole_1918.jpg,pothole,High,high,P3,Two neighboring round stone-filled cavities have separately identifiable rims.
+Validation/Pothole/Pothole_1925.jpg,Validation/Pothole/Pothole_1925.jpg,pothole,Low,high,none,Isolated tiny-looking oval exposure contains pale stones but no visible step or secondary hole.
+Validation/Pothole/Pothole_1942.jpg,Training/Pothole/Pothole_1942.jpg,pothole,Low,medium,none,Rounded white aggregate patch is encircled by fine cracks without clear breakup outside the rim.
+Validation/Pothole/Pothole_1946.jpg,Testing/Pothole/Pothole_1946.jpg,pothole,Low,medium,none,Narrow gravel spot amid a fine crack network shows no detached pavement zone or steep edge.
+Validation/Pothole/Pothole_1952.jpg,Validation/Pothole/Pothole_1952.jpg,pothole,High,high,P3,Two discrete pale aggregate-filled openings sit diagonally apart on otherwise gray pavement.
+Validation/Pothole/Pothole_1954.jpg,Training/Pothole/Pothole_1954.jpg,pothole,Low,high,none,Single roughly circular cluster of pale stones has no obvious recessed wall.
+Validation/Pothole/Pothole_1978.jpg,Testing/Pothole/Pothole_1978.jpg,pothole,Low,low,none,Tan eroded area beside a dark polygonal network lacks definite detached surrounding pieces or a clear step.
+Validation/Pothole/Pothole_1982.jpg,Validation/Pothole/Pothole_1982.jpg,pothole,Low,high,none,Slender pale horizontal abrasion with scattered nearby specks has no defined cavity wall.
+Validation/Pothole/Pothole_1989.jpg,Training/Pothole/Pothole_1989.jpg,pothole,Low,medium,none,Oblique strip of pitted rough pavement contains scattered dark pits but no distinct separate holes.
+Validation/Pothole/Pothole_1996.jpg,Training/Pothole/Pothole_1996.jpg,pothole,Low,medium,none,Broad pale exposed base has a curved sharp border but little visible interior shadow.
+Validation/Pothole/Potholes_1006.jpg,Validation/Pothole/Potholes_1006.jpg,pothole,Low,medium,none,Pear-shaped dusty hole with twigs has an uneven rim and surrounding hairlines without clear depth.
+Validation/Pothole/Potholes_103.jpg,Training/Pothole/Potholes_103.jpg,pothole,Low,high,none,Dark roughened oval on gray pavement appears worn rather than bounded by a steep face.
+Validation/Pothole/Potholes_1033.jpg,Testing/Pothole/Potholes_1033.jpg,pothole,High,high,P1,A dark recessed band along the upper edge of the gravel depression visibly undercuts the intact surface.
+Validation/Pothole/Potholes_1041.jpg,Validation/Pothole/Potholes_1041.jpg,pothole,High,high,P1,The compact dark cavity has a sharply shadowed upper interior indicating a steep lip.
+Validation/Pothole/Potholes_1051.jpg,Training/Pothole/Potholes_1051.jpg,pothole,Low,medium,none,Single oval gritty depression on pale road has a ragged right edge but no convincing layer step.
+Validation/Pothole/Potholes_1072.jpg,Testing/Pothole/Potholes_1072.jpg,pothole,High,high,P3,Several discrete eroded depressions form a diagonal chain separated by residual surfacing.
+Validation/Pothole/Potholes_1074.jpg,Validation/Pothole/Potholes_1074.jpg,pothole,High,high,P3,Two adjacent rounded holes have individually visible boundaries across the dusty road.
+Validation/Pothole/Potholes_109.jpg,Training/Pothole/Potholes_109.jpg,pothole,Low,low,none,Distant irregular resurfaced roadway has indistinct depressions without a reliably identifiable cavity.
+Validation/Pothole/Potholes_1094.jpg,Testing/Pothole/Potholes_1094.jpg,pothole,High,high,P1,The oval hole has a visibly steep serrated back wall above its pale floor.
+Validation/Pothole/Potholes_1097.jpg,Validation/Pothole/Potholes_1097.jpg,pothole,High,high,P3,A rounded upper-left hole and a longer central cavity remain visibly separate.
+Validation/Pothole/Potholes_11.jpg,Training/Pothole/Potholes_11.jpg,pothole,Low,low,none,Circular rough gray patch has a worn outline but little evidence of an actual open hole.
+Validation/Pothole/Potholes_111.jpg,Testing/Pothole/Potholes_111.jpg,pothole,Low,low,none,Muted brown irregular wear marks lack clear cavity rims or a visible step.
+Validation/Pothole/Potholes_1127.jpg,Validation/Pothole/Potholes_1127.jpg,pothole,Low,high,none,Narrow diagonal gravelly streak merges into intact pavement without a steep boundary.
+Validation/Pothole/Potholes_1144.jpg,Training/Pothole/Potholes_1144.jpg,pothole,Low,low,none,"Road edge exposes coarse stones and brick fragments, but a distinct pothole and detached pavement slabs are unclear."
+Validation/Pothole/Potholes_1153.jpg,Validation/Pothole/Potholes_1153.jpg,pothole,Low,medium,none,Jagged diagonal tan scar has scattered fragments and a chipped tip without definite depth.
+Validation/Pothole/Potholes_1215.jpg,Testing/Pothole/Potholes_1215.jpg,pothole,Low,high,none,Thin wedge-shaped surface loss has a pointed lower edge and no visible wall.
+Validation/Pothole/Potholes_122.jpg,Training/Pothole/Potholes_122.jpg,pothole,Low,low,none,"Shallow central wear is bordered by polygonal cracking, but external pavement detachment is not evident."
+Validation/Pothole/Potholes_1228.jpg,Validation/Pothole/Potholes_1228.jpg,pothole,Low,medium,none,A sinuous tan strip crosses the gray surface with an irregular rim but no clear separate cavities.
+Validation/Pothole/Potholes_1229.jpg,Training/Pothole/Potholes_1229.jpg,pothole,Low,low,none,"Elongated brown scar has shadowed chips at its lower rim, but a steep wall cannot be established."
+Validation/Pothole/Potholes_1237.jpg,Testing/Pothole/Potholes_1237.jpg,pothole,Low,low,none,"Angular fragments line the narrow exposed strip, with no certain detached slabs beyond its boundary."
+Validation/Pothole/Potholes_1241.jpg,Validation/Pothole/Potholes_1241.jpg,pothole,Low,high,none,Compact reddish gravel patch has a feathered right edge and lacks a visible layer drop.
+Validation/Pothole/Potholes_1244.jpg,Training/Pothole/Potholes_1244.jpg,pothole,Low,medium,none,Tapered triangular strip of exposed stones has a broken outline without distinct merged holes.
+Validation/Pothole/Potholes_1249.jpg,Testing/Pothole/Potholes_1249.jpg,pothole,Low,medium,none,Horizontal band of pinkish gravel has dark rim notches but no clear continuous vertical face.
+Validation/Pothole/Potholes_1252.jpg,Validation/Pothole/Potholes_1252.jpg,pothole,Low,low,none,"Curving exposed strip contains embedded stones and cracks at the edge, with external breakup uncertain."
+Validation/Pothole/Potholes_1256.jpg,Training/Pothole/Potholes_1256.jpg,pothole,Low,high,none,"Diagonal granular scar has loose small stones scattered immediately alongside its rim, not a detached pavement zone."
+Validation/Pothole/Potholes_1293.jpg,Testing/Pothole/Potholes_1293.jpg,pothole,Low,medium,none,Single broad tan pocket with angular embedded stones has a curved unshadowed lower margin.
+Validation/Pothole/Potholes_13.jpg,Validation/Pothole/Potholes_13.jpg,pothole,Low,low,none,Low-contrast dark worn patch on coarse pavement has no clearly defined hole wall.
+Validation/Pothole/Potholes_1304.jpg,Training/Pothole/Potholes_1304.jpg,pothole,Low,medium,none,Tan elongated erosion contains flat stones but no clearly detached asphalt slabs or steep edge.
+Validation/Pothole/Potholes_1308.jpg,Testing/Pothole/Potholes_1308.jpg,pothole,Low,high,none,Pale rectangular worn patch with a diffuse left boundary lacks a visible interior drop.
+Validation/Pothole/Potholes_1336.jpg,Validation/Pothole/Potholes_1336.jpg,pothole,Low,medium,none,Wide dusty exposure has a scalloped lower edge and sparse stones without a definite steep face.
+Validation/Pothole/Potholes_1342.jpg,Training/Pothole/Potholes_1342.jpg,pothole,Low,medium,none,Ragged tan strip has clustered angular gravel at the lower edge without clear breakup beyond it.
+Validation/Pothole/Potholes_1352.jpg,Training/Pothole/Potholes_1352.jpg,pothole,Low,medium,none,Tapered triangular cavity contains scattered stones and a dark chipped side but no clear layer step.
+Validation/Pothole/Potholes_139.jpg,Validation/Pothole/Potholes_139.jpg,pothole,Low,low,none,Circular ring-like impression in dusty pavement has an indistinct floor and uncertain hole boundary.
+Validation/Pothole/Potholes_141.jpg,Training/Pothole/Potholes_141.jpg,pothole,Low,low,none,Uneven dusty textured surface shows shallow-looking wear without a distinct pothole outline.
+Validation/Pothole/Potholes_1430.jpg,Testing/Pothole/Potholes_1430.jpg,pothole,Low,high,none,Long pale eroded track curves beside intact gray surfacing without a sharply recessed wall.
+Validation/Pothole/Potholes_1431.jpg,Validation/Pothole/Potholes_1431.jpg,pothole,Low,high,none,Straight elongated strip of coarse pale aggregate has gradual side transitions.
+Validation/Pothole/Potholes_1433.jpg,Training/Pothole/Potholes_1433.jpg,pothole,Low,high,none,Narrow vertical scar with scattered dark grains fades into the surrounding pavement.
+Validation/Pothole/Potholes_1439.jpg,Testing/Pothole/Potholes_1439.jpg,pothole,Low,high,none,Rectangular worn lane strip contains mixed grit beside faded yellow paint without a distinct depth step.
+Validation/Pothole/Potholes_1447.jpg,Validation/Pothole/Potholes_1447.jpg,pothole,Low,high,none,Flat beige rectangular abrasion has a soft lower edge and no steep interior wall.
+Validation/Pothole/Potholes_145.jpg,Training/Pothole/Potholes_145.jpg,pothole,Low,low,none,Blurred mottled gray road texture lacks a reliably identifiable hole boundary.
+Validation/Pothole/Potholes_1460.jpg,Testing/Pothole/Potholes_1460.jpg,pothole,Low,medium,none,Rectangular tan exposure has a straight upper lip and scattered gravel but no clear vertical face.
+Validation/Pothole/Potholes_1468.jpg,Validation/Pothole/Potholes_1468.jpg,pothole,Low,medium,none,Narrow rectangular cut below hairline cracks shows coarse aggregate without a definite step down.
+Validation/Pothole/Potholes_1482.jpg,Training/Pothole/Potholes_1482.jpg,pothole,Low,low,none,"Gravelly shoulder beside intact pavement lacks a discrete pothole, suggesting a class mismatch."
+Validation/Pothole/Potholes_154.jpg,Testing/Pothole/Potholes_154.jpg,pothole,Low,low,none,"Brown rough ground with sparse debris has no clear asphalt hole boundary, suggesting a class mismatch."
+Validation/Pothole/Potholes_171.jpg,Validation/Pothole/Potholes_171.jpg,pothole,Low,low,none,Dusty uneven surface beneath a faint horizontal edge lacks clear steep walls or discrete holes.
+Validation/Pothole/Potholes_189.jpg,Training/Pothole/Potholes_189.jpg,pothole,Low,low,none,Scattered pebbles cover reddish ground with no well-defined pothole rim.
+Validation/Pothole/Potholes_203.jpg,Training/Pothole/Potholes_203.jpg,pothole,Low,medium,none,Dark gravelly erosion below a curved pale margin has no definite shadowed interior wall.
+Validation/Pothole/Potholes_236.jpg,Training/Pothole/Potholes_236.jpg,pothole,Low,low,none,Two discolored round marks are visible but neither has a clearly identifiable cavity.
+Validation/Pothole/Potholes_29.jpg,Testing/Pothole/Potholes_29.jpg,pothole,Low,low,none,Gray pitted depression under mottled external shade has uncertain interior depth.
+Validation/Pothole/Potholes_295.jpg,Validation/Pothole/Potholes_295.jpg,pothole,Low,medium,none,Single broad brown depression has a curving upper boundary and fine gravel without a distinct layer step.
+Validation/Pothole/Potholes_321.jpg,Training/Pothole/Potholes_321.jpg,pothole,Low,low,none,"Narrow tapered exposure has a dark upper notch, but a steep interior face is not certain."
+Validation/Pothole/Potholes_33.jpg,Testing/Pothole/Potholes_33.jpg,pothole,Low,low,none,Irregular rough gray surface has several worn contours without clearly separate cavities.
+Validation/Pothole/Potholes_34.jpg,Validation/Pothole/Potholes_34.jpg,pothole,Low,low,none,Rounded gray impression amid rough pavement lacks an unambiguous open hole or steep lip.
+Validation/Pothole/Potholes_365.jpg,Training/Pothole/Potholes_365.jpg,pothole,Low,high,none,Diffuse pinkish worn area shows exposed texture and gradual color transitions rather than a defined wall.
+Validation/Pothole/Potholes_376.jpg,Testing/Pothole/Potholes_376.jpg,pothole,Low,medium,none,Oval coarse aggregate patch has a dark right border but no definite vertical face.
+Validation/Pothole/Potholes_377.jpg,Validation/Pothole/Potholes_377.jpg,pothole,Low,high,none,Single dusty circular patch contains faint stone outlines and a smooth transition at its rim.
+Validation/Pothole/Potholes_392.jpg,Training/Pothole/Potholes_392.jpg,pothole,Low,low,none,"Gravel-filled center has angular fragments along its dark rim, but detached pavement beyond it is unclear."
+Validation/Pothole/Potholes_413.jpg,Testing/Pothole/Potholes_413.jpg,pothole,Low,medium,none,Flattened oval of exposed reddish aggregate has a dark lower outline without certain depth.
+Validation/Pothole/Potholes_419.jpg,Validation/Pothole/Potholes_419.jpg,pothole,Low,low,none,"Two brown worn lobes adjoin a thin crack, but distinct holes cannot be confidently separated."
+Validation/Pothole/Potholes_425.jpg,Training/Pothole/Potholes_425.jpg,pothole,Low,medium,none,Rounded tan depression with dark scalloped border and sparse stones has no clear steep wall.
+Validation/Pothole/Potholes_434.jpg,Testing/Pothole/Potholes_434.jpg,pothole,Low,low,none,Brown patch among cracked polygonal surfacing has no clearly detached surrounding zone.
+Validation/Pothole/Potholes_437.jpg,Validation/Pothole/Potholes_437.jpg,pothole,Low,medium,none,Irregular pinkish-brown exposed patch contains light flecks and a jagged edge without definite depth.
+Validation/Pothole/Potholes_44.jpg,Validation/Pothole/Potholes_44.jpg,pothole,Low,low,none,"Faint dark scuff on granular gray pavement has no clear cavity outline, suggesting possible mismatch."
+Validation/Pothole/Potholes_440.jpg,Testing/Pothole/Potholes_440.jpg,pothole,Low,medium,none,One angular dusty hole has a dark curved perimeter but no discernible vertical face.
+Validation/Pothole/Potholes_450.jpg,Validation/Pothole/Potholes_450.jpg,pothole,Low,high,none,Reddish shallow-looking depression with a small gravel cluster lacks a distinct sharp rim.
+Validation/Pothole/Potholes_471.jpg,Training/Pothole/Potholes_471.jpg,pothole,Low,medium,none,Broad gray gravel-filled hole is fringed by hairline cracks without definite detached external pavement.
+Validation/Pothole/Potholes_473.jpg,Testing/Pothole/Potholes_473.jpg,pothole,High,high,P3,Two pale irregular cavities at opposite ends of the frame have separate outlines and intervening asphalt.
+Validation/Pothole/Potholes_504.jpg,Validation/Pothole/Potholes_504.jpg,pothole,Low,medium,none,Single tan gravelly opening beneath cracked asphalt has a jagged upper edge but no certain steep wall.
+Validation/Pothole/Potholes_552.jpg,Training/Pothole/Potholes_552.jpg,pothole,Low,low,none,Mottled pale pitting blends into coarse gray surface without a recognizable distinct cavity.
+Validation/Pothole/Potholes_557.jpg,Testing/Pothole/Potholes_557.jpg,pothole,Low,medium,none,Irregular granular depression has a rough sloping-looking margin and no clearly shadowed face.
+Validation/Pothole/Potholes_561.jpg,Validation/Pothole/Potholes_561.jpg,pothole,High,high,P1,A distinct dark recessed face on the left side of the coarse pale floor shows a visible drop.
+Validation/Pothole/Potholes_562.jpg,Training/Pothole/Potholes_562.jpg,pothole,Low,low,none,Rough gray surface has scattered depressions but their boundaries and separation are indistinct.
+Validation/Pothole/Potholes_574.jpg,Testing/Pothole/Potholes_574.jpg,pothole,Low,low,none,"Pale granular wear contains many shallow-looking pits, not clearly separate potholes."
+Validation/Pothole/Potholes_593.jpg,Validation/Pothole/Potholes_593.jpg,pothole,Low,low,none,A twig crosses mottled rough pavement with no sharply bounded hole visible.
+Validation/Pothole/Potholes_596.jpg,Training/Pothole/Potholes_596.jpg,pothole,Low,low,none,Small straw fragments rest over a diffuse dusty patch without a distinct recessed edge.
+Validation/Pothole/Potholes_603.jpg,Testing/Pothole/Potholes_603.jpg,pothole,Low,low,none,Vertical darker wear streaks and scattered stones lack a clearly defined cavity.
+Validation/Pothole/Potholes_610.jpg,Validation/Pothole/Potholes_610.jpg,pothole,Low,low,none,A pale pebble sits above a granular scuff whose boundaries do not establish a pothole.
+Validation/Pothole/Potholes_662.jpg,Training/Pothole/Potholes_662.jpg,pothole,Low,low,none,Diffuse dusty patches with dark rough specks do not show clearly separate cavities or steep faces.
+Validation/Pothole/Potholes_666.jpg,Testing/Pothole/Potholes_666.jpg,pothole,Low,medium,none,Horizontal brown scrape has layered-looking texture but no distinct visible drop at its margin.
+Validation/Pothole/Potholes_668.jpg,Validation/Pothole/Potholes_668.jpg,pothole,Low,high,none,Single oval dusty exposure with a rough center and faded boundary shows no steep wall.
+Validation/Pothole/Potholes_670.jpg,Training/Pothole/Potholes_670.jpg,pothole,High,high,P3,"Two distinct dark worn cavities, one above the other, are separated by a pale intact strip."
+Validation/Pothole/Potholes_717.jpg,Testing/Pothole/Potholes_717.jpg,pothole,Low,medium,none,Broad coarse exposed base contains many stones without clearly detached pavement slabs or separate rims.
+Validation/Pothole/Potholes_722.jpg,Validation/Pothole/Potholes_722.jpg,pothole,Low,low,none,Reddish oblique roughened strip has a diffuse edge and no clear interior wall.
+Validation/Pothole/Potholes_723.jpg,Training/Pothole/Potholes_723.jpg,pothole,Low,medium,none,Compact jagged gravel patch with nearby fine cracks lacks evidence of a steep drop.
+Validation/Pothole/Potholes_737.jpg,Testing/Pothole/Potholes_737.jpg,pothole,High,high,P1,The broad pale cavity has a pronounced dark upper lip with a visible step to its exposed floor.
+Validation/Pothole/Potholes_746.jpg,Validation/Pothole/Potholes_746.jpg,pothole,High,high,P2+P3,"Separate gravel-filled cavities are divided by fractured, partly detached asphalt plates extending around their rims."
+Validation/Pothole/Potholes_747.jpg,Training/Pothole/Potholes_747.jpg,pothole,High,high,P1,A dark sharply defined rear wall borders the coarse floor of the single lobed hole.
+Validation/Pothole/Potholes_775.jpg,Testing/Pothole/Potholes_775.jpg,pothole,Low,medium,none,Oval tan depression with scattered stones has a ragged back edge but no clearly steep face.
+Validation/Pothole/Potholes_779.jpg,Validation/Pothole/Potholes_779.jpg,pothole,High,high,P3,Two elongated gravelly cavities lie apart across a band of intact gray road.
+Validation/Pothole/Potholes_786.jpg,Training/Pothole/Potholes_786.jpg,pothole,Low,medium,none,Small triangular tan opening has a dark chipped upper border without definite vertical depth.
+Validation/Pothole/Potholes_843.jpg,Testing/Pothole/Potholes_843.jpg,pothole,High,high,P1,A pronounced dark ledge at the rear of the stony cavity shows a step below intact pavement.
+Validation/Pothole/Potholes_86.jpg,Validation/Pothole/Potholes_86.jpg,pothole,Low,low,none,Gray scuffed streak with faint pitting lacks an identifiable steep rim or distinct hole outline.
+Validation/Pothole/Potholes_934.jpg,Training/Pothole/Potholes_934.jpg,pothole,High,high,P1,The irregular pale cavity shows a dark recessed left interior face distinct from the long external shadow.
+Validation/Pothole/Potholes_951.jpg,Training/Pothole/Potholes_951.jpg,pothole,High,high,P3,Several shallow-looking but individually bounded worn cavities are separated by surviving pavement strips.
+Validation/Pothole/Potholes_96.jpg,Validation/Pothole/Potholes_96.jpg,pothole,Low,low,none,Dark horizontal roughened streak fades into gray pavement with no clearly defined hole wall.
+Validation/Pothole/Potholes_967.jpg,Training/Pothole/Potholes_967.jpg,pothole,Low,low,none,"Elongated two-lobed erosion has a dark upper edge, but separate merged cavities or a steep face are uncertain."
+Validation/Pothole/Potholes_969.jpg,Testing/Pothole/Potholes_969.jpg,pothole,Low,medium,none,Long continuous stony scar has an uneven outline without clearly separate holes or detached slabs outside it.
+Validation/Pothole/Potholes_976.jpg,Validation/Pothole/Potholes_976.jpg,pothole,High,high,P3,A broad stony cavity and a narrower upper-right opening have separate visible boundaries.
+Validation/Pothole/Potholes_98.jpg,Training/Pothole/Potholes_98.jpg,pothole,Low,low,none,Diffuse dark rough patch beside a loose pebble lacks a clear pothole perimeter.
+Validation/Pothole/Potholes_981.jpg,Testing/Pothole/Potholes_981.jpg,pothole,Low,low,none,"Diagonal exposed strip has a dark broken upper margin, but a visible layer step is uncertain."
+Training/Cracks/Crack_1.jpg,Validation/Cracks/Crack_1.jpg,crack,Low,high,none,Fine pale polygonal cracks intersect on flat gray pavement without open voids or offsets.
+Training/Cracks/Crack_10.jpg,Training/Cracks/Crack_10.jpg,crack,Low,high,none,Thin transverse and vertical hairlines form rectangular cells around faded brown marks without visible depth.
+Training/Cracks/Crack_1000.jpg,Testing/Cracks/Crack_1000.jpg,crack,Low,high,none,Dark branching crack network crosses a textured roadway strip without a clearly recessed gap or displaced slab.
+Training/Cracks/Crack_1001.jpg,Validation/Cracks/Crack_1001.jpg,crack,Low,high,none,Closely spaced diagonal hairlines form small polygons on coarse pavement without visible steps or pothole progression.

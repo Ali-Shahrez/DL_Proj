@@ -1,0 +1,151 @@
+rel,path,cls,severity,confidence,criteria_met,cue
+Training/Cracks/Crack_1720.jpg,Testing/Cracks/Crack_1720.jpg,crack,Low,low,none,Horizontal seam has intermittent dark notches and sunlit edges but no definite recessed interior.
+Training/Cracks/Crack_1721.jpg,Validation/Cracks/Crack_1721.jpg,crack,Low,low,none,A curved transverse fissure crosses a large shadow into a pale seam without a distinguishable step.
+Training/Cracks/Crack_1722.jpg,Training/Cracks/Crack_1722.jpg,crack,Low,low,none,The pale wavy seam enters blue shade where its depth cannot be established.
+Training/Cracks/Crack_1724.jpg,Testing/Cracks/Crack_1724.jpg,crack,Low,high,none,Fine branching transverse lines on shaded asphalt show no cavity or offset.
+Training/Cracks/Crack_1725.jpg,Validation/Cracks/Crack_1725.jpg,crack,Low,high,none,A vertical hairline joins a jagged diagonal surface crack without visible relief.
+Training/Cracks/Crack_1726.jpg,Training/Cracks/Crack_1726.jpg,crack,Low,low,none,A longitudinal irregular seam crosses bands of tree shade obscuring any gap.
+Training/Cracks/Crack_1727.jpg,Testing/Cracks/Crack_1727.jpg,crack,Low,low,none,The upright fissure has a pale broken bend near the top but shadows prevent confirming depth.
+Training/Cracks/Crack_1728.jpg,Validation/Cracks/Crack_1728.jpg,crack,High,high,C1,The transverse fissure reveals a dark recessed channel beneath its sharply lit upper edge toward the right.
+Training/Cracks/Crack_1729.jpg,Training/Cracks/Crack_1729.jpg,crack,Low,low,none,The downward curving serrated seam has dark edge notches whose depth is ambiguous.
+Training/Cracks/Crack_1730.jpg,Testing/Cracks/Crack_1730.jpg,crack,Low,high,none,A pale zigzag seam appears surface-filled with no exposed cavity.
+Training/Cracks/Crack_1732.jpg,Validation/Cracks/Crack_1732.jpg,crack,Low,high,none,A slender peaked transverse fissure passes beneath diagonal shade without visible displacement.
+Training/Cracks/Crack_1733.jpg,Training/Cracks/Crack_1733.jpg,crack,Low,low,none,A sinuous horizontal crack thickens under blue shade but its interior is indistinct.
+Training/Cracks/Crack_1734.jpg,Testing/Cracks/Crack_1734.jpg,crack,Low,high,none,An isolated diagonal hairline traverses otherwise even pavement without a step.
+Training/Cracks/Crack_1735.jpg,Validation/Cracks/Crack_1735.jpg,crack,Low,high,none,A rusty pale transverse trace appears filled rather than open.
+Training/Cracks/Crack_1736.jpg,Training/Cracks/Crack_1736.jpg,crack,Low,low,none,The diagonal dark seam has a knotted bend at left but no resolved inner wall.
+Training/Cracks/Crack_1738.jpg,Testing/Cracks/Crack_1738.jpg,crack,Low,high,none,A narrow descending zigzag crosses toward a white lane mark without offset.
+Training/Cracks/Crack_1739.jpg,Validation/Cracks/Crack_1739.jpg,crack,Low,low,none,An arcing transverse line shows a ragged pale lower margin but no clear void.
+Training/Cracks/Crack_174.jpg,Training/Cracks/Crack_174.jpg,crack,Low,high,none,Fine tan polygon boundaries cover gray asphalt without displaced pieces.
+Training/Cracks/Crack_1741.jpg,Testing/Cracks/Crack_1741.jpg,crack,Low,high,none,A nearly straight descending hairline has a small kink at right and no relief.
+Training/Cracks/Crack_1742.jpg,Validation/Cracks/Crack_1742.jpg,crack,Low,low,none,A bowed dark transverse seam lies under a broad vehicle shadow that conceals depth.
+Training/Cracks/Crack_1743.jpg,Training/Cracks/Crack_1743.jpg,crack,Low,low,none,A diagonal pale seam reaches a dark irregular area in shade whose identity as patch failure is uncertain.
+Training/Cracks/Crack_1744.jpg,Testing/Cracks/Crack_1744.jpg,crack,Low,high,none,A reddish diagonal filled-looking seam intersects a pale transverse mark without a cavity.
+Training/Cracks/Crack_1746.jpg,Validation/Cracks/Crack_1746.jpg,crack,Low,high,none,A rough horizontal seam crosses a white stripe without a visible step in the pavement.
+Training/Cracks/Crack_1749.jpg,Training/Cracks/Crack_1749.jpg,crack,Low,low,none,A dark diagonal crack with a loop near the lane marking is obscured by shade.
+Training/Cracks/Crack_175.jpg,Testing/Cracks/Crack_175.jpg,crack,Low,high,none,Pale interconnected hairlines on mottled pavement show no detached slabs or gaps.
+Training/Cracks/Crack_1752.jpg,Testing/Cracks/Crack_1752.jpg,crack,Low,low,none,Two curved dark traces outline part of a loop but no failed patch is clearly identifiable.
+Training/Cracks/Crack_1754.jpg,Validation/Cracks/Crack_1754.jpg,crack,Low,low,none,A diagonal fissure has a roughened lower segment beneath shade without resolved depth.
+Training/Cracks/Crack_1759.jpg,Training/Cracks/Crack_1759.jpg,crack,Low,low,none,A chipped transverse seam near a white stripe has dark pits but no clearly recessed opening.
+Training/Cracks/Crack_176.jpg,Testing/Cracks/Crack_176.jpg,crack,Low,high,none,Rust-colored polygon seams form a network on flat gray pavement without displacement.
+Training/Cracks/Crack_1760.jpg,Validation/Cracks/Crack_1760.jpg,crack,Low,high,none,A faint longitudinal line hugs the right side without a cavity or debris.
+Training/Cracks/Crack_1761.jpg,Training/Cracks/Crack_1761.jpg,crack,Low,low,none,A transverse seam with a pale lip crosses a shaded depression but a step is not clear.
+Training/Cracks/Crack_1763.jpg,Testing/Cracks/Crack_1763.jpg,crack,Low,high,none,A thin cross-road line intersects a dark longitudinal surface streak without an open gap.
+Training/Cracks/Crack_1764.jpg,Validation/Cracks/Crack_1764.jpg,crack,Low,high,none,A fine almost horizontal crack extends from a diagonal lane marking with no depth evident.
+Training/Cracks/Crack_1765.jpg,Training/Cracks/Crack_1765.jpg,crack,Low,high,none,A pale ragged horizontal seam crosses scattered longitudinal marks without visible separation.
+Training/Cracks/Crack_1766.jpg,Testing/Cracks/Crack_1766.jpg,crack,Low,high,none,A gently bent transverse hairline spans the lane between painted edges without offset.
+Training/Cracks/Crack_1767.jpg,Validation/Cracks/Crack_1767.jpg,crack,Low,high,none,A whitish irregular cross-road trace looks filled and lacks a dark cavity.
+Training/Cracks/Crack_1768.jpg,Training/Cracks/Crack_1768.jpg,crack,Low,high,none,A faint curved line crosses scattered dark speckles without visible broken pavement.
+Training/Cracks/Crack_1769.jpg,Testing/Cracks/Crack_1769.jpg,crack,Low,high,none,A straight oblique narrow seam passes near the yellow stripe without a step.
+Training/Cracks/Crack_1772.jpg,Validation/Cracks/Crack_1772.jpg,crack,Low,high,none,A slender diagonal crack bends across smooth gray pavement with no exposed interior.
+Training/Cracks/Crack_1773.jpg,Training/Cracks/Crack_1773.jpg,crack,Low,high,none,A dark longitudinal linear seam intersects a thin transverse line without visible relief.
+Training/Cracks/Crack_1774.jpg,Training/Cracks/Crack_1774.jpg,crack,Low,low,none,An intersecting longitudinal dark band and transverse seam are blurred at their junction without definite patch failure.
+Training/Cracks/Crack_1775.jpg,Validation/Cracks/Crack_1775.jpg,crack,Low,low,none,A V-shaped rough pale seam approaches the yellow marking with no clear detached debris.
+Training/Cracks/Crack_1776.jpg,Training/Cracks/Crack_1776.jpg,crack,Low,high,none,A pale diagonal seam narrows to a fine dark trace without a resolved cavity.
+Training/Cracks/Crack_1777.jpg,Testing/Cracks/Crack_1777.jpg,crack,Low,high,none,A faint curved crack near a small white paint mark has no evident edge separation.
+Training/Cracks/Crack_1778.jpg,Validation/Cracks/Crack_1778.jpg,crack,Low,low,none,A pale transverse repair-like band intersects a longitudinal seam but failure or offset is not established.
+Training/Cracks/Crack_1779.jpg,Training/Cracks/Crack_1779.jpg,crack,Low,high,none,A thin pale transverse trace above the worn white stripe shows no cavity.
+Training/Cracks/Crack_178.jpg,Testing/Cracks/Crack_178.jpg,crack,Low,high,none,Tan polygonal surface cracks cross a blue shadow with no lifted blocks.
+Training/Cracks/Crack_1780.jpg,Validation/Cracks/Crack_1780.jpg,crack,Low,low,none,A broad pale irregular transverse scar between shadows does not clearly reveal a failed patch.
+Training/Cracks/Crack_1781.jpg,Training/Cracks/Crack_1781.jpg,crack,High,high,C1,The jagged transverse break crossing a worn white marking exposes a dark recessed slot at its right-hand bend.
+Training/Cracks/Crack_1782.jpg,Testing/Cracks/Crack_1782.jpg,crack,Low,high,none,A winding longitudinal crack forks near a shadow without an identifiable step.
+Training/Cracks/Crack_1783.jpg,Validation/Cracks/Crack_1783.jpg,crack,Low,high,none,A fine meandering longitudinal line lies left of a white stripe without an opening.
+Training/Cracks/Crack_1784.jpg,Training/Cracks/Crack_1784.jpg,crack,Low,high,none,A pale slender upright fissure bends through shaded asphalt without apparent offset.
+Training/Cracks/Crack_1785.jpg,Testing/Cracks/Crack_1785.jpg,crack,Low,high,none,A diagonal branching seam runs below a white marking without a visible cavity.
+Training/Cracks/Crack_1787.jpg,Validation/Cracks/Crack_1787.jpg,crack,Low,high,none,A faint angled crack near paired white markings has no clear relief.
+Training/Cracks/Crack_1788.jpg,Training/Cracks/Crack_1788.jpg,crack,Low,low,none,A dark longitudinal seam at left is shaded and its depth is unresolved.
+Training/Cracks/Crack_1789.jpg,Testing/Cracks/Crack_1789.jpg,crack,Low,high,none,A very faint transverse trace near the lane stripe has no identifiable gap.
+Training/Cracks/Crack_1790.jpg,Validation/Cracks/Crack_1790.jpg,crack,Low,high,none,A subtle curved hairline approaches the edge of a vehicle shadow without displacement.
+Training/Cracks/Crack_1792.jpg,Training/Cracks/Crack_1792.jpg,crack,Low,high,none,A fine horizontal crack crosses into a blue shadow without visible edge failure.
+Training/Cracks/Crack_1793.jpg,Testing/Cracks/Crack_1793.jpg,crack,Low,high,none,A zigzag transverse line continues through shade with no distinct interior wall.
+Training/Cracks/Crack_1794.jpg,Validation/Cracks/Crack_1794.jpg,crack,Low,low,none,A wavy seam with pale chipped edges enters a dark shadow without a confirmed recess.
+Training/Cracks/Crack_1796.jpg,Training/Cracks/Crack_1796.jpg,crack,Low,low,none,A transverse rough seam crossing a short white mark has dark margins but glare obscures its profile.
+Training/Cracks/Crack_1797.jpg,Testing/Cracks/Crack_1797.jpg,crack,High,high,C1,The irregular cross-road break has a sharply bounded dark recess along the upper-right edge of a pale exposed interior.
+Training/Cracks/Crack_1798.jpg,Validation/Cracks/Crack_1798.jpg,crack,Low,low,none,A knotted transverse seam with chipped margins darkens toward the center without a definite cavity.
+Training/Cracks/Crack_1799.jpg,Training/Cracks/Crack_1799.jpg,crack,Low,low,none,A scalloped seam borders a pale rough band at right but no unambiguous step is resolved.
+Training/Cracks/Crack_180.jpg,Testing/Cracks/Crack_180.jpg,crack,Low,high,none,Fine tan and gray polygon boundaries cover even pavement without detached material.
+Training/Cracks/Crack_1800.jpg,Validation/Cracks/Crack_1800.jpg,crack,Low,low,none,An angular transverse break turns downward beside a short branch but its dark edge does not establish depth.
+Training/Cracks/Crack_1801.jpg,Training/Cracks/Crack_1801.jpg,crack,Low,low,none,A branching wavy seam crosses a bright reflection with no clearly visible interior face.
+Training/Cracks/Crack_1802.jpg,Testing/Cracks/Crack_1802.jpg,crack,Low,low,none,A rough horizontal fissure with an upper branch crosses glare and its dark central portion is ambiguous.
+Training/Cracks/Crack_1803.jpg,Validation/Cracks/Crack_1803.jpg,crack,Low,high,none,A sawtooth transverse seam crosses between lane markings with no clear offset.
+Training/Cracks/Crack_1806.jpg,Training/Cracks/Crack_1806.jpg,crack,Low,high,none,A narrow upright crack meets a transverse repair-like line near a white stripe without obvious failure.
+Training/Cracks/Crack_1807.jpg,Testing/Cracks/Crack_1807.jpg,crack,Low,high,none,Two staggered transverse cracks near a white lane line remain surface traces without gaps.
+Training/Cracks/Crack_1808.jpg,Validation/Cracks/Crack_1808.jpg,crack,Low,low,none,A diagonal ragged seam contains a dark notch at its upper bend but no resolved cavity.
+Training/Cracks/Crack_181.jpg,Training/Cracks/Crack_181.jpg,crack,Low,high,none,Small tan junctions connect a fine polygon network with no visibly loose pieces.
+Training/Cracks/Crack_1811.jpg,Testing/Cracks/Crack_1811.jpg,crack,Low,high,none,A pale irregular seam bends sharply through coarse asphalt without exposed depth.
+Training/Cracks/Crack_1812.jpg,Validation/Cracks/Crack_1812.jpg,crack,Low,high,none,A peaked whitish seam runs across glare without a dark interior or step.
+Training/Cracks/Crack_1814.jpg,Training/Cracks/Crack_1814.jpg,crack,Low,high,none,A long diagonal hairline forks near a horizontal shadow without displacement.
+Training/Cracks/Crack_1815.jpg,Testing/Cracks/Crack_1815.jpg,crack,High,high,C1,A diagonal pale-edged fissure opens into a distinctly dark recessed pocket at its central kink.
+Training/Cracks/Crack_1816.jpg,Validation/Cracks/Crack_1816.jpg,crack,Low,high,none,A pale arcing transverse line above a rounded shadow appears filled without a void.
+Training/Cracks/Crack_1817.jpg,Training/Cracks/Crack_1817.jpg,crack,Low,low,none,A transverse jagged seam has dark serrations near the shiny right side but no distinct inner face.
+Training/Cracks/Crack_1818.jpg,Testing/Cracks/Crack_1818.jpg,crack,Low,low,none,A descending scalloped crack has chipped edges and dark pockets at right of uncertain depth.
+Training/Cracks/Crack_1819.jpg,Validation/Cracks/Crack_1819.jpg,crack,Low,low,none,A low curved seam has a pale eroded margin beneath a dark edge but a step is not clear.
+Training/Cracks/Crack_182.jpg,Training/Cracks/Crack_182.jpg,crack,Low,high,none,Faint tan polygon lines on washed-out asphalt show no detached blocks.
+Training/Cracks/Crack_1820.jpg,Testing/Cracks/Crack_1820.jpg,crack,Low,high,none,A thin undulating horizontal fissure spans shiny asphalt without visible depth.
+Training/Cracks/Crack_1822.jpg,Validation/Cracks/Crack_1822.jpg,crack,Low,high,none,An arcing transverse crack crosses lane markings with no distinct pavement offset.
+Training/Cracks/Crack_1823.jpg,Training/Cracks/Crack_1823.jpg,crack,Low,low,none,A dark nearly horizontal jagged seam has a locally thick segment but no resolved interior.
+Training/Cracks/Crack_1824.jpg,Testing/Cracks/Crack_1824.jpg,crack,Low,low,none,A descending irregular seam borders a pale worn area without clear patch failure.
+Training/Cracks/Crack_1825.jpg,Validation/Cracks/Crack_1825.jpg,crack,Low,low,none,A shallow-looking wavy trace with a rough dark central edge has no definite recess.
+Training/Cracks/Crack_1826.jpg,Training/Cracks/Crack_1826.jpg,crack,Low,low,none,A transverse fissure forms a sharp peaked branch and dark notches but depth is unclear.
+Training/Cracks/Crack_1827.jpg,Testing/Cracks/Crack_1827.jpg,crack,High,high,C1,The descending transverse break has a dark recessed slot with a lit inner margin near the right end.
+Training/Cracks/Crack_1828.jpg,Validation/Cracks/Crack_1828.jpg,crack,Low,low,none,A rough V-like seam near the yellow stripe has dark serrations but no clear step.
+Training/Cracks/Crack_1829.jpg,Training/Cracks/Crack_1829.jpg,crack,Low,high,none,A transverse crack bends diagonally toward the right below a white marking without an open cavity.
+Training/Cracks/Crack_183.jpg,Testing/Cracks/Crack_183.jpg,crack,Low,high,none,Gray polygon cracks overlap faint pale lines with no displaced pieces or debris.
+Training/Cracks/Crack_1830.jpg,Validation/Cracks/Crack_1830.jpg,crack,Low,high,none,A smooth bowed crack curves downward across reflective asphalt without visible relief.
+Training/Cracks/Crack_1831.jpg,Training/Cracks/Crack_1831.jpg,crack,Low,high,none,A single arching dark line narrows toward the right without an identifiable inner wall.
+Training/Cracks/Crack_1834.jpg,Testing/Cracks/Crack_1834.jpg,crack,Low,low,none,A U-shaped seam has a rough chipped lower arc but no distinct recessed interior.
+Training/Cracks/Crack_1835.jpg,Validation/Cracks/Crack_1835.jpg,crack,Low,low,none,A jagged descending seam approaches the white edge stripe with dark bends of uncertain depth.
+Training/Cracks/Crack_1836.jpg,Training/Cracks/Crack_1836.jpg,crack,Low,low,none,A dark arched crack crosses a white marking and tapers rightward without resolved inner faces.
+Training/Cracks/Crack_1838.jpg,Testing/Cracks/Crack_1838.jpg,crack,Low,high,none,A faint diagonal rough seam curves beside a white marking with no visible gap.
+Training/Cracks/Crack_184.jpg,Validation/Cracks/Crack_184.jpg,crack,Low,high,none,Pale tan polygonal fissures on gray pavement have no raised or detached edges.
+Training/Cracks/Crack_1840.jpg,Training/Cracks/Crack_1840.jpg,crack,Low,high,none,A diagonal zigzag joins a shorter branch near a white stripe without displacement.
+Training/Cracks/Crack_1841.jpg,Testing/Cracks/Crack_1841.jpg,crack,Low,high,none,An angular transverse trace bends downward below a white marking without an open void.
+Training/Cracks/Crack_1842.jpg,Validation/Cracks/Crack_1842.jpg,crack,Low,low,none,A branching diagonal seam has a rough darkened lower segment whose depth is unclear.
+Training/Cracks/Crack_1843.jpg,Training/Cracks/Crack_1843.jpg,crack,Low,low,none,A nearly upright jagged fissure forks at the top but its dark central line lacks resolved depth.
+Training/Cracks/Crack_1845.jpg,Testing/Cracks/Crack_1845.jpg,crack,Low,low,none,A transverse crack crosses a mottled dark band with no clear evidence that the band is a failed patch.
+Training/Cracks/Crack_1846.jpg,Validation/Cracks/Crack_1846.jpg,crack,Low,high,none,A fine zigzag transverse crack reaches toward a yellow line without offset.
+Training/Cracks/Crack_1847.jpg,Training/Cracks/Crack_1847.jpg,crack,Low,low,none,A curved transverse rough trace near a white stripe is blurred and its depth is uncertain.
+Training/Cracks/Crack_1849.jpg,Testing/Cracks/Crack_1849.jpg,crack,Low,high,none,A nearly straight narrow seam spans from the left to the yellow stripe without visible relief.
+Training/Cracks/Crack_185.jpg,Validation/Cracks/Crack_185.jpg,crack,Low,low,none,Dense reddish-gray polygon cracking surrounds a darker horizontal scar without clearly detached debris.
+Training/Cracks/Crack_1850.jpg,Training/Cracks/Crack_1850.jpg,crack,Low,low,none,A blurred transverse zigzag in blue shade has no distinguishable inner wall.
+Training/Cracks/Crack_1851.jpg,Testing/Cracks/Crack_1851.jpg,crack,Low,high,none,A thin wavy horizontal line crosses mottled sunlight without visible separation.
+Training/Cracks/Crack_1852.jpg,Validation/Cracks/Crack_1852.jpg,crack,Low,low,none,A scalloped dark transverse trace on shaded pavement lacks resolved edge detail.
+Training/Cracks/Crack_1854.jpg,Training/Cracks/Crack_1854.jpg,crack,Low,high,none,A tall peaked transverse crack descends toward a yellow marking without a step.
+Training/Cracks/Crack_1855.jpg,Testing/Cracks/Crack_1855.jpg,crack,Low,low,none,A broad bowed seam with a rough dark lower arc lacks a clearly visible cavity.
+Training/Cracks/Crack_1858.jpg,Validation/Cracks/Crack_1858.jpg,crack,Low,high,none,A Y-shaped junction connects slender cracks around a pale spot without offset.
+Training/Cracks/Crack_1859.jpg,Training/Cracks/Crack_1859.jpg,crack,Low,low,none,A diagonal jagged line has a small tangled junction at right but no confirmed opening.
+Training/Cracks/Crack_186.jpg,Training/Cracks/Crack_186.jpg,crack,Low,low,none,Rough pale polygonal deterioration includes scattered light fragments whose detachment is uncertain.
+Training/Cracks/Crack_1862.jpg,Training/Cracks/Crack_1862.jpg,crack,Low,low,none,A diagonal fissure leads toward a blue-gray irregular spot at upper left whose status as a pothole is unclear.
+Training/Cracks/Crack_1864.jpg,Testing/Cracks/Crack_1864.jpg,crack,Low,high,none,Several thin branching cracks approach a white stripe without visible displacement.
+Training/Cracks/Crack_1865.jpg,Validation/Cracks/Crack_1865.jpg,crack,Low,high,none,A transverse zigzag with a square bend crosses toward a yellow stripe without a cavity.
+Training/Cracks/Crack_1866.jpg,Training/Cracks/Crack_1866.jpg,crack,Low,high,none,A fine diagonal line runs from lower left to upper right beside a short white marking without relief.
+Training/Cracks/Crack_1867.jpg,Testing/Cracks/Crack_1867.jpg,crack,Low,low,none,A rough descending fissure below a curved white marking has darkened edges without a clear recess.
+Training/Cracks/Crack_1868.jpg,Validation/Cracks/Crack_1868.jpg,crack,Low,high,none,A zigzag transverse crack crosses a yellow stripe with no visible pavement step.
+Training/Cracks/Crack_1869.jpg,Training/Cracks/Crack_1869.jpg,crack,Low,high,none,A slender undulating seam approaches the yellow edge line without an open gap.
+Training/Cracks/Crack_187.jpg,Testing/Cracks/Crack_187.jpg,crack,Low,low,none,A dense network on rough gray pavement contains eroded texture but no unmistakably detached chunks.
+Training/Cracks/Crack_1870.jpg,Validation/Cracks/Crack_1870.jpg,crack,Low,high,none,A thin sloping crack passes below a white paint fleck toward a yellow stripe without depth.
+Training/Cracks/Crack_1871.jpg,Training/Cracks/Crack_1871.jpg,crack,Low,high,none,A curved seam rises into a short horizontal segment with no distinct inner cavity.
+Training/Cracks/Crack_1872.jpg,Testing/Cracks/Crack_1872.jpg,crack,Low,low,none,A U-shaped serrated line has a rough left bend but depth cannot be confirmed.
+Training/Cracks/Crack_1873.jpg,Validation/Cracks/Crack_1873.jpg,crack,Low,low,none,A descending diagonal crack has chipped dark edges in its center without a resolved interior wall.
+Training/Cracks/Crack_1874.jpg,Training/Cracks/Crack_1874.jpg,crack,Low,low,none,Two nearby rough seam traces converge at a white marking without definite patch failure.
+Training/Cracks/Crack_1875.jpg,Testing/Cracks/Crack_1875.jpg,crack,Low,high,none,A thin transverse line bends smoothly downward to the right with no offset.
+Training/Cracks/Crack_1876.jpg,Validation/Cracks/Crack_1876.jpg,crack,Low,high,none,A curved diagonal fissure runs below a white stripe and shows no obvious recess.
+Training/Cracks/Crack_1877.jpg,Training/Cracks/Crack_1877.jpg,crack,Low,high,none,A shallow U-shaped zigzag has fine serrations without a visible step.
+Training/Cracks/Crack_1878.jpg,Testing/Cracks/Crack_1878.jpg,crack,Low,high,none,A slender kinked line descends across pale pavement below a shadow without a cavity.
+Training/Cracks/Crack_1879.jpg,Validation/Cracks/Crack_1879.jpg,crack,Low,low,none,A bowed transverse seam near a white stripe has a roughened band but no clearly detached material.
+Training/Cracks/Crack_1880.jpg,Training/Cracks/Crack_1880.jpg,crack,High,high,C1,The jagged diagonal crack contains a dark recessed opening with distinct margins left of the white stripe.
+Training/Cracks/Crack_1881.jpg,Testing/Cracks/Crack_1881.jpg,crack,Low,low,none,A descending zigzag seam has a dark roughened center but no clearly resolved cavity.
+Training/Cracks/Crack_1882.jpg,Validation/Cracks/Crack_1882.jpg,crack,Low,low,none,A diagonal irregular line has a worn pale border and no confirmed step.
+Training/Cracks/Crack_1883.jpg,Training/Cracks/Crack_1883.jpg,crack,Low,high,none,A thin bowed transverse crack spans the lane below a white stripe without visible depth.
+Training/Cracks/Crack_1886.jpg,Testing/Cracks/Crack_1886.jpg,crack,Low,low,none,A serrated diagonal fissure near a yellow stripe has chipped margins without a definite recess.
+Training/Cracks/Crack_1887.jpg,Validation/Cracks/Crack_1887.jpg,crack,Low,high,none,Two slender angled cracks converge on pale asphalt without visible offset.
+Training/Cracks/Crack_1888.jpg,Training/Cracks/Crack_1888.jpg,crack,Low,low,none,A pale transverse seam crosses a white line into a rough oval scar whose failure is unclear.
+Training/Cracks/Crack_1889.jpg,Testing/Cracks/Crack_1889.jpg,crack,Low,high,none,A longitudinal winding crack forks around a narrow island of pavement without displaced edges.
+Training/Cracks/Crack_189.jpg,Validation/Cracks/Crack_189.jpg,crack,Low,low,none,A dense dark polygonal patch shows rough texture but clearly loose debris is not resolved.
+Training/Cracks/Crack_1890.jpg,Training/Cracks/Crack_1890.jpg,crack,Low,high,none,A long diagonal crack parallels a broken white stripe with no visible step.
+Training/Cracks/Crack_1891.jpg,Testing/Cracks/Crack_1891.jpg,crack,Low,high,none,A faint diagonal seam crosses a second fine trace near the upper right without a gap.
+Training/Cracks/Crack_1892.jpg,Validation/Cracks/Crack_1892.jpg,crack,Low,high,none,A pale angular seam zigzags across reflective pavement without a dark cavity.
+Training/Cracks/Crack_1893.jpg,Validation/Cracks/Crack_1893.jpg,crack,Low,low,none,An arched rough seam has dark chipped portions and a short branch but no definite depth.
+Training/Cracks/Crack_1894.jpg,Training/Cracks/Crack_1894.jpg,crack,Low,high,none,A straight oblique whitish filled-looking seam crosses the lane without a void.
+Training/Cracks/Crack_1895.jpg,Testing/Cracks/Crack_1895.jpg,crack,Low,high,none,A short pale zigzag fades into coarse asphalt without visible displacement.
+Training/Cracks/Crack_1896.jpg,Validation/Cracks/Crack_1896.jpg,crack,Low,high,none,A bright irregular diagonal seam appears filled and has no visible recessed interior.

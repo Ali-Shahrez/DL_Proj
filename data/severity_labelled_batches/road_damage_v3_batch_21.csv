@@ -1,0 +1,151 @@
+rel,path,cls,severity,confidence,criteria_met,cue
+Training/Pothole/Potholes_702.jpg,Training/Pothole/Potholes_702.jpg,pothole,Low,low,none,Small oval chip with granular center
+Training/Pothole/Potholes_703.jpg,Training/Pothole/Potholes_703.jpg,pothole,Low,low,none,Round rough patch beneath darker upper edge
+Training/Pothole/Potholes_704.jpg,Training/Pothole/Potholes_704.jpg,pothole,High,high,P2,Cracked pavement plates surround exposed central gravel
+Training/Pothole/Potholes_705.jpg,Training/Pothole/Potholes_705.jpg,pothole,High,high,P2,Broken pavement spreads diagonally around white litter
+Training/Pothole/Potholes_706.jpg,Training/Pothole/Potholes_706.jpg,pothole,High,high,P2,Jagged broad patch bordered by fractured slabs
+Training/Pothole/Potholes_707.jpg,Training/Pothole/Potholes_707.jpg,pothole,Low,low,none,Two faint scuffs aligned diagonally without clear cavities
+Training/Pothole/Potholes_709.jpg,Training/Pothole/Potholes_709.jpg,pothole,Low,low,none,Narrow horizontal recess with indistinct depth
+Training/Pothole/Potholes_710.jpg,Training/Pothole/Potholes_710.jpg,pothole,High,high,P2,Circular aggregate loss surrounded by concentric cracking
+Training/Pothole/Potholes_711.jpg,Training/Pothole/Potholes_711.jpg,pothole,Low,low,none,Small oblong pale gravel patch
+Training/Pothole/Potholes_712.jpg,Training/Pothole/Potholes_712.jpg,pothole,High,high,P2,Large irregular exposed area wraps around intact gray island
+Training/Pothole/Potholes_713.jpg,Training/Pothole/Potholes_713.jpg,pothole,High,high,P2,Broken aggregate surrounds projecting smooth pavement peninsula
+Training/Pothole/Potholes_714.jpg,Training/Pothole/Potholes_714.jpg,pothole,High,high,P2,Branching stripped surface connects upper oval and lower right
+Training/Pothole/Potholes_715.jpg,Training/Pothole/Potholes_715.jpg,pothole,Low,low,none,Dusty irregular roughness with indistinct boundary
+Training/Pothole/Potholes_716.jpg,Training/Pothole/Potholes_716.jpg,pothole,High,high,P2,Wide exposed rocky layer below crumbling horizontal edge
+Training/Pothole/Potholes_718.jpg,Training/Pothole/Potholes_718.jpg,pothole,High,high,P1,Dark recessed floor beneath sharply raised upper lip
+Training/Pothole/Potholes_72.jpg,Training/Pothole/Potholes_72.jpg,pothole,Low,low,none,Small gray circular surface abrasion
+Training/Pothole/Potholes_720.jpg,Training/Pothole/Potholes_720.jpg,pothole,Low,low,none,Elongated shallow-looking depression with pebbly rim
+Training/Pothole/Potholes_721.jpg,Training/Pothole/Potholes_721.jpg,pothole,Low,low,none,Two tonal lobes of erosion with unclear separation
+Training/Pothole/Potholes_724.jpg,Training/Pothole/Potholes_724.jpg,pothole,High,high,P2,Extensive exposed base between fractured upper slabs
+Training/Pothole/Potholes_725.jpg,Training/Pothole/Potholes_725.jpg,pothole,High,high,P2,Network of broken plates encloses broad tan exposed ground
+Training/Pothole/Potholes_726.jpg,Training/Pothole/Potholes_726.jpg,pothole,High,high,P2,Fragmented edge runs around large coarse tan area
+Training/Pothole/Potholes_727.jpg,Training/Pothole/Potholes_727.jpg,pothole,Low,low,none,Small circular chip below faint diagonal mark
+Training/Pothole/Potholes_728.jpg,Training/Pothole/Potholes_728.jpg,pothole,Low,low,none,Angular aggregate patch with dark corner but uncertain depth
+Training/Pothole/Potholes_729.jpg,Training/Pothole/Potholes_729.jpg,pothole,High,high,P2,Broken dark seam branches through exposed aggregate field
+Training/Pothole/Potholes_73.jpg,Training/Pothole/Potholes_73.jpg,pothole,Low,low,none,Gray elongated scuffed patch on pinkish pavement
+Training/Pothole/Potholes_731.jpg,Training/Pothole/Potholes_731.jpg,pothole,Low,low,none,Isolated horizontal chip with squared left edge
+Training/Pothole/Potholes_732.jpg,Training/Pothole/Potholes_732.jpg,pothole,High,high,P2,Large rectangular loss bordered by crumbling layered slabs
+Training/Pothole/Potholes_733.jpg,Training/Pothole/Potholes_733.jpg,pothole,Low,low,none,Low mound-like gravel texture in narrow oval
+Training/Pothole/Potholes_735.jpg,Training/Pothole/Potholes_735.jpg,pothole,Low,low,none,Small uneven vertical patch with scattered dark stones
+Training/Pothole/Potholes_738.jpg,Training/Pothole/Potholes_738.jpg,pothole,Low,low,none,Irregular tapered strip of aggregate with unclear depth
+Training/Pothole/Potholes_739.jpg,Training/Pothole/Potholes_739.jpg,pothole,High,high,P2,Broad vertically elongated stripping with broken upper border
+Training/Pothole/Potholes_74.jpg,Training/Pothole/Potholes_74.jpg,pothole,Low,low,none,Gray oval abrasion with fine exposed texture
+Training/Pothole/Potholes_740.jpg,Training/Pothole/Potholes_740.jpg,pothole,Low,low,none,Triangular chip isolated on smooth gray surface
+Training/Pothole/Potholes_741.jpg,Training/Pothole/Potholes_741.jpg,pothole,Low,low,none,Thin scattered chips arranged along diagonal
+Training/Pothole/Potholes_742.jpg,Training/Pothole/Potholes_742.jpg,pothole,High,high,P1,Dark upper wall above visibly recessed tan floor
+Training/Pothole/Potholes_744.jpg,Training/Pothole/Potholes_744.jpg,pothole,Low,low,none,Tiny round chip with dark scalloped edge
+Training/Pothole/Potholes_745.jpg,Training/Pothole/Potholes_745.jpg,pothole,Low,low,none,Several small superficial-looking marks along diagonal
+Training/Pothole/Potholes_748.jpg,Training/Pothole/Potholes_748.jpg,pothole,Low,low,none,Compact triangular patch with coarse center
+Training/Pothole/Potholes_749.jpg,Training/Pothole/Potholes_749.jpg,pothole,Low,low,none,Wedge-shaped rough patch with dark edge but uncertain depth
+Training/Pothole/Potholes_75.jpg,Training/Pothole/Potholes_75.jpg,pothole,Low,low,none,Pink-gray horizontal scuff with granular texture
+Training/Pothole/Potholes_750.jpg,Training/Pothole/Potholes_750.jpg,pothole,High,high,P2,Curved extensive aggregate loss around intact inner pavement
+Training/Pothole/Potholes_751.jpg,Training/Pothole/Potholes_751.jpg,pothole,Low,low,none,Oval rough patch with cropped secondary mark
+Training/Pothole/Potholes_752.jpg,Training/Pothole/Potholes_752.jpg,pothole,High,high,P3,Several substantial cavities separated by cracked pavement islands
+Training/Pothole/Potholes_753.jpg,Training/Pothole/Potholes_753.jpg,pothole,Low,low,none,Pale oval exposed aggregate with soft margins
+Training/Pothole/Potholes_754.jpg,Training/Pothole/Potholes_754.jpg,pothole,High,high,P3,Cluster of distinct irregular cavities in pale road surface
+Training/Pothole/Potholes_756.jpg,Training/Pothole/Potholes_756.jpg,pothole,High,high,P2,Fractures spread outward from angular exposed patch
+Training/Pothole/Potholes_757.jpg,Training/Pothole/Potholes_757.jpg,pothole,High,high,P2,Connected branching loss amid extensive cracked slabs
+Training/Pothole/Potholes_758.jpg,Training/Pothole/Potholes_758.jpg,pothole,High,high,P3,Numerous distinct cavities distributed across road perspective
+Training/Pothole/Potholes_759.jpg,Training/Pothole/Potholes_759.jpg,pothole,High,high,P2,Extensive stripped surface surrounds intact oval pavement island
+Training/Pothole/Potholes_76.jpg,Training/Pothole/Potholes_76.jpg,pothole,Low,low,none,Gray horizontal rough strip with fine aggregate
+Training/Pothole/Potholes_760.jpg,Training/Pothole/Potholes_760.jpg,pothole,High,high,P3,Multiple substantial potholes scattered across receding road
+Training/Pothole/Potholes_761.jpg,Training/Pothole/Potholes_761.jpg,pothole,Low,low,none,Small pale scattered defects with twig nearby
+Training/Pothole/Potholes_762.jpg,Training/Pothole/Potholes_762.jpg,pothole,High,high,P2,Broad coarse exposed layer with irregular broken perimeter
+Training/Pothole/Potholes_763.jpg,Training/Pothole/Potholes_763.jpg,pothole,Low,low,none,Single angular gravel patch with dark upper outline
+Training/Pothole/Potholes_764.jpg,Training/Pothole/Potholes_764.jpg,pothole,Low,low,none,Two pale horizontal rough strips with indistinct depth
+Training/Pothole/Potholes_765.jpg,Training/Pothole/Potholes_765.jpg,pothole,Low,low,none,Pair of faint elongated abrasions on gray road
+Training/Pothole/Potholes_766.jpg,Training/Pothole/Potholes_766.jpg,pothole,High,high,P3,Large coarse cavity with neighboring distinct upper cavities
+Training/Pothole/Potholes_767.jpg,Training/Pothole/Potholes_767.jpg,pothole,High,high,P2,Connected lobes of aggregate loss wrap around gray island
+Training/Pothole/Potholes_768.jpg,Training/Pothole/Potholes_768.jpg,pothole,Low,low,none,Oval cobbly patch with indistinct shallow rim
+Training/Pothole/Potholes_769.jpg,Training/Pothole/Potholes_769.jpg,pothole,Low,low,none,Small irregular chip with prominent flat stones
+Training/Pothole/Potholes_77.jpg,Training/Pothole/Potholes_77.jpg,pothole,Low,low,none,Faint gray circular roughness on textured road
+Training/Pothole/Potholes_771.jpg,Training/Pothole/Potholes_771.jpg,pothole,High,high,P3,Several distinct broad cavities aligned across road
+Training/Pothole/Potholes_772.jpg,Training/Pothole/Potholes_772.jpg,pothole,Low,low,none,Small oval defect with tiny adjacent mark
+Training/Pothole/Potholes_773.jpg,Training/Pothole/Potholes_773.jpg,pothole,Low,low,none,Tapered triangular exposed aggregate patch
+Training/Pothole/Potholes_774.jpg,Training/Pothole/Potholes_774.jpg,pothole,High,high,P2,Broad exposed patch fringed by extensive polygonal cracks
+Training/Pothole/Potholes_776.jpg,Training/Pothole/Potholes_776.jpg,pothole,Low,low,none,Isolated slanted gravel oval beside small twig
+Training/Pothole/Potholes_777.jpg,Training/Pothole/Potholes_777.jpg,pothole,Low,low,none,Horizontal pale chip above fine surface cracks
+Training/Pothole/Potholes_778.jpg,Training/Pothole/Potholes_778.jpg,pothole,Low,low,none,Wide shallow-looking chip above cropped shoe
+Training/Pothole/Potholes_78.jpg,Training/Pothole/Potholes_78.jpg,pothole,Low,low,none,Dark gray horizontal abrasion with fine pebbles
+Training/Pothole/Potholes_781.jpg,Training/Pothole/Potholes_781.jpg,pothole,High,high,P2,Broad exposed sandy area surrounds intact gray remnant
+Training/Pothole/Potholes_782.jpg,Training/Pothole/Potholes_782.jpg,pothole,High,high,P2,Large coarse aggregate field extends to lower frame edge
+Training/Pothole/Potholes_784.jpg,Training/Pothole/Potholes_784.jpg,pothole,High,high,P2,Branching stripped region winds around intact gray plates
+Training/Pothole/Potholes_785.jpg,Training/Pothole/Potholes_785.jpg,pothole,Low,low,none,Small tan chip with faint surrounding roughness
+Training/Pothole/Potholes_787.jpg,Training/Pothole/Potholes_787.jpg,pothole,Low,low,none,Two narrow pale depressions with unclear depth
+Training/Pothole/Potholes_788.jpg,Training/Pothole/Potholes_788.jpg,pothole,Low,low,none,Rounded coarse patch beside tiny circular chip
+Training/Pothole/Potholes_789.jpg,Training/Pothole/Potholes_789.jpg,pothole,Low,low,none,Wide oval gravel patch with no clear vertical wall
+Training/Pothole/Potholes_790.jpg,Training/Pothole/Potholes_790.jpg,pothole,High,high,P2,Joined rough areas form broad angular exposed strip
+Training/Pothole/Potholes_791.jpg,Training/Pothole/Potholes_791.jpg,pothole,High,high,P2,Large contiguous aggregate loss with cracked lower border
+Training/Pothole/Potholes_792.jpg,Training/Pothole/Potholes_792.jpg,pothole,High,high,P3,Three distinct elongated cavities staggered diagonally
+Training/Pothole/Potholes_793.jpg,Training/Pothole/Potholes_793.jpg,pothole,Low,low,none,Oval rough depression with dark upper rim of uncertain depth
+Training/Pothole/Potholes_794.jpg,Training/Pothole/Potholes_794.jpg,pothole,High,high,P3,Two substantial neighboring cavities with narrow intervening surface
+Training/Pothole/Potholes_796.jpg,Training/Pothole/Potholes_796.jpg,pothole,High,high,P2,Branching exposed aggregate spreads through broken pavement
+Training/Pothole/Potholes_797.jpg,Training/Pothole/Potholes_797.jpg,pothole,High,high,P3,Multiple distinct coarse cavities across pale fractured surface
+Training/Pothole/Potholes_798.jpg,Training/Pothole/Potholes_798.jpg,pothole,High,high,P3,Several rounded cavities including prominent lower depression
+Training/Pothole/Potholes_799.jpg,Training/Pothole/Potholes_799.jpg,pothole,Low,low,none,Small isolated horizontal oval with granular floor
+Training/Pothole/Potholes_8.jpg,Training/Pothole/Potholes_8.jpg,pothole,Low,low,none,Dark reddish irregular scuff crossed by thin line
+Training/Pothole/Potholes_80.jpg,Training/Pothole/Potholes_80.jpg,pothole,Low,low,none,Faint gray oval abrasion on striated pavement
+Training/Pothole/Potholes_800.jpg,Training/Pothole/Potholes_800.jpg,pothole,Low,low,none,Two small round chips with no clear deep walls
+Training/Pothole/Potholes_801.jpg,Training/Pothole/Potholes_801.jpg,pothole,High,high,P3,Several separated elongated cavities recede across road
+Training/Pothole/Potholes_802.jpg,Training/Pothole/Potholes_802.jpg,pothole,High,high,P3,Multiple substantial exposed gravel cavities across foreground
+Training/Pothole/Potholes_803.jpg,Training/Pothole/Potholes_803.jpg,pothole,High,high,P2,Connected jagged stripping amid extensive polygonal cracking
+Training/Pothole/Potholes_804.jpg,Training/Pothole/Potholes_804.jpg,pothole,Low,low,none,Central oval chip with partially cropped upper defect
+Training/Pothole/Potholes_805.jpg,Training/Pothole/Potholes_805.jpg,pothole,High,high,P3,Several irregular cavities separated by narrow intact strips
+Training/Pothole/Potholes_808.jpg,Training/Pothole/Potholes_808.jpg,pothole,High,high,P3,Cluster of coarse cavities with green twig across central one
+Training/Pothole/Potholes_809.jpg,Training/Pothole/Potholes_809.jpg,pothole,High,high,P3,Three elongated substantial cavities separated by intact pavement
+Training/Pothole/Potholes_81.jpg,Training/Pothole/Potholes_81.jpg,pothole,Low,low,none,Dark gray triangular roughness with diffuse margins
+Training/Pothole/Potholes_810.jpg,Training/Pothole/Potholes_810.jpg,pothole,High,high,P2,Broad angular exposed field with cracked projecting margins
+Training/Pothole/Potholes_812.jpg,Training/Pothole/Potholes_812.jpg,pothole,Low,low,none,Two small rounded chips on otherwise smooth pavement
+Training/Pothole/Potholes_813.jpg,Training/Pothole/Potholes_813.jpg,pothole,High,high,P3,Multiple distinct cavities extend from upper field to foreground
+Training/Pothole/Potholes_814.jpg,Training/Pothole/Potholes_814.jpg,pothole,Low,low,none,Small paired lobes of exposed gravel
+Training/Pothole/Potholes_815.jpg,Training/Pothole/Potholes_815.jpg,pothole,Low,low,none,Single heart-shaped pale defect in road perspective
+Training/Pothole/Potholes_817.jpg,Training/Pothole/Potholes_817.jpg,pothole,Low,low,none,Compact oval rough patch on smooth road
+Training/Pothole/Potholes_818.jpg,Training/Pothole/Potholes_818.jpg,pothole,Low,low,none,Isolated triangular gravel chip with dark rim
+Training/Pothole/Potholes_819.jpg,Training/Pothole/Potholes_819.jpg,pothole,High,high,P3,Three distinct angular cavities clustered in upper half
+Training/Pothole/Potholes_82.jpg,Training/Pothole/Potholes_82.jpg,pothole,Low,low,none,Diffuse gray irregular surface abrasion
+Training/Pothole/Potholes_821.jpg,Training/Pothole/Potholes_821.jpg,pothole,High,high,P2,Large exposed area with surrounding polygonal fracture network
+Training/Pothole/Potholes_822.jpg,Training/Pothole/Potholes_822.jpg,pothole,High,high,P2,Extensive coarse loss encloses intact pale pavement remnants
+Training/Pothole/Potholes_823.jpg,Training/Pothole/Potholes_823.jpg,pothole,High,high,P3,Several distinct rough cavities across upper half
+Training/Pothole/Potholes_824.jpg,Training/Pothole/Potholes_824.jpg,pothole,High,high,P2,Broad connected stripping with projecting intact left slab
+Training/Pothole/Potholes_825.jpg,Training/Pothole/Potholes_825.jpg,pothole,High,high,P2,Large continuous aggregate loss wraps around light gray remnant
+Training/Pothole/Potholes_826.jpg,Training/Pothole/Potholes_826.jpg,pothole,Low,low,none,Horizontal gravel oval with scattered larger stones
+Training/Pothole/Potholes_827.jpg,Training/Pothole/Potholes_827.jpg,pothole,Low,low,none,Flat elongated tan patch with narrow dark outline
+Training/Pothole/Potholes_829.jpg,Training/Pothole/Potholes_829.jpg,pothole,Low,low,none,Rounded exposed aggregate with adjacent cropped roughness
+Training/Pothole/Potholes_83.jpg,Training/Pothole/Potholes_83.jpg,pothole,Low,low,none,Pinkish rough horizontal scuff with dark specks
+Training/Pothole/Potholes_830.jpg,Training/Pothole/Potholes_830.jpg,pothole,High,high,P3,Distinct large lower cavity and smaller upper cavity
+Training/Pothole/Potholes_831.jpg,Training/Pothole/Potholes_831.jpg,pothole,Low,low,none,Small distant oval gravel chip on open road
+Training/Pothole/Potholes_832.jpg,Training/Pothole/Potholes_832.jpg,pothole,High,high,P2,Broad eroded field with fractured intact islands at top
+Training/Pothole/Potholes_833.jpg,Training/Pothole/Potholes_833.jpg,pothole,High,high,P2,Extensive aggregate loss with broken upper rim and lower lobes
+Training/Pothole/Potholes_834.jpg,Training/Pothole/Potholes_834.jpg,pothole,High,high,P3,Several substantial rounded cavities scattered across road
+Training/Pothole/Potholes_835.jpg,Training/Pothole/Potholes_835.jpg,pothole,Low,low,none,Long narrow recess with indistinct floor depth
+Training/Pothole/Potholes_837.jpg,Training/Pothole/Potholes_837.jpg,pothole,High,high,P2,Tapered cavity surrounded by broken polygonal pavement
+Training/Pothole/Potholes_838.jpg,Training/Pothole/Potholes_838.jpg,pothole,Low,low,none,Broad irregular gravel patch with uncertain wall height
+Training/Pothole/Potholes_839.jpg,Training/Pothole/Potholes_839.jpg,pothole,Low,low,none,Compact tan depression with dark semicircular edge
+Training/Pothole/Potholes_84.jpg,Training/Pothole/Potholes_84.jpg,pothole,Low,low,none,Small diffuse gray rough patch on striated surface
+Training/Pothole/Potholes_840.jpg,Training/Pothole/Potholes_840.jpg,pothole,Low,low,none,Isolated horizontal oval with dark upper lip of unclear depth
+Training/Pothole/Potholes_841.jpg,Training/Pothole/Potholes_841.jpg,pothole,High,high,P3,Two substantial neighboring elongated depressions
+Training/Pothole/Potholes_844.jpg,Training/Pothole/Potholes_844.jpg,pothole,Low,low,none,Broad low-angle rough patch crossed by green stem
+Training/Pothole/Potholes_845.jpg,Training/Pothole/Potholes_845.jpg,pothole,Low,low,none,Two distant small dark chips with uncertain depth
+Training/Pothole/Potholes_846.jpg,Training/Pothole/Potholes_846.jpg,pothole,High,high,P2,Extensive branching stripping around fractured intact plates
+Training/Pothole/Potholes_847.jpg,Training/Pothole/Potholes_847.jpg,pothole,Low,low,none,Rounded tan rough patch with diffuse lower extension
+Training/Pothole/Potholes_848.jpg,Training/Pothole/Potholes_848.jpg,pothole,Low,low,none,Thin distant horizontal surface loss
+Training/Pothole/Potholes_849.jpg,Training/Pothole/Potholes_849.jpg,pothole,High,high,P2,Broad irregular stripping connects fractured pavement remnants
+Training/Pothole/Potholes_85.jpg,Training/Pothole/Potholes_85.jpg,pothole,Low,low,none,Pink-gray granular abrasion with scattered dark stones
+Training/Pothole/Potholes_850.jpg,Training/Pothole/Potholes_850.jpg,pothole,High,high,P2,Wide fractured area with several exposed patches around intact slabs
+Training/Pothole/Potholes_851.jpg,Training/Pothole/Potholes_851.jpg,pothole,Low,low,none,Broad pale rounded patch with indistinct lower edge
+Training/Pothole/Potholes_854.jpg,Training/Pothole/Potholes_854.jpg,pothole,Low,low,none,Angular coarse chip with dark upper border
+Training/Pothole/Potholes_855.jpg,Training/Pothole/Potholes_855.jpg,pothole,Low,low,none,Oval tan depression with uncertain edge height
+Training/Pothole/Potholes_856.jpg,Training/Pothole/Potholes_856.jpg,pothole,Low,low,none,Small dark-rimmed horizontal gravel recess
+Training/Pothole/Potholes_857.jpg,Training/Pothole/Potholes_857.jpg,pothole,High,high,P3,Multiple substantial cavities divided by narrow intact pavement
+Training/Pothole/Potholes_859.jpg,Training/Pothole/Potholes_859.jpg,pothole,High,high,P1,Pronounced dark broken upper wall above recessed rocky floor
+Training/Pothole/Potholes_860.jpg,Training/Pothole/Potholes_860.jpg,pothole,High,high,P3,Several large distinct cavities across fractured surface
+Training/Pothole/Potholes_861.jpg,Training/Pothole/Potholes_861.jpg,pothole,Low,low,none,Rounded rough oval with dark scalloped perimeter
+Training/Pothole/Potholes_863.jpg,Training/Pothole/Potholes_863.jpg,pothole,Low,low,none,Small isolated depression containing striped debris
+Training/Pothole/Potholes_864.jpg,Training/Pothole/Potholes_864.jpg,pothole,Low,low,none,Horizontal rough chip with smaller distant marks
+Training/Pothole/Potholes_866.jpg,Training/Pothole/Potholes_866.jpg,pothole,Low,low,none,Faint pale mound-like abrasion near roadside
+Training/Pothole/Potholes_867.jpg,Training/Pothole/Potholes_867.jpg,pothole,Low,low,none,Diffuse pale triangular rough area in road perspective
+Training/Pothole/Potholes_868.jpg,Training/Pothole/Potholes_868.jpg,pothole,Low,low,none,Rounded pale aggregate patch without clear cavity wall
+Training/Pothole/Potholes_87.jpg,Training/Pothole/Potholes_87.jpg,pothole,Low,low,none,Pink-gray horizontal abrasion containing red debris
+Training/Pothole/Potholes_870.jpg,Training/Pothole/Potholes_870.jpg,pothole,Low,low,none,Slanted pale oval rough patch with faint edge
+Training/Pothole/Potholes_871.jpg,Training/Pothole/Potholes_871.jpg,pothole,Low,low,none,Rounded tan gravel patch with narrow rightward extension

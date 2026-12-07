@@ -1,0 +1,151 @@
+rel,path,cls,severity,confidence,criteria_met,cue
+Testing/Cracks/Crack_199.jpg,Training/Cracks/Crack_199.jpg,crack,Low,low,none,Fine polygon network around pale flecks in upper left
+Testing/Cracks/Crack_1992.jpg,Training/Cracks/Crack_1992.jpg,crack,Low,low,none,Thin descending seam turning across the lower middle
+Testing/Cracks/Crack_1994.jpg,Training/Cracks/Crack_1994.jpg,crack,Low,low,none,Narrow zigzag crossing center with small triangular peaks
+Testing/Cracks/Crack_1998.jpg,Training/Cracks/Crack_1998.jpg,crack,High,high,C1,Dark open zigzag with widened central turns
+Testing/Cracks/Crack_1999.jpg,Training/Cracks/Crack_1999.jpg,crack,Low,low,none,Slender angular seam with tall peak left of center
+Testing/Cracks/Crack_20.jpg,Training/Cracks/Crack_20.jpg,crack,Low,low,none,Pale rectangular joints across gray pavement
+Testing/Cracks/Crack_209.jpg,Training/Cracks/Crack_209.jpg,crack,Low,low,none,Dark small polygons concentrated toward upper right
+Testing/Cracks/Crack_21.jpg,Training/Cracks/Crack_21.jpg,crack,Low,low,none,Light hairline lattice above blue shadow at bottom right
+Testing/Cracks/Crack_22.jpg,Training/Cracks/Crack_22.jpg,crack,Low,low,none,Thin pale mesh surrounding tan scuffed center
+Testing/Cracks/Crack_225.jpg,Training/Cracks/Crack_225.jpg,crack,Low,low,none,Faint network concentrated on right half
+Testing/Cracks/Crack_230.jpg,Training/Cracks/Crack_230.jpg,crack,Low,low,none,Brown narrow joints among central irregular polygons
+Testing/Cracks/Crack_232.jpg,Training/Cracks/Crack_232.jpg,crack,Low,low,none,Fine dense polygons with reddish seams near bottom
+Testing/Cracks/Crack_238.jpg,Training/Cracks/Crack_238.jpg,crack,Low,low,none,Small dark cells across center with scattered tan joints
+Testing/Cracks/Crack_24.jpg,Training/Cracks/Crack_24.jpg,crack,Low,low,none,Pale elongated cells around vertical central seam
+Testing/Cracks/Crack_242.jpg,Training/Cracks/Crack_242.jpg,crack,Low,low,none,Dark mesh in upper half fading toward bottom
+Testing/Cracks/Crack_244.jpg,Training/Cracks/Crack_244.jpg,crack,Low,low,none,Tight dark cells with scattered rusty intersections
+Testing/Cracks/Crack_245.jpg,Training/Cracks/Crack_245.jpg,crack,Low,low,none,Faint sparse seams on nearly uniform gray surface
+Testing/Cracks/Crack_250.jpg,Training/Cracks/Crack_250.jpg,crack,High,high,C3,Broken irregular crack margins surrounding exposed rough central strip
+Testing/Cracks/Crack_258.jpg,Training/Cracks/Crack_258.jpg,crack,Low,low,none,Narrow branching strip extending down center left
+Testing/Cracks/Crack_259.jpg,Training/Cracks/Crack_259.jpg,crack,Low,low,none,Fine tightly packed upper polygons above white flecks
+Testing/Cracks/Crack_290.jpg,Training/Cracks/Crack_290.jpg,crack,Low,low,none,Subtle irregular network across upper left gray area
+Testing/Cracks/Crack_292.jpg,Training/Cracks/Crack_292.jpg,crack,Low,low,none,Sparse faint seams amid coarse aggregate and light specks
+Testing/Cracks/Crack_296.jpg,Training/Cracks/Crack_296.jpg,crack,Low,low,none,Thin branching lines running down right of center
+Testing/Cracks/Crack_309.jpg,Training/Cracks/Crack_309.jpg,crack,Low,low,none,Small polygon outlines clustered along upper left
+Testing/Cracks/Crack_312.jpg,Training/Cracks/Crack_312.jpg,crack,Low,low,none,Brown slender vertical joints among wider gray cells
+Testing/Cracks/Crack_318.jpg,Training/Cracks/Crack_318.jpg,crack,Low,low,none,Fine mesh through bright patch at upper left
+Testing/Cracks/Crack_322.jpg,Training/Cracks/Crack_322.jpg,crack,Low,low,none,Sparse faint network below isolated pale stone
+Testing/Cracks/Crack_323.jpg,Training/Cracks/Crack_323.jpg,crack,Low,low,none,Low contrast fine polygons between scattered white flecks
+Testing/Cracks/Crack_33.jpg,Training/Cracks/Crack_33.jpg,crack,Low,low,none,Light angular lattice with tan joints toward lower right
+Testing/Cracks/Crack_332.jpg,Training/Cracks/Crack_332.jpg,crack,Low,low,none,Dense dark hairlines across upper center and rusty specks
+Testing/Cracks/Crack_336.jpg,Training/Cracks/Crack_336.jpg,crack,Low,low,none,Dark mesh around narrow rusty central strip
+Testing/Cracks/Crack_34.jpg,Training/Cracks/Crack_34.jpg,crack,Low,low,none,Pale elongated rectangles with orange junction near top
+Testing/Cracks/Crack_343.jpg,Training/Cracks/Crack_343.jpg,crack,Low,low,none,Fine crowded outlines across upper half and white flecks below
+Testing/Cracks/Crack_350.jpg,Training/Cracks/Crack_350.jpg,crack,Low,low,none,Dark thin cells in center beneath pale upper right corner
+Testing/Cracks/Crack_354.jpg,Training/Cracks/Crack_354.jpg,crack,Low,low,none,Hairline polygons under diagonal shade boundary
+Testing/Cracks/Crack_359.jpg,Training/Cracks/Crack_359.jpg,crack,Low,low,none,Scattered small tan scuffs amid faint branching
+Testing/Cracks/Crack_360.jpg,Training/Cracks/Crack_360.jpg,crack,High,high,C3,Localized chipped material and rough opening at center of branching mesh
+Testing/Cracks/Crack_37.jpg,Training/Cracks/Crack_37.jpg,crack,Low,low,none,Pale diagonal lattice with long thin joints
+Testing/Cracks/Crack_375.jpg,Training/Cracks/Crack_375.jpg,crack,Low,low,none,Tight dark network beneath bright upper left patch
+Testing/Cracks/Crack_39.jpg,Training/Cracks/Crack_39.jpg,crack,Low,low,none,Light rectangular network with tan intersections near bottom
+Testing/Cracks/Crack_390.jpg,Training/Cracks/Crack_390.jpg,crack,Low,low,none,Fine small polygons on left fading toward right
+Testing/Cracks/Crack_394.jpg,Training/Cracks/Crack_394.jpg,crack,Low,low,none,Shallow-looking dense dark mesh across upper right
+Testing/Cracks/Crack_4.jpg,Training/Cracks/Crack_4.jpg,crack,Low,low,none,Thin pale network on either side of bluish vertical band
+Testing/Cracks/Crack_402.jpg,Training/Cracks/Crack_402.jpg,crack,Low,low,none,Narrow dark network centered on rough gray pavement
+Testing/Cracks/Crack_404.jpg,Training/Cracks/Crack_404.jpg,crack,Low,low,none,Faint scattered lines and tiny reddish marks
+Testing/Cracks/Crack_410.jpg,Training/Cracks/Crack_410.jpg,crack,Low,low,none,Fine polygon outlines beside darker left border
+Testing/Cracks/Crack_415.jpg,Training/Cracks/Crack_415.jpg,crack,Low,low,none,Rust-colored narrow central joints with dark cells above
+Testing/Cracks/Crack_416.jpg,Training/Cracks/Crack_416.jpg,crack,Low,low,none,Small thin cells clustered toward upper left with tan flecks
+Testing/Cracks/Crack_419.jpg,Training/Cracks/Crack_419.jpg,crack,Low,low,none,Fine longitudinal band of interconnected seams
+Testing/Cracks/Crack_430.jpg,Training/Cracks/Crack_430.jpg,crack,Low,low,none,Dense dark cells with rusty junctions toward lower right
+Testing/Cracks/Crack_439.jpg,Training/Cracks/Crack_439.jpg,crack,Low,low,none,Thin branching outlines across diagonal blue shadow
+Testing/Cracks/Crack_440.jpg,Training/Cracks/Crack_440.jpg,crack,Low,low,none,Dark fine mesh near top above smoother shaded lower half
+Testing/Cracks/Crack_442.jpg,Training/Cracks/Crack_442.jpg,crack,Low,low,none,Closely packed narrow cells crossing diagonal shadow
+Testing/Cracks/Crack_459.jpg,Training/Cracks/Crack_459.jpg,crack,Low,low,none,Faint irregular seams with short brown vertical line at right
+Testing/Cracks/Crack_46.jpg,Training/Cracks/Crack_46.jpg,crack,Low,low,none,Tan narrow joints around rounded gray blocks
+Testing/Cracks/Crack_47.jpg,Training/Cracks/Crack_47.jpg,crack,Low,low,none,Light brown diagonal network of broad polygon outlines
+Testing/Cracks/Crack_477.jpg,Training/Cracks/Crack_477.jpg,crack,Low,low,none,Low contrast small cells spread across gray surface
+Testing/Cracks/Crack_48.jpg,Training/Cracks/Crack_48.jpg,crack,Low,low,none,Pale lattice of elongated cells with orange junctions
+Testing/Cracks/Crack_49.jpg,Training/Cracks/Crack_49.jpg,crack,Low,low,none,Fine diagonal pale mesh on gray background
+Testing/Cracks/Crack_499.jpg,Training/Cracks/Crack_499.jpg,crack,Low,low,none,Sparse thin polygon boundaries fading into bottom
+Testing/Cracks/Crack_50.jpg,Training/Cracks/Crack_50.jpg,crack,Low,low,none,Pale interlocking joints with tan branches at lower right
+Testing/Cracks/Crack_500.jpg,Training/Cracks/Crack_500.jpg,crack,Low,low,none,Very faint narrow branching on uniform gray pavement
+Testing/Cracks/Crack_52.jpg,Training/Cracks/Crack_52.jpg,crack,Low,low,none,Thin tan outlines around irregular broad cells
+Testing/Cracks/Crack_525.jpg,Training/Cracks/Crack_525.jpg,crack,Low,low,none,Dense dark polygon strip with rusty center and rough texture
+Testing/Cracks/Crack_533.jpg,Training/Cracks/Crack_533.jpg,crack,Low,low,none,Dark fine network with localized brown aggregate near middle
+Testing/Cracks/Crack_543.jpg,Training/Cracks/Crack_543.jpg,crack,Low,low,none,Fine interconnected outlines across top tapering downward
+Testing/Cracks/Crack_55.jpg,Training/Cracks/Crack_55.jpg,crack,Low,low,none,Tan seams bounding broad angular slabs on reddish surface
+Testing/Cracks/Crack_551.jpg,Training/Cracks/Crack_551.jpg,crack,Low,low,none,Small dark cells around a pale spot on right
+Testing/Cracks/Crack_552.jpg,Training/Cracks/Crack_552.jpg,crack,Low,low,none,Thin dense branching around central brown specks
+Testing/Cracks/Crack_562.jpg,Training/Cracks/Crack_562.jpg,crack,Low,low,none,Faint narrow longitudinal mesh left of center
+Testing/Cracks/Crack_57.jpg,Training/Cracks/Crack_57.jpg,crack,Low,low,none,Pale diagonal polygon boundaries across coarse gray surface
+Testing/Cracks/Crack_573.jpg,Training/Cracks/Crack_573.jpg,crack,Low,low,none,Narrow brown vertical seam at right beside faint cells
+Testing/Cracks/Crack_576.jpg,Training/Cracks/Crack_576.jpg,crack,Low,low,none,Thin rusty longitudinal joint separating two fine meshes
+Testing/Cracks/Crack_578.jpg,Training/Cracks/Crack_578.jpg,crack,Low,low,none,Dark tight polygon outlines above scattered tan grains
+Testing/Cracks/Crack_58.jpg,Training/Cracks/Crack_58.jpg,crack,Low,low,none,Light elongated lattice with tan crossing near middle
+Testing/Cracks/Crack_584.jpg,Training/Cracks/Crack_584.jpg,crack,Low,low,none,Fine irregular cells concentrated on left beside white spot
+Testing/Cracks/Crack_586.jpg,Training/Cracks/Crack_586.jpg,crack,Low,low,none,Faint branching network on right of gray surface
+Testing/Cracks/Crack_590.jpg,Training/Cracks/Crack_590.jpg,crack,Low,low,none,Narrow reddish diagonal line crossing fine upper mesh
+Testing/Cracks/Crack_598.jpg,Training/Cracks/Crack_598.jpg,crack,Low,low,none,Dense thin irregular polygons across most of frame
+Testing/Cracks/Crack_604.jpg,Training/Cracks/Crack_604.jpg,crack,Low,low,none,Large faint cells around two dark spots on left
+Testing/Cracks/Crack_61.jpg,Training/Cracks/Crack_61.jpg,crack,Low,low,none,Thin brownish joints separating large rounded outlines
+Testing/Cracks/Crack_627.jpg,Training/Cracks/Crack_627.jpg,crack,Low,low,none,Dark polygon mesh above brown diagonal lower seam
+Testing/Cracks/Crack_629.jpg,Training/Cracks/Crack_629.jpg,crack,Low,low,none,Small dark cells concentrated in upper center with rusty lower junction
+Testing/Cracks/Crack_63.jpg,Training/Cracks/Crack_63.jpg,crack,Low,low,none,Pale elongated irregular grid with narrow orange joints
+Testing/Cracks/Crack_631.jpg,Training/Cracks/Crack_631.jpg,crack,Low,low,none,Fine dark cell outlines concentrated on right half
+Testing/Cracks/Crack_633.jpg,Training/Cracks/Crack_633.jpg,crack,Low,low,none,Thin polygon outlines flanking a faint central brown seam
+Testing/Cracks/Crack_634.jpg,Training/Cracks/Crack_634.jpg,crack,Low,low,none,Narrow dark cells extending vertically at center right
+Testing/Cracks/Crack_635.jpg,Training/Cracks/Crack_635.jpg,crack,Low,low,none,Broad thin polygon boundaries with tan lower branches
+Testing/Cracks/Crack_640.jpg,Training/Cracks/Crack_640.jpg,crack,Low,low,none,Fine diagonal strip of cells across upper half
+Testing/Cracks/Crack_65.jpg,Training/Cracks/Crack_65.jpg,crack,Low,low,none,Faint brownish broad cells on pink gray pavement
+Testing/Cracks/Crack_650.jpg,Training/Cracks/Crack_650.jpg,crack,Low,low,none,Thin dark polygons above two rusty longitudinal lines
+Testing/Cracks/Crack_651.jpg,Training/Cracks/Crack_651.jpg,crack,Low,low,none,Faint branching lines descending from upper right
+Testing/Cracks/Crack_660.jpg,Training/Cracks/Crack_660.jpg,crack,Low,low,none,Low contrast fine mesh with reddish scuffed middle
+Testing/Cracks/Crack_670.jpg,Training/Cracks/Crack_670.jpg,crack,Low,low,none,Dark narrow network with brown central branches and white upper spot
+Testing/Cracks/Crack_671.jpg,Training/Cracks/Crack_671.jpg,crack,Low,low,none,Elongated fine cells with pale flecks along right edge
+Testing/Cracks/Crack_673.jpg,Training/Cracks/Crack_673.jpg,crack,Low,low,none,Sparse dark narrow cells concentrated near upper left
+Testing/Cracks/Crack_675.jpg,Training/Cracks/Crack_675.jpg,crack,Low,low,none,Very faint fine cells near top above dark scattered specks
+Testing/Cracks/Crack_677.jpg,Training/Cracks/Crack_677.jpg,crack,Low,low,none,Thin interconnected mesh across upper third
+Testing/Cracks/Crack_679.jpg,Training/Cracks/Crack_679.jpg,crack,Low,low,none,Fine central polygon network near small white mark on right
+Testing/Cracks/Crack_681.jpg,Training/Cracks/Crack_681.jpg,crack,Low,low,none,Thin dark cells with pale spots at right and lower edge
+Testing/Cracks/Crack_685.jpg,Training/Cracks/Crack_685.jpg,crack,Low,low,none,Narrow rusty branching strip through center beside white fleck
+Testing/Cracks/Crack_687.jpg,Training/Cracks/Crack_687.jpg,crack,Low,low,none,Faint diagonal joints across gray coarse surface
+Testing/Cracks/Crack_691.jpg,Training/Cracks/Crack_691.jpg,crack,Low,low,none,Fine branching near upper right above scattered dark spots
+Testing/Cracks/Crack_693.jpg,Training/Cracks/Crack_693.jpg,crack,Low,low,none,Thin irregular network across top with faint central brown line
+Testing/Cracks/Crack_698.jpg,Training/Cracks/Crack_698.jpg,crack,Low,low,none,Narrow dark cells on right beside tiny dark central mark
+Testing/Cracks/Crack_699.jpg,Training/Cracks/Crack_699.jpg,crack,Low,low,none,Faint branching near upper middle and brown scuffed band below
+Testing/Cracks/Crack_7.jpg,Training/Cracks/Crack_7.jpg,crack,Low,low,none,Pale thin lattice below triangular blue shadow
+Testing/Cracks/Crack_705.jpg,Training/Cracks/Crack_705.jpg,crack,Low,low,none,Brown angular narrow seams around lower central polygon
+Testing/Cracks/Crack_706.jpg,Training/Cracks/Crack_706.jpg,crack,Low,low,none,Thin dark branching on right beside coarse left area
+Testing/Cracks/Crack_710.jpg,Training/Cracks/Crack_710.jpg,crack,Low,low,none,Short rusty central seam below white road marking
+Testing/Cracks/Crack_711.jpg,Training/Cracks/Crack_711.jpg,crack,Low,low,none,Fine irregular joints beside broad worn white stripe
+Testing/Cracks/Crack_718.jpg,Training/Cracks/Crack_718.jpg,crack,Low,low,none,Dark narrow polygons occupying right half beside smooth left
+Testing/Cracks/Crack_724.jpg,Training/Cracks/Crack_724.jpg,crack,Low,low,none,Fine cells clustered at far right with scattered pale spots on left
+Testing/Cracks/Crack_729.jpg,Training/Cracks/Crack_729.jpg,crack,Low,low,none,Dense thin dark cells with reddish central longitudinal joints
+Testing/Cracks/Crack_732.jpg,Training/Cracks/Crack_732.jpg,crack,Low,low,none,Fine central mesh tapering toward lower edge
+Testing/Cracks/Crack_742.jpg,Training/Cracks/Crack_742.jpg,crack,High,high,C3,Chipped irregular polygon margins with missing fragments near lower right
+Testing/Cracks/Crack_745.jpg,Training/Cracks/Crack_745.jpg,crack,High,high,C3,Dense fractured plates with rough exposed material along central strip
+Testing/Cracks/Crack_752.jpg,Training/Cracks/Crack_752.jpg,crack,Low,low,none,Dense dark cells beside pale spots along left edge
+Testing/Cracks/Crack_760.jpg,Validation/Cracks/Crack_760.jpg,crack,Low,low,none,Faint broad network above scattered light patches
+Testing/Cracks/Crack_761.jpg,Training/Cracks/Crack_761.jpg,crack,Low,low,none,Dark fine mesh in upper right beside red yellow litter
+Testing/Cracks/Crack_762.jpg,Training/Cracks/Crack_762.jpg,crack,High,high,C3,Rough fragmented asphalt within dense dark network right of litter
+Testing/Cracks/Crack_764.jpg,Training/Cracks/Crack_764.jpg,crack,Low,low,none,Fine irregular cells around central pale patch
+Testing/Cracks/Crack_766.jpg,Training/Cracks/Crack_766.jpg,crack,Low,low,none,Thin diagonal band of polygon seams tapering lower left
+Testing/Cracks/Crack_772.jpg,Training/Cracks/Crack_772.jpg,crack,Low,low,none,Narrow dark longitudinal joint near right edge with branching
+Testing/Cracks/Crack_777.jpg,Training/Cracks/Crack_777.jpg,crack,Low,low,none,Fine diagonal mesh concentrated on left and lower middle
+Testing/Cracks/Crack_781.jpg,Training/Cracks/Crack_781.jpg,crack,Low,low,none,Faint fine central network with scattered reddish grains
+Testing/Cracks/Crack_782.jpg,Training/Cracks/Crack_782.jpg,crack,Low,low,none,Sparse narrow central seams amid dark specks
+Testing/Cracks/Crack_785.jpg,Training/Cracks/Crack_785.jpg,crack,Low,low,none,Thin dark polygon outlines descending along right half
+Testing/Cracks/Crack_81.jpg,Training/Cracks/Crack_81.jpg,crack,Low,low,none,Pale tightly packed lattice with orange joints toward right
+Testing/Cracks/Crack_810.jpg,Training/Cracks/Crack_810.jpg,crack,Low,low,none,Fine dark network on right beside smoother left and pale flecks
+Testing/Cracks/Crack_812.jpg,Training/Cracks/Crack_812.jpg,crack,Low,low,none,Thin central strip of polygons around rusty specks
+Testing/Cracks/Crack_813.jpg,Training/Cracks/Crack_813.jpg,crack,Low,low,none,Narrow dark cells concentrated on right of center
+Testing/Cracks/Crack_817.jpg,Training/Cracks/Crack_817.jpg,crack,Low,low,none,Thin network strip through middle with dark spots to left
+Testing/Cracks/Crack_820.jpg,Training/Cracks/Crack_820.jpg,crack,Low,low,none,Dense fine polygon strip with reddish central joints
+Testing/Cracks/Crack_822.jpg,Training/Cracks/Crack_822.jpg,crack,Low,low,none,Dark small cells along right edge beside sparse left seams
+Testing/Cracks/Crack_825.jpg,Training/Cracks/Crack_825.jpg,crack,Low,low,none,Fine upper network above smoother gray lower area
+Testing/Cracks/Crack_827.jpg,Training/Cracks/Crack_827.jpg,crack,High,high,C3,Crumbled angular fragments concentrated in central cracked strip
+Testing/Cracks/Crack_832.jpg,Training/Cracks/Crack_832.jpg,crack,Low,low,none,Dark fine network on right with pale spots and rough lower area
+Testing/Cracks/Crack_834.jpg,Training/Cracks/Crack_834.jpg,crack,Low,low,none,Narrow diagonal polygon strip from upper left to lower right
+Testing/Cracks/Crack_838.jpg,Training/Cracks/Crack_838.jpg,crack,Low,low,none,Faint sparse irregular branching across central gray surface
+Testing/Cracks/Crack_850.jpg,Training/Cracks/Crack_850.jpg,crack,Low,low,none,Dark narrow polygon network on left tapering toward smooth right
+Testing/Cracks/Crack_851.jpg,Training/Cracks/Crack_851.jpg,crack,Low,low,none,Fine dark right-hand mesh beside pale spot at lower center
+Testing/Cracks/Crack_856.jpg,Training/Cracks/Crack_856.jpg,crack,Low,low,none,Low contrast central branching with pale upper left surface
+Testing/Cracks/Crack_858.jpg,Training/Cracks/Crack_858.jpg,crack,Low,low,none,Thin polygon outlines surrounding scattered rusty aggregate at right
+Testing/Cracks/Crack_859.jpg,Testing/Cracks/Crack_859.jpg,crack,Low,low,none,Fine broad cells around reddish speckled center
+Testing/Cracks/Crack_869.jpg,Validation/Cracks/Crack_869.jpg,crack,Low,low,none,Dense narrow branching around coarse central patch
+Testing/Cracks/Crack_87.jpg,Training/Cracks/Crack_87.jpg,crack,Low,low,none,Pale angular joints with elongated blocks near top
+Testing/Cracks/Crack_871.jpg,Testing/Cracks/Crack_871.jpg,crack,High,high,C3,Broken irregular margins and exposed loose-looking aggregate at center of crack network
+Testing/Cracks/Crack_875.jpg,Validation/Cracks/Crack_875.jpg,crack,Low,low,none,Dense narrow central polygon band between smoother gray margins
+Testing/Cracks/Crack_883.jpg,Training/Cracks/Crack_883.jpg,crack,Low,low,none,Faint thin network around slightly darker central patch

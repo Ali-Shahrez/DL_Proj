@@ -1,0 +1,151 @@
+rel,path,cls,severity,confidence,criteria_met,cue
+Validation/Cracks/Crack_1017.jpg,Training/Cracks/Crack_1017.jpg,crack,Low,high,none,Shallow polygonal lines on coarse pale asphalt show no clear opening or offset.
+Validation/Cracks/Crack_1018.jpg,Training/Cracks/Crack_1018.jpg,crack,Low,medium,none,A rough dark strip on the right contains branching hairlines without a distinct cavity.
+Validation/Cracks/Crack_1043.jpg,Training/Cracks/Crack_1043.jpg,crack,Low,high,none,Rounded interconnected cracks near the upper center have chipped but apparently level margins.
+Validation/Cracks/Crack_1050.jpg,Training/Cracks/Crack_1050.jpg,crack,Low,high,none,Faint broken lines near the upper left fade into granular pavement without a step.
+Validation/Cracks/Crack_1054.jpg,Training/Cracks/Crack_1054.jpg,crack,Low,high,none,Fine angular cracks surround a rough central strip with no evident void.
+Validation/Cracks/Crack_1085.jpg,Training/Cracks/Crack_1085.jpg,crack,Low,high,none,Small polygons on the left and upper edge remain apparently flush with the surrounding asphalt.
+Validation/Cracks/Crack_1087.jpg,Training/Cracks/Crack_1087.jpg,crack,Low,high,none,A diffuse mesh across the upper half has thin seams rather than discernible depth.
+Validation/Cracks/Crack_1088.jpg,Training/Cracks/Crack_1088.jpg,crack,Low,high,none,Dense small cells on the right contrast with smoother left pavement but lack a clear gap.
+Validation/Cracks/Crack_11.jpg,Training/Cracks/Crack_11.jpg,crack,Low,high,none,Pale narrow rectangular seams on dark pavement appear filled and level.
+Validation/Cracks/Crack_1128.jpg,Training/Cracks/Crack_1128.jpg,crack,Low,high,none,Brownish polygon boundaries on blue-gray asphalt show edge wear without a visible cavity.
+Validation/Cracks/Crack_1139.jpg,Training/Cracks/Crack_1139.jpg,crack,Low,high,none,Longitudinal branching cracks flank a dark strip on the right without obvious displacement.
+Validation/Cracks/Crack_1144.jpg,Training/Cracks/Crack_1144.jpg,crack,Low,high,none,A narrow band of irregular cells near the center shows brown edge flecks but no definite opening.
+Validation/Cracks/Crack_1148.jpg,Training/Cracks/Crack_1148.jpg,crack,Low,high,none,Rough interconnected lines near the upper edge continue down a worn strip without clear depth.
+Validation/Cracks/Crack_1159.jpg,Training/Cracks/Crack_1159.jpg,crack,Low,high,none,A diagonal zigzag crosses pale pavement with fine side branches and no discernible step.
+Validation/Cracks/Crack_1160.jpg,Training/Cracks/Crack_1160.jpg,crack,Low,high,none,A dark textured central band contains faint longitudinal fissures without exposed interior walls.
+Validation/Cracks/Crack_1164.jpg,Training/Cracks/Crack_1164.jpg,crack,Low,high,none,Scattered short dark fissures and reddish flecks in coarse asphalt have no clear offset.
+Validation/Cracks/Crack_117.jpg,Training/Cracks/Crack_117.jpg,crack,Low,high,none,Light-colored polygon outlines form a continuous grid on apparently flat dark asphalt.
+Validation/Cracks/Crack_1184.jpg,Training/Cracks/Crack_1184.jpg,crack,Low,low,none,Dark irregular polygon seams near the top have worn edges but uncertain interior depth.
+Validation/Cracks/Crack_1185.jpg,Training/Cracks/Crack_1185.jpg,crack,Low,medium,none,A branching network with reddish chipped intersections shows no definite void beneath the edges.
+Validation/Cracks/Crack_1221.jpg,Training/Cracks/Crack_1221.jpg,crack,Low,high,none,Sparse branching hairlines on the right border a smoother center without displacement.
+Validation/Cracks/Crack_1223.jpg,Training/Cracks/Crack_1223.jpg,crack,Low,high,none,A horizontal transition from pale to dark coarse pavement contains shallow-looking interconnected cracks.
+Validation/Cracks/Crack_1237.jpg,Training/Cracks/Crack_1237.jpg,crack,Low,medium,none,A central strip of coarse fractured texture has ragged boundaries but no definite open cavity.
+Validation/Cracks/Crack_1247.jpg,Training/Cracks/Crack_1247.jpg,crack,Low,medium,none,Dense shallow-looking polygon seams occupy the left side beside smoother granular asphalt.
+Validation/Cracks/Crack_125.jpg,Training/Cracks/Crack_125.jpg,crack,Low,high,none,Thin pale lines form elongated cells on a dark surface with apparently filled joints.
+Validation/Cracks/Crack_1269.jpg,Training/Cracks/Crack_1269.jpg,crack,Low,high,none,A mottled network of tan seams blends into coarse pavement at right without a clear step.
+Validation/Cracks/Crack_1278.jpg,Training/Cracks/Crack_1278.jpg,crack,Low,high,none,Tan granular material traces irregular cells on the left without an identifiable open gap.
+Validation/Cracks/Crack_1310.jpg,Training/Cracks/Crack_1310.jpg,crack,Low,low,none,Faint reddish branching lines on dark pavement are poorly contrasted and depth cannot be established.
+Validation/Cracks/Crack_132.jpg,Training/Cracks/Crack_132.jpg,crack,Low,high,none,Pale rectangular and polygonal seams on blue-gray asphalt show no visible offset.
+Validation/Cracks/Crack_1342.jpg,Training/Cracks/Crack_1342.jpg,crack,Low,high,none,A diffuse web of fine dark cracks crosses gray pavement without a discernible cavity.
+Validation/Cracks/Crack_1346.jpg,Training/Cracks/Crack_1346.jpg,crack,Low,high,none,Closely spaced faint polygons on the right remain surface lines with no clear step.
+Validation/Cracks/Crack_1361.jpg,Training/Cracks/Crack_1361.jpg,crack,Low,high,none,Scattered branching fine lines across gritty gray asphalt lack obvious separated edges.
+Validation/Cracks/Crack_1365.jpg,Training/Cracks/Crack_1365.jpg,crack,Low,high,none,Two irregular longitudinal seams converge near a darker worn area without definite depth.
+Validation/Cracks/Crack_1377.jpg,Training/Cracks/Crack_1377.jpg,crack,Low,high,none,Several slender roughly parallel cracks descend through speckled pavement without visible offset.
+Validation/Cracks/Crack_1388.jpg,Training/Cracks/Crack_1388.jpg,crack,Low,high,none,A diagonal branching seam runs from upper left toward the right edge without an identifiable void.
+Validation/Cracks/Crack_140.jpg,Training/Cracks/Crack_140.jpg,crack,Low,high,none,Large angular cells have pale or dark boundaries but no clear vertical separation.
+Validation/Cracks/Crack_1418.jpg,Validation/Cracks/Crack_1418.jpg,crack,Low,high,none,Brown narrow branching cracks descend near the left side with no apparent step.
+Validation/Cracks/Crack_1429.jpg,Training/Cracks/Crack_1429.jpg,crack,Low,low,none,Two curved brown fissures have visibly eroded margins but their interior depth is uncertain.
+Validation/Cracks/Crack_1441.jpg,Testing/Cracks/Crack_1441.jpg,crack,Low,high,none,A fine polygon network extends from the upper road edge toward a central branching line without displacement.
+Validation/Cracks/Crack_1443.jpg,Validation/Cracks/Crack_1443.jpg,crack,Low,high,none,Thin angular cells near the far edge of the road taper into smoother foreground without open gaps.
+Validation/Cracks/Crack_1456.jpg,Training/Cracks/Crack_1456.jpg,crack,Low,high,none,A reddish central branching seam intersects faint polygons with no clear cavity.
+Validation/Cracks/Crack_146.jpg,Testing/Cracks/Crack_146.jpg,crack,Low,medium,none,Angular dark cells on coarse asphalt have pale edge traces but no definite exposed interior.
+Validation/Cracks/Crack_149.jpg,Validation/Cracks/Crack_149.jpg,crack,Low,high,none,A mixture of pale seams and darker polygon outlines remains apparently level across the surface.
+Validation/Cracks/Crack_1497.jpg,Training/Cracks/Crack_1497.jpg,crack,Low,high,none,Small polygon cracks run beside a dark diagonal strip without a clear step between sides.
+Validation/Cracks/Crack_150.jpg,Testing/Cracks/Crack_150.jpg,crack,Low,high,none,Pale granular edges outline numerous irregular cells without definite depth.
+Validation/Cracks/Crack_1537.jpg,Validation/Cracks/Crack_1537.jpg,crack,Low,high,none,Faint polygonal fissures beside scattered dark spots show no visible opening.
+Validation/Cracks/Crack_1540.jpg,Training/Cracks/Crack_1540.jpg,crack,Low,high,none,Fine low-contrast cells on gray asphalt have no obvious separation or displacement.
+Validation/Cracks/Crack_156.jpg,Training/Cracks/Crack_156.jpg,crack,Low,high,none,Light-edged angular cracks on coarse pavement form a mesh without a clear void.
+Validation/Cracks/Crack_1563.jpg,Validation/Cracks/Crack_1563.jpg,crack,Low,high,none,A winding vertical seam branches into broad cells on smooth gray asphalt without a visible step.
+Validation/Cracks/Crack_1565.jpg,Training/Cracks/Crack_1565.jpg,crack,Low,high,none,Large irregular polygons and a central darker junction appear flush rather than displaced.
+Validation/Cracks/Crack_1567.jpg,Testing/Cracks/Crack_1567.jpg,crack,Low,high,none,Thin dark interconnected lines near the top extend into a sparse lower network without depth.
+Validation/Cracks/Crack_1579.jpg,Validation/Cracks/Crack_1579.jpg,crack,Low,high,none,Broad polygon outlines and several horizontal branches remain narrow surface seams.
+Validation/Cracks/Crack_1603.jpg,Training/Cracks/Crack_1603.jpg,crack,Low,low,none,Dark branching joints around large cells beside a twig have uncertain depth but no distinct cavity.
+Validation/Cracks/Crack_1623.jpg,Testing/Cracks/Crack_1623.jpg,crack,High,high,C1,A pronounced jagged longitudinal fissure on the right shows a dark recessed interior between pavement edges.
+Validation/Cracks/Crack_1660.jpg,Validation/Cracks/Crack_1660.jpg,crack,Low,medium,none,Irregular cells along the left have dark worn junctions with no definite interior wall visible.
+Validation/Cracks/Crack_1665.jpg,Training/Cracks/Crack_1665.jpg,crack,Low,medium,none,Several long narrow fissures on an obliquely viewed pale surface show no clear offset.
+Validation/Cracks/Crack_1708.jpg,Testing/Cracks/Crack_1708.jpg,crack,Low,high,none,A slender longitudinal crack crosses bands of cast shadow without an identifiable step.
+Validation/Cracks/Crack_1715.jpg,Validation/Cracks/Crack_1715.jpg,crack,Low,low,none,A transverse dark seam crosses the shadowed roadway but a recessed interior is not clearly resolved.
+Validation/Cracks/Crack_1723.jpg,Training/Cracks/Crack_1723.jpg,crack,Low,high,none,Two winding vertical lines on shaded asphalt remain narrow without visible displacement.
+Validation/Cracks/Crack_1740.jpg,Testing/Cracks/Crack_1740.jpg,crack,Low,low,none,A blurred dark transverse band has indistinct margins so an actual opening cannot be confirmed.
+Validation/Cracks/Crack_1762.jpg,Validation/Cracks/Crack_1762.jpg,crack,Low,low,none,A ragged transverse seam crosses a painted lane marking with uncertain depth near its right end.
+Validation/Cracks/Crack_1795.jpg,Training/Cracks/Crack_1795.jpg,crack,High,high,C1,A jagged transverse crack has a distinct recessed dark slot along the lit pavement edges.
+Validation/Cracks/Crack_1809.jpg,Testing/Cracks/Crack_1809.jpg,crack,High,high,C1,A transverse fissure opens into a dark triangular cavity with a sharply defined broken edge.
+Validation/Cracks/Crack_1839.jpg,Validation/Cracks/Crack_1839.jpg,crack,Low,medium,none,A gently curving diagonal crack on tan asphalt has a narrow dark trace without clear depth.
+Validation/Cracks/Crack_1844.jpg,Training/Cracks/Crack_1844.jpg,crack,Low,low,none,A transverse zigzag near a white marking has dark margins but no definite interior visible.
+Validation/Cracks/Crack_1848.jpg,Testing/Cracks/Crack_1848.jpg,crack,Low,high,none,A branching seam beside a pale linear road marking has no discernible vertical offset.
+Validation/Cracks/Crack_1853.jpg,Validation/Cracks/Crack_1853.jpg,crack,Low,high,none,A fine pale diagonal line crosses coarse uniform asphalt without visible separation.
+Validation/Cracks/Crack_1857.jpg,Training/Cracks/Crack_1857.jpg,crack,Low,high,none,A thin branching transverse crack beside a white lane stripe appears nearly flush.
+Validation/Cracks/Crack_188.jpg,Testing/Cracks/Crack_188.jpg,crack,Low,low,none,Rough reddish fractured asphalt contains intersecting dark seams whose depth is not clearly distinguishable.
+Validation/Cracks/Crack_1899.jpg,Validation/Cracks/Crack_1899.jpg,crack,High,high,C1,The jagged crack crossing a yellow stripe shows a dark recessed gap between pale broken lips.
+Validation/Cracks/Crack_1902.jpg,Training/Cracks/Crack_1902.jpg,crack,Low,high,none,A faint diagonal crack crosses the lighter road surface near a yellow edge line without a clear step.
+Validation/Cracks/Crack_1920.jpg,Testing/Cracks/Crack_1920.jpg,crack,Low,low,none,A sharply zigzagging dark seam shows blurred edges that prevent confirmation of a recessed void.
+Validation/Cracks/Crack_1929.jpg,Validation/Cracks/Crack_1929.jpg,crack,Low,medium,none,A curved crack rises into an arch with thin dark margins and no evident displacement.
+Validation/Cracks/Crack_1945.jpg,Training/Cracks/Crack_1945.jpg,crack,Low,low,none,Several branching cracks enclose elongated cells with dark material at the upper seam but uncertain depth.
+Validation/Cracks/Crack_1950.jpg,Testing/Cracks/Crack_1950.jpg,crack,Low,high,none,Two nearly horizontal narrow brown cracks cross dark asphalt without visible offset.
+Validation/Cracks/Crack_1956.jpg,Validation/Cracks/Crack_1956.jpg,crack,Low,high,none,A thin vertical crack at the far right intersects a faint horizontal trace without a discernible gap.
+Validation/Cracks/Crack_1957.jpg,Training/Cracks/Crack_1957.jpg,crack,Low,medium,none,An irregular shallow-looking transverse line has a small dark junction but no clear interior.
+Validation/Cracks/Crack_1976.jpg,Testing/Cracks/Crack_1976.jpg,crack,Low,medium,none,A hump-shaped crack has a few pale chipped flecks along its edges without definite depth.
+Validation/Cracks/Crack_1980.jpg,Validation/Cracks/Crack_1980.jpg,crack,Low,high,none,Two narrow diagonals meet near the top to form a pointed outline without a visible step.
+Validation/Cracks/Crack_1991.jpg,Training/Cracks/Crack_1991.jpg,crack,Low,high,none,A branching horizontal zigzag and separate lower line have thin dark edges without clear openings.
+Validation/Cracks/Crack_1995.jpg,Testing/Cracks/Crack_1995.jpg,crack,Low,medium,none,A sharply angular transverse fissure forms a V with no definite exposed interior wall.
+Validation/Cracks/Crack_204.jpg,Validation/Cracks/Crack_204.jpg,crack,Low,medium,none,A dense coarse polygon network at left has chipped seams but no clearly recessed cavity.
+Validation/Cracks/Crack_212.jpg,Training/Cracks/Crack_212.jpg,crack,Low,high,none,Fine irregular polygons spread across pale pavement and fade toward the bottom without offset.
+Validation/Cracks/Crack_231.jpg,Testing/Cracks/Crack_231.jpg,crack,Low,high,none,A reddish network of small cells on darker asphalt has granular joints but no obvious void.
+Validation/Cracks/Crack_233.jpg,Validation/Cracks/Crack_233.jpg,crack,Low,medium,none,Dense brownish and dark polygon seams on the left border smoother pavement without clear depth.
+Validation/Cracks/Crack_241.jpg,Training/Cracks/Crack_241.jpg,crack,Low,high,none,A fine mesh surrounds a dark spot on gray pavement with apparently level edges.
+Validation/Cracks/Crack_252.jpg,Testing/Cracks/Crack_252.jpg,crack,Low,high,none,Branching polygon lines on the left pass two white flecks without visible separation.
+Validation/Cracks/Crack_265.jpg,Training/Cracks/Crack_265.jpg,crack,Low,high,none,Dark fine cells in the upper area extend into reddish seams below without a clear step.
+Validation/Cracks/Crack_284.jpg,Validation/Cracks/Crack_284.jpg,crack,Low,high,none,Short parallel cracks cross a rough brown scuffed area at the bottom without definite cavity.
+Validation/Cracks/Crack_286.jpg,Training/Cracks/Crack_286.jpg,crack,Low,high,none,Sparse fine fissures on the right of a smoother surface have no visible vertical displacement.
+Validation/Cracks/Crack_288.jpg,Testing/Cracks/Crack_288.jpg,crack,Low,high,none,Faint reddish polygon seams surround pale specks on granular asphalt without clear depth.
+Validation/Cracks/Crack_291.jpg,Validation/Cracks/Crack_291.jpg,crack,Low,high,none,A narrow winding seam on the left leads toward small cells above without an open gap.
+Validation/Cracks/Crack_310.jpg,Training/Cracks/Crack_310.jpg,crack,Low,high,none,An irregular mesh on blue-gray pavement has rusty edge traces and scattered pale flecks without offset.
+Validation/Cracks/Crack_314.jpg,Testing/Cracks/Crack_314.jpg,crack,Low,high,none,Thin intersecting lines around a tan spot form shallow-looking cells without a distinct void.
+Validation/Cracks/Crack_344.jpg,Validation/Cracks/Crack_344.jpg,crack,Low,medium,none,A compact strip of dark polygon seams near the left edge has rough but apparently flush margins.
+Validation/Cracks/Crack_361.jpg,Training/Cracks/Crack_361.jpg,crack,Low,low,none,A dark fractured strip ends near a brown chipped spot at the bottom with uncertain cavity depth.
+Validation/Cracks/Crack_369.jpg,Testing/Cracks/Crack_369.jpg,crack,Low,high,none,Angular cells across the upper left meet a long fine central seam without a clear step.
+Validation/Cracks/Crack_381.jpg,Validation/Cracks/Crack_381.jpg,crack,Low,high,none,Several polygonal cracks on gray asphalt surround a dark bluish spot without obvious opening.
+Validation/Cracks/Crack_41.jpg,Training/Cracks/Crack_41.jpg,crack,Low,high,none,Tan material fills an extensive angular network on dark pavement with no visible recessed interior.
+Validation/Cracks/Crack_414.jpg,Training/Cracks/Crack_414.jpg,crack,Low,high,none,Fine cells near the top and rough reddish seams below show no definite displacement.
+Validation/Cracks/Crack_428.jpg,Testing/Cracks/Crack_428.jpg,crack,Low,high,none,Dark angular cracks on the right flank smoother asphalt at left without exposed interior walls.
+Validation/Cracks/Crack_460.jpg,Validation/Cracks/Crack_460.jpg,crack,Low,medium,none,A dense irregular network extends around a smoother central strip without clear offset.
+Validation/Cracks/Crack_465.jpg,Training/Cracks/Crack_465.jpg,crack,Low,medium,none,Coarse small cells on the left and a longitudinal seam at right have no definite cavity.
+Validation/Cracks/Crack_483.jpg,Testing/Cracks/Crack_483.jpg,crack,Low,low,none,A mostly smooth dim surface has only faint possible hairlines around a dark spot so the crack class is uncertain.
+Validation/Cracks/Crack_514.jpg,Validation/Cracks/Crack_514.jpg,crack,Low,medium,none,Large irregular cells near the lower left intersect narrow seams without clear depth.
+Validation/Cracks/Crack_530.jpg,Training/Cracks/Crack_530.jpg,crack,Low,medium,none,A central strip of densely branching cracks has eroded margins but no definite open gap.
+Validation/Cracks/Crack_556.jpg,Testing/Cracks/Crack_556.jpg,crack,Low,high,none,Two faint longitudinal cracks border a smoother strip with scattered white flecks and no step.
+Validation/Cracks/Crack_574.jpg,Training/Cracks/Crack_574.jpg,crack,Low,high,none,Dark rounded cells near the upper edge taper into worn reddish seams below without a visible void.
+Validation/Cracks/Crack_585.jpg,Validation/Cracks/Crack_585.jpg,crack,Low,high,none,An oblique band of interlocking cracks crosses gray asphalt with no discernible offset.
+Validation/Cracks/Crack_602.jpg,Training/Cracks/Crack_602.jpg,crack,Low,high,none,A concentrated patch of polygon lines on the left fades into smoother right pavement without depth.
+Validation/Cracks/Crack_618.jpg,Testing/Cracks/Crack_618.jpg,crack,Low,high,none,Closely spaced dark cells in the right half have granular but apparently level boundaries.
+Validation/Cracks/Crack_624.jpg,Training/Cracks/Crack_624.jpg,crack,Low,high,none,Angular cracks cluster along the right edge beside a narrow smoother central area without a clear opening.
+Validation/Cracks/Crack_636.jpg,Validation/Cracks/Crack_636.jpg,crack,Low,medium,none,An extensive network of dark rounded cells has distinct outlines but no identifiable recessed interior.
+Validation/Cracks/Crack_652.jpg,Training/Cracks/Crack_652.jpg,crack,Low,high,none,A diagonal transition from dense cells to sparse seams shows no visible displacement.
+Validation/Cracks/Crack_659.jpg,Testing/Cracks/Crack_659.jpg,crack,Low,high,none,Faint vertical branching cracks surround scattered black specks without clear depth.
+Validation/Cracks/Crack_663.jpg,Validation/Cracks/Crack_663.jpg,crack,Low,low,none,Very thin poorly contrasted lines near the bottom and right are difficult to distinguish from texture but show no definite gap.
+Validation/Cracks/Crack_668.jpg,Training/Cracks/Crack_668.jpg,crack,Low,high,none,A longitudinal band of dark cells on the left borders smooth gray asphalt without offset.
+Validation/Cracks/Crack_688.jpg,Training/Cracks/Crack_688.jpg,crack,Low,high,none,Sparse reddish longitudinal traces and a pale fleck on otherwise smooth asphalt show no clear opening.
+Validation/Cracks/Crack_701.jpg,Testing/Cracks/Crack_701.jpg,crack,Low,high,none,Small polygon cracks near the upper center branch into two slender lower seams without a step.
+Validation/Cracks/Crack_702.jpg,Validation/Cracks/Crack_702.jpg,crack,Low,high,none,A faint curved seam near the right edge and short central branches remain apparently flush.
+Validation/Cracks/Crack_704.jpg,Training/Cracks/Crack_704.jpg,crack,Low,high,none,Two longitudinal cracks with tan chipped margins enclose irregular cells without a definite void.
+Validation/Cracks/Crack_713.jpg,Testing/Cracks/Crack_713.jpg,crack,Low,high,none,A pale worn vertical strip separates dark polygon seams with no clear height difference.
+Validation/Cracks/Crack_72.jpg,Validation/Cracks/Crack_72.jpg,crack,Low,high,none,Fine pale diagonal cells in blue-gray asphalt appear filled rather than open.
+Validation/Cracks/Crack_740.jpg,Training/Cracks/Crack_740.jpg,crack,Low,low,none,A dark fractured patch near the upper right has chipped reddish edges but uncertain interior depth.
+Validation/Cracks/Crack_768.jpg,Training/Cracks/Crack_768.jpg,crack,Low,high,none,Sparse elongated cells flank a smooth central strip with pale marks and no obvious step.
+Validation/Cracks/Crack_769.jpg,Testing/Cracks/Crack_769.jpg,crack,Low,high,none,Fine branching lines along both sides of scattered pale spots remain surface traces.
+Validation/Cracks/Crack_776.jpg,Validation/Cracks/Crack_776.jpg,crack,Low,high,none,A narrow dark network runs beside a pale worn stripe at left without visible displacement.
+Validation/Cracks/Crack_793.jpg,Training/Cracks/Crack_793.jpg,crack,Low,low,none,A diagonal chain of large rounded cells has brown worn edges but uncertain gap depth.
+Validation/Cracks/Crack_80.jpg,Training/Cracks/Crack_80.jpg,crack,Low,high,none,Pale tan seams form a dense rectangular mesh with a star-shaped junction and no visible step.
+Validation/Cracks/Crack_808.jpg,Training/Cracks/Crack_808.jpg,crack,Low,high,none,Elongated branching cells near the center taper into thin brown lines without a cavity.
+Validation/Cracks/Crack_833.jpg,Testing/Cracks/Crack_833.jpg,crack,Low,medium,none,A dense dark network on the right contains rough junctions but no definite open interior.
+Validation/Cracks/Crack_846.jpg,Validation/Cracks/Crack_846.jpg,crack,Low,high,none,A strip of small cells on the left contrasts with smoother speckled pavement at right without offset.
+Validation/Cracks/Crack_874.jpg,Training/Cracks/Crack_874.jpg,crack,Low,medium,none,A narrow vertical fractured band with reddish flecks has no clearly separated pavement edges.
+Validation/Cracks/Crack_877.jpg,Testing/Cracks/Crack_877.jpg,crack,Low,high,none,Rounded dark cells across the upper area blend into a rough reddish lower patch without a visible gap.
+Validation/Cracks/Crack_882.jpg,Validation/Cracks/Crack_882.jpg,crack,Low,high,none,An oblique network near the left borders smoother pavement on the right with no clear step.
+Validation/Cracks/Crack_899.jpg,Training/Cracks/Crack_899.jpg,crack,Low,high,none,A pale scuffed central patch is surrounded by fine polygon cracks without obvious depth.
+Validation/Cracks/Crack_90.jpg,Testing/Cracks/Crack_90.jpg,crack,Low,high,none,Pale angular seams cover dark pavement and meet a blue shadow at the bottom without displacement.
+Validation/Cracks/Crack_900.jpg,Validation/Cracks/Crack_900.jpg,crack,Low,high,none,A diffuse mesh of narrow dark cracks crosses gray asphalt without discernible recessed walls.
+Validation/Cracks/Crack_903.jpg,Training/Cracks/Crack_903.jpg,crack,Low,high,none,Small irregular cells and a reddish spot on the right show no obvious opening.
+Validation/Cracks/Crack_925.jpg,Testing/Cracks/Crack_925.jpg,crack,Low,high,none,A dense upper network fades toward a pale scuff and dark speck below without offset.
+Validation/Cracks/Crack_959.jpg,Validation/Cracks/Crack_959.jpg,crack,Low,high,none,A diagonal band of fine polygon cracks on the left gives way to smoother asphalt without a step.
+Validation/Cracks/Crack_975.jpg,Training/Cracks/Crack_975.jpg,crack,Low,high,none,A winding narrow fissure descends toward the lower right with no clear void.
+Validation/Cracks/Crack_977.jpg,Testing/Cracks/Crack_977.jpg,crack,Low,high,none,A slender branching seam beside a dark stain has no visible vertical separation.
+Validation/Cracks/Crack_984.jpg,Validation/Cracks/Crack_984.jpg,crack,Low,low,none,Sparse faint cracks on rough gray pavement are hard to distinguish from aggregate but no opening is clear.
+Validation/Cracks/Crack_989.jpg,Training/Cracks/Crack_989.jpg,crack,Low,high,none,A broken vertical line near the upper center and faint lower branches show no discernible gap.
+Validation/Cracks/Crack_99.jpg,Testing/Cracks/Crack_99.jpg,crack,Low,high,none,Light tan polygon outlines on dark asphalt remain apparently filled even beside the bottom shadow.
+Validation/Cracks/Crack_992.jpg,Training/Cracks/Crack_992.jpg,crack,Low,high,none,Long reddish seams divide small irregular cells with no clear recessed interior.
+Validation/Cracks/Crack_996.jpg,Validation/Cracks/Crack_996.jpg,crack,Low,high,none,A vertical network of angular cells on the right borders smoother left asphalt without displacement.
+Validation/Cracks/Crack_998.jpg,Training/Cracks/Crack_998.jpg,crack,Low,medium,none,Dense dark polygon boundaries around a central worn strip have no definite visible cavity.
+Validation/Cracks/Crack_999.jpg,Testing/Cracks/Crack_999.jpg,crack,Low,medium,none,Large rounded cells on the left meet smaller dark cells at right without a clear step.
+Validation/Pothole/Pothole_1509.jpg,Training/Pothole/Pothole_1509.jpg,pothole,Low,medium,none,A single pale exposed patch has ragged shallow-looking margins without steep walls or definite surrounding breakup.

@@ -1,0 +1,151 @@
+rel,path,cls,severity,confidence,criteria_met,cue
+Testing/Cracks/Crack_1220.jpg,Training/Cracks/Crack_1220.jpg,crack,Low,low,none,Fine branching concentrated at upper right
+Testing/Cracks/Crack_1225.jpg,Training/Cracks/Crack_1225.jpg,crack,Low,low,none,Dark polygon outlines on left fading toward pale right
+Testing/Cracks/Crack_1229.jpg,Training/Cracks/Crack_1229.jpg,crack,Low,low,none,Narrow interconnected fractures along left border
+Testing/Cracks/Crack_1233.jpg,Training/Cracks/Crack_1233.jpg,crack,Low,low,none,Irregular mesh across center left with intact right strip
+Testing/Cracks/Crack_124.jpg,Training/Cracks/Crack_124.jpg,crack,Low,low,none,Pale fine polygon seams across dark gray surface
+Testing/Cracks/Crack_1243.jpg,Training/Cracks/Crack_1243.jpg,crack,Low,low,none,Small branching cluster near upper middle
+Testing/Cracks/Crack_1244.jpg,Training/Cracks/Crack_1244.jpg,crack,Low,low,none,Thin curved branches around central pale aggregate
+Testing/Cracks/Crack_1251.jpg,Training/Cracks/Crack_1251.jpg,crack,Low,low,none,Faint narrow web through coarse mottled asphalt
+Testing/Cracks/Crack_1254.jpg,Training/Cracks/Crack_1254.jpg,crack,Low,low,none,Light tan fine seams scattered through rough surface
+Testing/Cracks/Crack_1266.jpg,Training/Cracks/Crack_1266.jpg,crack,Low,low,none,Dark narrow network concentrated on right half
+Testing/Cracks/Crack_1270.jpg,Training/Cracks/Crack_1270.jpg,crack,Low,low,none,Pale intersecting hairlines around scattered light stones
+Testing/Cracks/Crack_1275.jpg,Training/Cracks/Crack_1275.jpg,crack,Low,low,none,Dense thin polygons across upper left without obvious displacement
+Testing/Cracks/Crack_1276.jpg,Training/Cracks/Crack_1276.jpg,crack,Low,low,none,Fine angular network over gray central field
+Testing/Cracks/Crack_1287.jpg,Training/Cracks/Crack_1287.jpg,crack,Low,low,none,Faint tan web among exposed surface grains
+Testing/Cracks/Crack_1293.jpg,Training/Cracks/Crack_1293.jpg,crack,Low,low,none,Narrow longitudinal fork beside pale circular spot
+Testing/Cracks/Crack_1296.jpg,Training/Cracks/Crack_1296.jpg,crack,Low,low,none,Thin winding vertical line with short side branches
+Testing/Cracks/Crack_1298.jpg,Training/Cracks/Crack_1298.jpg,crack,Low,low,none,Large faint brown polygon outlines on pale pavement
+Testing/Cracks/Crack_1304.jpg,Training/Cracks/Crack_1304.jpg,crack,Low,low,none,Dark small polygon mesh above coarse foreground
+Testing/Cracks/Crack_1307.jpg,Training/Cracks/Crack_1307.jpg,crack,Low,low,none,Fine interconnected arcs across middle and upper left
+Testing/Cracks/Crack_1322.jpg,Training/Cracks/Crack_1322.jpg,crack,Low,low,none,Faint localized polygon cluster in center
+Testing/Cracks/Crack_1334.jpg,Training/Cracks/Crack_1334.jpg,crack,Low,low,none,Subtle short intersecting lines near upper middle
+Testing/Cracks/Crack_1335.jpg,Training/Cracks/Crack_1335.jpg,crack,Low,low,none,Fine dark seams across coarse sloping surface
+Testing/Cracks/Crack_1340.jpg,Training/Cracks/Crack_1340.jpg,crack,Low,low,none,Faint reddish branches near lower left
+Testing/Cracks/Crack_1343.jpg,Training/Cracks/Crack_1343.jpg,crack,Low,low,none,Light diagonal band of fine interconnected lines
+Testing/Cracks/Crack_1348.jpg,Training/Cracks/Crack_1348.jpg,crack,Low,low,none,Subtle sparse mesh across pale gray pavement
+Testing/Cracks/Crack_1359.jpg,Training/Cracks/Crack_1359.jpg,crack,Low,low,none,Fine horizontal polygon band above dark foreground
+Testing/Cracks/Crack_136.jpg,Training/Cracks/Crack_136.jpg,crack,Low,low,none,Pale polygon joints with small tan spots at upper right
+Testing/Cracks/Crack_1362.jpg,Training/Cracks/Crack_1362.jpg,crack,Low,low,none,Thin branching cluster near top center
+Testing/Cracks/Crack_1363.jpg,Training/Cracks/Crack_1363.jpg,crack,Low,low,none,Narrow mesh with small reddish patch at lower right
+Testing/Cracks/Crack_1370.jpg,Training/Cracks/Crack_1370.jpg,crack,Low,low,none,Dark fine elongated polygons through central strip
+Testing/Cracks/Crack_1371.jpg,Training/Cracks/Crack_1371.jpg,crack,Low,low,none,Fine irregular polygons with faint rust marks below
+Testing/Cracks/Crack_1373.jpg,Training/Cracks/Crack_1373.jpg,crack,Low,low,none,Narrow dark mesh with scattered brown points at left
+Testing/Cracks/Crack_1374.jpg,Training/Cracks/Crack_1374.jpg,crack,Low,low,none,Sparse angular dark lines surrounding small central stain
+Testing/Cracks/Crack_138.jpg,Training/Cracks/Crack_138.jpg,crack,Low,low,none,Light narrow polygon boundaries across coarse gray pavement
+Testing/Cracks/Crack_1382.jpg,Training/Cracks/Crack_1382.jpg,crack,Low,low,none,Dark branching network above brown debris at bottom left
+Testing/Cracks/Crack_1383.jpg,Training/Cracks/Crack_1383.jpg,crack,Low,low,none,Thin elongated polygons concentrated in upper center
+Testing/Cracks/Crack_1387.jpg,Training/Cracks/Crack_1387.jpg,crack,Low,low,none,Fine mesh around reddish center-left streak
+Testing/Cracks/Crack_139.jpg,Training/Cracks/Crack_139.jpg,crack,Low,low,none,Light angular seams forming small irregular plates
+Testing/Cracks/Crack_1391.jpg,Training/Cracks/Crack_1391.jpg,crack,Low,low,none,Faint narrow branching beside mottled central strip
+Testing/Cracks/Crack_1402.jpg,Training/Cracks/Crack_1402.jpg,crack,Low,low,none,Subtle reddish hairlines in broad pale central band
+Testing/Cracks/Crack_141.jpg,Training/Cracks/Crack_141.jpg,crack,Low,low,none,Pale polygon seams beside blue gray upper-right patch
+Testing/Cracks/Crack_1410.jpg,Training/Cracks/Crack_1410.jpg,crack,Low,low,none,Fine diagonal mesh above scattered reddish dots
+Testing/Cracks/Crack_1415.jpg,Training/Cracks/Crack_1415.jpg,crack,Low,low,none,Faint branching lines around darker lower center
+Testing/Cracks/Crack_1419.jpg,Training/Cracks/Crack_1419.jpg,crack,Low,low,none,Narrow dark interconnected strip descending toward lower right
+Testing/Cracks/Crack_142.jpg,Training/Cracks/Crack_142.jpg,crack,Low,low,none,Light tan intersecting seams across rough dark surface
+Testing/Cracks/Crack_1425.jpg,Training/Cracks/Crack_1425.jpg,crack,Low,low,none,Very faint thin marks on mostly uniform gray pavement
+Testing/Cracks/Crack_1426.jpg,Training/Cracks/Crack_1426.jpg,crack,Low,low,none,Subtle narrow lines beside dark flecks at left edge
+Testing/Cracks/Crack_1433.jpg,Training/Cracks/Crack_1433.jpg,crack,Low,low,none,Thin reddish diagonal branches across pale asphalt
+Testing/Cracks/Crack_1436.jpg,Training/Cracks/Crack_1436.jpg,crack,Low,low,none,Sparse dark polygons in central vertical band
+Testing/Cracks/Crack_1440.jpg,Training/Cracks/Crack_1440.jpg,crack,Low,low,none,Thin large polygon outlines below faint brown stains
+Testing/Cracks/Crack_1460.jpg,Training/Cracks/Crack_1460.jpg,crack,Low,low,none,Faint irregular mesh above shadowed lower corner
+Testing/Cracks/Crack_1467.jpg,Training/Cracks/Crack_1467.jpg,crack,Low,low,none,Long narrow brown branches beside small yellow flecks
+Testing/Cracks/Crack_148.jpg,Training/Cracks/Crack_148.jpg,crack,Low,low,none,Angular pale seams around small dark gray plates
+Testing/Cracks/Crack_1488.jpg,Training/Cracks/Crack_1488.jpg,crack,Low,low,none,Fine rectangular mesh above scattered dark spots
+Testing/Cracks/Crack_1489.jpg,Training/Cracks/Crack_1489.jpg,crack,Low,low,none,Thin block-like outlines concentrated at upper left
+Testing/Cracks/Crack_1491.jpg,Training/Cracks/Crack_1491.jpg,crack,Low,low,none,Faint polygon lattice across lower left and middle
+Testing/Cracks/Crack_1496.jpg,Training/Cracks/Crack_1496.jpg,crack,Low,low,none,Narrow polygon boundaries beside dark vertical streak
+Testing/Cracks/Crack_1498.jpg,Training/Cracks/Crack_1498.jpg,crack,Low,low,none,Fine interconnected lines beside diagonal black speckled band
+Testing/Cracks/Crack_1506.jpg,Training/Cracks/Crack_1506.jpg,crack,Low,low,none,Dark irregular surface marks along narrow polygon boundaries
+Testing/Cracks/Crack_1509.jpg,Training/Cracks/Crack_1509.jpg,crack,Low,low,none,Broad dark interconnected seams around coarse uneven plates
+Testing/Cracks/Crack_151.jpg,Training/Cracks/Crack_151.jpg,crack,Low,low,none,Thin elongated blocks across rough gray pavement
+Testing/Cracks/Crack_152.jpg,Training/Cracks/Crack_152.jpg,crack,Low,low,none,Narrow angular polygon seams with pale right border
+Testing/Cracks/Crack_1520.jpg,Training/Cracks/Crack_1520.jpg,crack,Low,low,none,Subtle reddish lines near small black spot below
+Testing/Cracks/Crack_1523.jpg,Training/Cracks/Crack_1523.jpg,crack,Low,low,none,Fine polygon cluster above yellow leaf at lower left
+Testing/Cracks/Crack_1526.jpg,Training/Cracks/Crack_1526.jpg,crack,Low,low,none,Faint horizontal branching across pale central surface
+Testing/Cracks/Crack_1527.jpg,Training/Cracks/Crack_1527.jpg,crack,Low,low,none,Very fine reddish seams above dark pebble at left
+Testing/Cracks/Crack_1554.jpg,Training/Cracks/Crack_1554.jpg,crack,Low,low,none,Thin polygon network concentrated toward lower right
+Testing/Cracks/Crack_1556.jpg,Training/Cracks/Crack_1556.jpg,crack,High,high,C1,Wide dark interconnected openings across sunlit central strip
+Testing/Cracks/Crack_1560.jpg,Training/Cracks/Crack_1560.jpg,crack,High,high,C1,Open jagged joints separating coarse plates in lower half
+Testing/Cracks/Crack_1562.jpg,Training/Cracks/Crack_1562.jpg,crack,Low,low,none,Narrow long block outlines through pale road center
+Testing/Cracks/Crack_1572.jpg,Training/Cracks/Crack_1572.jpg,crack,Low,low,none,Thin horizontal branches above mostly intact lower half
+Testing/Cracks/Crack_1576.jpg,Training/Cracks/Crack_1576.jpg,crack,Low,low,none,Dark narrow polygon mesh concentrated on upper right
+Testing/Cracks/Crack_1577.jpg,Training/Cracks/Crack_1577.jpg,crack,Low,low,none,Fine dense angular network above smooth lower left
+Testing/Cracks/Crack_1584.jpg,Training/Cracks/Crack_1584.jpg,crack,Low,low,none,Brownish narrow polygon boundaries across pale surface
+Testing/Cracks/Crack_1587.jpg,Training/Cracks/Crack_1587.jpg,crack,Low,low,none,Thin interconnected outlines around large central blocks
+Testing/Cracks/Crack_1589.jpg,Training/Cracks/Crack_1589.jpg,crack,Low,low,none,Dark fine mesh spanning pale central and lower field
+Testing/Cracks/Crack_1594.jpg,Training/Cracks/Crack_1594.jpg,crack,Low,low,none,Faint reddish polygon seams near dark round stain
+Testing/Cracks/Crack_1595.jpg,Training/Cracks/Crack_1595.jpg,crack,Low,low,none,Narrow branching strip beside pale left road edge
+Testing/Cracks/Crack_160.jpg,Training/Cracks/Crack_160.jpg,crack,Low,low,none,Pale hairline network over blue gray right side
+Testing/Cracks/Crack_1600.jpg,Training/Cracks/Crack_1600.jpg,crack,Low,low,none,Barely visible narrow diagonal lines in coarse asphalt
+Testing/Cracks/Crack_161.jpg,Training/Cracks/Crack_161.jpg,crack,Low,low,none,Light polygon outlines across blue gray central patch
+Testing/Cracks/Crack_1620.jpg,Training/Cracks/Crack_1620.jpg,crack,Low,low,none,Narrow vertical fork descending from upper right
+Testing/Cracks/Crack_1621.jpg,Training/Cracks/Crack_1621.jpg,crack,Low,low,none,Thin dark fork above faint horizontal branches
+Testing/Cracks/Crack_1635.jpg,Training/Cracks/Crack_1635.jpg,crack,Low,low,none,Dark polygon seams around yellow leaf with uncertain opening
+Testing/Cracks/Crack_164.jpg,Training/Cracks/Crack_164.jpg,crack,Low,low,none,Pale irregular block outlines on dark gray asphalt
+Testing/Cracks/Crack_1646.jpg,Training/Cracks/Crack_1646.jpg,crack,Low,low,none,Fine dense mesh above smoother lower left strip
+Testing/Cracks/Crack_165.jpg,Training/Cracks/Crack_165.jpg,crack,Low,low,none,Light narrow polygon seams with scattered tan flecks
+Testing/Cracks/Crack_1651.jpg,Training/Cracks/Crack_1651.jpg,crack,Low,low,none,Thin branching web above twig near bottom edge
+Testing/Cracks/Crack_1654.jpg,Training/Cracks/Crack_1654.jpg,crack,High,high,C3,Jagged dark seam beside diagonal shadow with visible edge breakup
+Testing/Cracks/Crack_1656.jpg,Training/Cracks/Crack_1656.jpg,crack,Low,low,none,Coarse polygon outlines with scattered brown grains
+Testing/Cracks/Crack_1661.jpg,Training/Cracks/Crack_1661.jpg,crack,Low,low,none,Dark narrow polygon seams around larger central plates
+Testing/Cracks/Crack_1667.jpg,Training/Cracks/Crack_1667.jpg,crack,High,high,C3,Jagged interconnected fissures with chipped edges across pale surface
+Testing/Cracks/Crack_1678.jpg,Training/Cracks/Crack_1678.jpg,crack,High,high,C1,Deep dark open longitudinal gap with branching at middle
+Testing/Cracks/Crack_1684.jpg,Training/Cracks/Crack_1684.jpg,crack,Low,low,none,Very faint narrow loops on pale mottled surface
+Testing/Cracks/Crack_1685.jpg,Training/Cracks/Crack_1685.jpg,crack,Low,low,none,Fine dark elongated polygon mesh across upper half
+Testing/Cracks/Crack_1695.jpg,Training/Cracks/Crack_1695.jpg,crack,Low,low,none,Single narrow curved diagonal fissure on dark asphalt
+Testing/Cracks/Crack_1697.jpg,Training/Cracks/Crack_1697.jpg,crack,High,high,C1,Open branching dark gap with chipped margins at junction
+Testing/Cracks/Crack_1701.jpg,Training/Cracks/Crack_1701.jpg,crack,Low,low,none,Winding longitudinal seam with apparent edge separation near bottom
+Testing/Cracks/Crack_1705.jpg,Training/Cracks/Crack_1705.jpg,crack,Low,low,none,Thin transverse line crossing faded road paint
+Testing/Cracks/Crack_173.jpg,Training/Cracks/Crack_173.jpg,crack,Low,low,none,Pale tan polygon outlines across gray asphalt
+Testing/Cracks/Crack_1731.jpg,Training/Cracks/Crack_1731.jpg,crack,Low,low,none,Narrow winding vertical line crossing tree shadow
+Testing/Cracks/Crack_1737.jpg,Training/Cracks/Crack_1737.jpg,crack,Low,low,none,Dark transverse fissure with irregular margins on blue road
+Testing/Cracks/Crack_1745.jpg,Training/Cracks/Crack_1745.jpg,crack,Low,low,none,Thin diagonal transverse line on smooth gray roadway
+Testing/Cracks/Crack_1747.jpg,Training/Cracks/Crack_1747.jpg,crack,High,high,C1,Broad open curved fracture with illuminated broken edge
+Testing/Cracks/Crack_1748.jpg,Training/Cracks/Crack_1748.jpg,crack,Low,low,none,Narrow dark diagonal line on coarse asphalt
+Testing/Cracks/Crack_1750.jpg,Training/Cracks/Crack_1750.jpg,crack,Low,low,none,Thin transverse seam crossing faint longitudinal mark
+Testing/Cracks/Crack_1751.jpg,Training/Cracks/Crack_1751.jpg,crack,Low,low,none,Narrow wavy horizontal fracture on textured road
+Testing/Cracks/Crack_1753.jpg,Training/Cracks/Crack_1753.jpg,crack,Low,low,none,Thin transverse line crossing white lane marking
+Testing/Cracks/Crack_1755.jpg,Training/Cracks/Crack_1755.jpg,crack,Low,low,none,Pale granular transverse seam in sunlight
+Testing/Cracks/Crack_1756.jpg,Training/Cracks/Crack_1756.jpg,crack,High,high,C1,Dark open transverse gap crossing white lane stripe
+Testing/Cracks/Crack_1757.jpg,Training/Cracks/Crack_1757.jpg,crack,Low,low,none,Fine transverse line extending across shadow boundary
+Testing/Cracks/Crack_1758.jpg,Training/Cracks/Crack_1758.jpg,crack,Low,low,none,Thin nearly straight horizontal seam below lane lines
+Testing/Cracks/Crack_177.jpg,Training/Cracks/Crack_177.jpg,crack,Low,low,none,Pale fine polygon boundaries around dark gray blocks
+Testing/Cracks/Crack_1770.jpg,Training/Cracks/Crack_1770.jpg,crack,Low,low,none,Narrow diagonal curved seam across pale roadway
+Testing/Cracks/Crack_1771.jpg,Training/Cracks/Crack_1771.jpg,crack,Low,low,none,Thin angular longitudinal line with short fork
+Testing/Cracks/Crack_1786.jpg,Training/Cracks/Crack_1786.jpg,crack,High,high,C3,Jagged transverse fracture with visibly chipped pale margins
+Testing/Cracks/Crack_179.jpg,Training/Cracks/Crack_179.jpg,crack,Low,low,none,Fine pale polygon lattice across gray road texture
+Testing/Cracks/Crack_1791.jpg,Training/Cracks/Crack_1791.jpg,crack,Low,low,none,Very faint transverse seam between lane stripes and shadow
+Testing/Cracks/Crack_18.jpg,Training/Cracks/Crack_18.jpg,crack,Low,low,none,Thin block-like tan seams over dark gray surface
+Testing/Cracks/Crack_1804.jpg,Training/Cracks/Crack_1804.jpg,crack,Low,low,none,Broad pale transverse damaged strip with uncertain gap
+Testing/Cracks/Crack_1805.jpg,Training/Cracks/Crack_1805.jpg,crack,Low,low,none,Narrow zigzag transverse line across white road marking
+Testing/Cracks/Crack_1810.jpg,Training/Cracks/Crack_1810.jpg,crack,Low,low,none,Pale irregular diagonal seam with granular edges
+Testing/Cracks/Crack_1813.jpg,Training/Cracks/Crack_1813.jpg,crack,Low,low,none,Dark winding longitudinal line with small lateral branch
+Testing/Cracks/Crack_1821.jpg,Training/Cracks/Crack_1821.jpg,crack,High,high,C1,Open dark transverse fissure spanning bright road center
+Testing/Cracks/Crack_1832.jpg,Training/Cracks/Crack_1832.jpg,crack,Low,low,none,Narrow dark curved seam on reflective pavement
+Testing/Cracks/Crack_1833.jpg,Training/Cracks/Crack_1833.jpg,crack,High,high,C1,Wide jagged dark transverse opening crossing lane stripe
+Testing/Cracks/Crack_1837.jpg,Training/Cracks/Crack_1837.jpg,crack,High,high,C1,Open irregular diagonal transverse gap across white stripe
+Testing/Cracks/Crack_1856.jpg,Training/Cracks/Crack_1856.jpg,crack,Low,low,none,Faint branching lines amid longitudinal tire marks
+Testing/Cracks/Crack_1860.jpg,Training/Cracks/Crack_1860.jpg,crack,Low,low,none,Thin wavy diagonal fissure across coarse road texture
+Testing/Cracks/Crack_1861.jpg,Training/Cracks/Crack_1861.jpg,crack,Low,low,none,Narrow curved transverse line between lane borders
+Testing/Cracks/Crack_1863.jpg,Training/Cracks/Crack_1863.jpg,crack,Low,low,none,Fine diagonal branching on mottled gray pavement
+Testing/Cracks/Crack_1884.jpg,Training/Cracks/Crack_1884.jpg,crack,Low,low,none,Dark transverse seam with coarse uneven edges
+Testing/Cracks/Crack_1885.jpg,Training/Cracks/Crack_1885.jpg,crack,Low,low,none,Faint longitudinal dark streak on pale textured surface
+Testing/Cracks/Crack_1906.jpg,Training/Cracks/Crack_1906.jpg,crack,Low,low,none,Pale jagged transverse seam entering dark shadow
+Testing/Cracks/Crack_1909.jpg,Training/Cracks/Crack_1909.jpg,crack,Low,low,none,Dark transverse curved seam between two lane markings
+Testing/Cracks/Crack_1912.jpg,Training/Cracks/Crack_1912.jpg,crack,Low,low,none,Thin pale longitudinal line with short side branch
+Testing/Cracks/Crack_1913.jpg,Training/Cracks/Crack_1913.jpg,crack,Low,low,none,Pale granular wavy seam across coarse asphalt closeup
+Testing/Cracks/Crack_1922.jpg,Training/Cracks/Crack_1922.jpg,crack,Low,low,none,Dark U-shaped narrow fissure outlining large block
+Testing/Cracks/Crack_1923.jpg,Training/Cracks/Crack_1923.jpg,crack,Low,low,none,Narrow horizontal wavy seam with rough central margins
+Testing/Cracks/Crack_1925.jpg,Training/Cracks/Crack_1925.jpg,crack,Low,low,none,Two connected dark seams enclosing elongated polygon
+Testing/Cracks/Crack_1937.jpg,Training/Cracks/Crack_1937.jpg,crack,Low,low,none,Thin dark zigzag line across blue gray surface
+Testing/Cracks/Crack_1948.jpg,Training/Cracks/Crack_1948.jpg,crack,Low,low,none,Narrow brownish transverse line below dark specks
+Testing/Cracks/Crack_1949.jpg,Training/Cracks/Crack_1949.jpg,crack,Low,low,none,Fine nearly horizontal seam with tiny white flecks
+Testing/Cracks/Crack_1958.jpg,Training/Cracks/Crack_1958.jpg,crack,Low,low,none,Dark zigzag transverse line with isolated pale edge chips
+Testing/Cracks/Crack_197.jpg,Training/Cracks/Crack_197.jpg,crack,Low,low,none,Dense fine polygon mesh among pale scattered aggregate
+Testing/Cracks/Crack_1971.jpg,Training/Cracks/Crack_1971.jpg,crack,High,high,C1,Dark jagged transverse opening with crumbled pale edges
+Testing/Cracks/Crack_1973.jpg,Training/Cracks/Crack_1973.jpg,crack,Low,low,none,Narrow diagonal stepped fissure on blue gray asphalt
+Testing/Cracks/Crack_1982.jpg,Training/Cracks/Crack_1982.jpg,crack,Low,low,none,Thin vertical crack intersected by faint horizontal line
+Testing/Cracks/Crack_1986.jpg,Training/Cracks/Crack_1986.jpg,crack,Low,low,none,Small closed polygon joined to transverse brown seam
+Testing/Cracks/Crack_1989.jpg,Training/Cracks/Crack_1989.jpg,crack,Low,low,none,Narrow jagged diagonal line on pale coarse asphalt

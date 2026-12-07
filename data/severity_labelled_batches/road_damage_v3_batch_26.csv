@@ -1,0 +1,151 @@
+rel,path,cls,severity,confidence,criteria_met,cue
+Testing/Pothole/Potholes_1087.jpg,Training/Pothole/Potholes_1087.jpg,pothole,Low,low,none,Oval gravel hollow above a separate faint worn streak; lower streak lacks a clear cavity
+Testing/Pothole/Potholes_1093.jpg,Training/Pothole/Potholes_1093.jpg,pothole,Low,low,none,Isolated compact sandy oval with a dark narrow right edge
+Testing/Pothole/Potholes_1101.jpg,Training/Pothole/Potholes_1101.jpg,pothole,Low,low,none,Rounded dusty patch with a ragged left boundary and scattered chips
+Testing/Pothole/Potholes_1102.jpg,Training/Pothole/Potholes_1102.jpg,pothole,Low,low,none,Broad granular abrasion crossed near its lower edge by a diagonal shadow
+Testing/Pothole/Potholes_1103.jpg,Training/Pothole/Potholes_1103.jpg,pothole,Low,low,none,Pale irregular scraped area adjoining a coarse foreground patch without distinct separate rims
+Testing/Pothole/Potholes_1105.jpg,Training/Pothole/Potholes_1105.jpg,pothole,Low,low,none,Small horizontal tan pocket on otherwise gray pavement
+Testing/Pothole/Potholes_1108.jpg,Training/Pothole/Potholes_1108.jpg,pothole,Low,medium,none,Wide oval exposed gravel bed with a feathered right margin
+Testing/Pothole/Potholes_1114.jpg,Training/Pothole/Potholes_1114.jpg,pothole,Low,low,none,Small sandy mound-like patch with an indistinct right boundary
+Testing/Pothole/Potholes_1115.jpg,Training/Pothole/Potholes_1115.jpg,pothole,High,medium,P3,Two distinct tan recesses with dark right rims separated by intact gray pavement
+Testing/Pothole/Potholes_1124.jpg,Training/Pothole/Potholes_1124.jpg,pothole,Low,medium,none,Narrow tapering brown strip running diagonally down gray asphalt
+Testing/Pothole/Potholes_1132.jpg,Training/Pothole/Potholes_1132.jpg,pothole,Low,medium,none,Rounded tan left pocket extending into a narrow exposed aggregate strip at right
+Testing/Pothole/Potholes_1133.jpg,Training/Pothole/Potholes_1133.jpg,pothole,Low,medium,none,Horizontal band of embedded stones with gray asphalt above and below
+Testing/Pothole/Potholes_1146.jpg,Training/Pothole/Potholes_1146.jpg,pothole,Low,low,none,Faint elongated pinkish abrasion with scattered black flecks along its right side
+Testing/Pothole/Potholes_1156.jpg,Training/Pothole/Potholes_1156.jpg,pothole,Low,low,none,Teardrop-shaped gravel pocket with a narrow dark upper edge but unresolved wall
+Testing/Pothole/Potholes_1159.jpg,Training/Pothole/Potholes_1159.jpg,pothole,Low,low,none,Coarse gray stones inside a horizontal bare strip with a jagged upper boundary
+Testing/Pothole/Potholes_1160.jpg,Training/Pothole/Potholes_1160.jpg,pothole,Low,low,none,Triangular lower extension of a stony band beneath a thin upper seam
+Testing/Pothole/Potholes_1162.jpg,Training/Pothole/Potholes_1162.jpg,pothole,Low,low,none,Oblique gravel-filled strip with a rough dark far margin and no resolved wall
+Testing/Pothole/Potholes_117.jpg,Training/Pothole/Potholes_117.jpg,pothole,Low,low,none,Diffuse brown worn surface beside faint polygonal lines at upper right
+Testing/Pothole/Potholes_1170.jpg,Training/Pothole/Potholes_1170.jpg,pothole,Low,low,none,Pale triangular gravel patch bounded by fine branching seams above
+Testing/Pothole/Potholes_1171.jpg,Training/Pothole/Potholes_1171.jpg,pothole,Low,medium,none,Vertical tapering strip of loose-looking aggregate with chipped margins
+Testing/Pothole/Potholes_1179.jpg,Training/Pothole/Potholes_1179.jpg,pothole,Low,medium,none,Irregular horizontal exposed stone band widening toward the left edge
+Testing/Pothole/Potholes_1184.jpg,Training/Pothole/Potholes_1184.jpg,pothole,Low,medium,none,Narrow horizontal gravel bed between two continuous gray pavement areas
+Testing/Pothole/Potholes_1189.jpg,Training/Pothole/Potholes_1189.jpg,pothole,Low,medium,none,Tan exposed aggregate strip with a nearly straight upper edge and jagged lower edge
+Testing/Pothole/Potholes_1199.jpg,Training/Pothole/Potholes_1199.jpg,pothole,Low,medium,none,Wedge-shaped exposed stony bed widening to the right
+Testing/Pothole/Potholes_1201.jpg,Training/Pothole/Potholes_1201.jpg,pothole,Low,low,none,Rough diagonal aggregate band with thin cracks in adjoining upper pavement but no detached slabs
+Testing/Pothole/Potholes_1203.jpg,Training/Pothole/Potholes_1203.jpg,pothole,Low,medium,none,Broad tan bed with embedded angular stones and a scalloped lower boundary
+Testing/Pothole/Potholes_1204.jpg,Training/Pothole/Potholes_1204.jpg,pothole,Low,medium,none,Coarse exposed stones beneath a ragged rising upper margin and curved gray lower edge
+Testing/Pothole/Potholes_1208.jpg,Training/Pothole/Potholes_1208.jpg,pothole,Low,medium,none,Horizontal granular strip with a small downward notch near its center
+Testing/Pothole/Potholes_1209.jpg,Training/Pothole/Potholes_1209.jpg,pothole,Low,medium,none,Rectangular-looking exposed bed with scattered pale stones and an uneven lower lip
+Testing/Pothole/Potholes_1214.jpg,Training/Pothole/Potholes_1214.jpg,pothole,Low,medium,none,Narrow irregular pale abrasion crossing otherwise intact blue-gray pavement
+Testing/Pothole/Potholes_1219.jpg,Training/Pothole/Potholes_1219.jpg,pothole,Low,low,none,Bent horizontal sandy scar with a wider ragged right tip
+Testing/Pothole/Potholes_1226.jpg,Training/Pothole/Potholes_1226.jpg,pothole,Low,low,none,Thin irregular tan strip with a downward spur near its right end
+Testing/Pothole/Potholes_1227.jpg,Training/Pothole/Potholes_1227.jpg,pothole,Low,low,none,Elongated bare patch partly covered by translucent litter at right
+Testing/Pothole/Potholes_1235.jpg,Training/Pothole/Potholes_1235.jpg,pothole,Low,low,none,Tapered pale abrasion opening into an angular gravelly right end
+Testing/Pothole/Potholes_1242.jpg,Training/Pothole/Potholes_1242.jpg,pothole,Low,low,none,Rounded exposed bed containing several flat gray stones; rim depth uncertain
+Testing/Pothole/Potholes_1248.jpg,Training/Pothole/Potholes_1248.jpg,pothole,Low,low,none,Narrow horizontal erosion band with a darker granular lower edge
+Testing/Pothole/Potholes_1259.jpg,Training/Pothole/Potholes_1259.jpg,pothole,Low,low,none,Broad oval gravel bed with embedded gray fragments and irregular margins
+Testing/Pothole/Potholes_1269.jpg,Training/Pothole/Potholes_1269.jpg,pothole,Low,low,none,Compact tan pit with a dark left edge and scattered small chips
+Testing/Pothole/Potholes_127.jpg,Training/Pothole/Potholes_127.jpg,pothole,Low,low,none,Vertical reddish worn strip beside a cracked pale pavement edge; offset unclear
+Testing/Pothole/Potholes_1273.jpg,Training/Pothole/Potholes_1273.jpg,pothole,Low,low,none,Diffuse coarse aggregate patch with a faint rusty streak across the middle
+Testing/Pothole/Potholes_128.jpg,Training/Pothole/Potholes_128.jpg,pothole,High,medium,P2,Exposed stony cavity bordered above by a zone of interconnected fractured pavement blocks
+Testing/Pothole/Potholes_1280.jpg,Training/Pothole/Potholes_1280.jpg,pothole,Low,low,none,Trapezoidal reddish bare patch tapering downward from a straight upper margin
+Testing/Pothole/Potholes_1282.jpg,Training/Pothole/Potholes_1282.jpg,pothole,Low,low,none,Two pale worn areas separated by gray pavement; left area partly cropped and cavity distinction uncertain
+Testing/Pothole/Potholes_1286.jpg,Training/Pothole/Potholes_1286.jpg,pothole,Low,low,none,Rounded upper sandy patch and diffuse lower abrasion; second hole not clearly defined
+Testing/Pothole/Potholes_1287.jpg,Training/Pothole/Potholes_1287.jpg,pothole,Low,low,none,Short narrow tan scar with a small curved right tip and granular left end
+Testing/Pothole/Potholes_1291.jpg,Training/Pothole/Potholes_1291.jpg,pothole,Low,low,none,Angular broad gravel patch with embedded flat stones and a nearly straight upper edge
+Testing/Pothole/Potholes_1306.jpg,Training/Pothole/Potholes_1306.jpg,pothole,Low,low,none,Pale horizontal scuff with an irregular lower-left lobe and indistinct margins
+Testing/Pothole/Potholes_131.jpg,Training/Pothole/Potholes_131.jpg,pothole,High,medium,P2,Central rough cavity adjoins extensive fractured polygonal pavement extending left and above its rim
+Testing/Pothole/Potholes_1310.jpg,Training/Pothole/Potholes_1310.jpg,pothole,Low,low,none,Small irregular tan oval with a scalloped lower boundary
+Testing/Pothole/Potholes_1313.jpg,Training/Pothole/Potholes_1313.jpg,pothole,Low,low,none,Diffuse pale triangular worn patch containing a gray central island
+Testing/Pothole/Potholes_1314.jpg,Training/Pothole/Potholes_1314.jpg,pothole,Low,low,none,Tall tapering reddish scar with a rounded broad lower end
+Testing/Pothole/Potholes_1316.jpg,Training/Pothole/Potholes_1316.jpg,pothole,Low,low,none,Isolated rounded sandy pocket with a narrow dark left border and flat gray inclusions
+Testing/Pothole/Potholes_1317.jpg,Training/Pothole/Potholes_1317.jpg,pothole,Low,low,none,Slim vertical crescent of pale grit with scattered chips along its left edge
+Testing/Pothole/Potholes_1318.jpg,Training/Pothole/Potholes_1318.jpg,pothole,Low,low,none,Triangular stony bed beneath a straight transverse pavement edge; depth unclear
+Testing/Pothole/Potholes_1319.jpg,Training/Pothole/Potholes_1319.jpg,pothole,Low,low,none,Rounded angular gravel patch below a fine crack extending upward from its rim
+Testing/Pothole/Potholes_1325.jpg,Training/Pothole/Potholes_1325.jpg,pothole,Low,low,none,Long low-profile tan abrasion with small stones along its lower margin
+Testing/Pothole/Potholes_1332.jpg,Training/Pothole/Potholes_1332.jpg,pothole,Low,low,none,Vertical pale eroded band narrowing toward the top with ragged sides
+Testing/Pothole/Potholes_1335.jpg,Training/Pothole/Potholes_1335.jpg,pothole,Low,low,none,Shallow-looking irregular gravelly strip across the upper left with diffuse right end
+Testing/Pothole/Potholes_1337.jpg,Training/Pothole/Potholes_1337.jpg,pothole,Low,low,none,Compact trapezoidal sandy patch with a chipped upper rim and gray interior flecks
+Testing/Pothole/Potholes_1341.jpg,Training/Pothole/Potholes_1341.jpg,pothole,Low,low,none,Rough exposed aggregate patch containing a conspicuous green strip of litter
+Testing/Pothole/Potholes_1346.jpg,Training/Pothole/Potholes_1346.jpg,pothole,Low,low,none,Tan exposed bed with scattered angular stones and a green sprig on the right
+Testing/Pothole/Potholes_1356.jpg,Training/Pothole/Potholes_1356.jpg,pothole,Low,low,none,Oblique sandy abrasion with scattered grit and a tapering upper-left end
+Testing/Pothole/Potholes_1364.jpg,Training/Pothole/Potholes_1364.jpg,pothole,Low,low,none,Narrow upright worn seam with isolated dark pebbles along its right edge
+Testing/Pothole/Potholes_1365.jpg,Training/Pothole/Potholes_1365.jpg,pothole,Low,low,none,Triangular bare patch tapering upward with a few dark chips
+Testing/Pothole/Potholes_1366.jpg,Training/Pothole/Potholes_1366.jpg,pothole,Low,low,none,Pale rounded scuff with faint curved striations and diffuse edges
+Testing/Pothole/Potholes_1368.jpg,Training/Pothole/Potholes_1368.jpg,pothole,Low,low,none,Dusty pinkish strip containing scattered dark fragments and a tiny orange fleck
+Testing/Pothole/Potholes_137.jpg,Training/Pothole/Potholes_137.jpg,pothole,Low,low,none,Mottled brown worn surface with broad indistinct margins
+Testing/Pothole/Potholes_1372.jpg,Training/Pothole/Potholes_1372.jpg,pothole,Low,low,none,Horizontal tan scar with a scalloped lower edge and small green sprig
+Testing/Pothole/Potholes_1373.jpg,Training/Pothole/Potholes_1373.jpg,pothole,Low,low,none,Curving sandy band with a pronounced downward bend and twig near the right
+Testing/Pothole/Potholes_1376.jpg,Training/Pothole/Potholes_1376.jpg,pothole,Low,low,none,Faint horizontal granular streak beneath a small yellow mark
+Testing/Pothole/Potholes_138.jpg,Training/Pothole/Potholes_138.jpg,pothole,High,medium,P3,Two distinct dark recesses near the lower right of a broad brown worn area
+Testing/Pothole/Potholes_1380.jpg,Training/Pothole/Potholes_1380.jpg,pothole,Low,low,none,Narrow pale vertical scar with scattered grit and a slight bend near the bottom
+Testing/Pothole/Potholes_1383.jpg,Training/Pothole/Potholes_1383.jpg,pothole,Low,low,none,Long gravelly strip widening toward the foreground beside smooth gray pavement
+Testing/Pothole/Potholes_1386.jpg,Training/Pothole/Potholes_1386.jpg,pothole,Low,low,none,Irregular worn band with a wider gravelly lower end and transverse seams on right
+Testing/Pothole/Potholes_1392.jpg,Training/Pothole/Potholes_1392.jpg,pothole,Low,low,none,Coarse exposed strip flanked by gray pavement with a few transverse cracks
+Testing/Pothole/Potholes_1411.jpg,Training/Pothole/Potholes_1411.jpg,pothole,Low,low,none,Rectangular coarse patch containing a red speck and bordered by a chipped upper edge
+Testing/Pothole/Potholes_1413.jpg,Training/Pothole/Potholes_1413.jpg,pothole,Low,low,none,Faint horizontal sandy abrasion beneath thin branching pavement seams
+Testing/Pothole/Potholes_1418.jpg,Training/Pothole/Potholes_1418.jpg,pothole,Low,low,none,Short ragged tan strip below a dark round stain and beside a white fleck
+Testing/Pothole/Potholes_1419.jpg,Training/Pothole/Potholes_1419.jpg,pothole,Low,low,none,Oblique sandy patch containing scattered rounded stones and bordered by gray asphalt
+Testing/Pothole/Potholes_1438.jpg,Training/Pothole/Potholes_1438.jpg,pothole,Low,low,none,Upright gravelly scar with a few reddish fragments and feathered left margin
+Testing/Pothole/Potholes_1461.jpg,Training/Pothole/Potholes_1461.jpg,pothole,Low,low,none,Small pale rounded patch with a narrow curved upper boundary and pinprick pits
+Testing/Pothole/Potholes_147.jpg,Training/Pothole/Potholes_147.jpg,pothole,Low,low,none,Brown dusty surface with a darker irregular central scuff and indistinct edges
+Testing/Pothole/Potholes_1479.jpg,Training/Pothole/Potholes_1479.jpg,pothole,High,medium,P2,Central pale worn pocket amid a broad zone of fractured and separated polygonal pavement plates
+Testing/Pothole/Potholes_1481.jpg,Training/Pothole/Potholes_1481.jpg,pothole,Low,low,none,Elongated gravelly wear band beside smoother pavement with thin transverse seams
+Testing/Pothole/Potholes_150.jpg,Training/Pothole/Potholes_150.jpg,pothole,Low,low,none,Rounded brown abrasion with a scalloped left edge fading into dusty pavement
+Testing/Pothole/Potholes_151.jpg,Training/Pothole/Potholes_151.jpg,pothole,Low,low,none,Diffuse roughly rectangular brown scuff with shallow-looking striations and scattered grit
+Testing/Pothole/Potholes_159.jpg,Training/Pothole/Potholes_159.jpg,pothole,Low,low,none,Broad reddish worn patch with a curving chipped left boundary and twig at right
+Testing/Pothole/Potholes_161.jpg,Training/Pothole/Potholes_161.jpg,pothole,High,medium,P2,Bare reddish patch bordered on the left by a zone of fractured and detached angular pavement plates extending beyond the rim
+Testing/Pothole/Potholes_164.jpg,Training/Pothole/Potholes_164.jpg,pothole,Low,low,none,Compact irregular dark-centered worn pocket with a ragged left edge
+Testing/Pothole/Potholes_167.jpg,Training/Pothole/Potholes_167.jpg,pothole,Low,low,none,Rounded reddish exposed patch with scattered small stones and a pale stick
+Testing/Pothole/Potholes_178.jpg,Training/Pothole/Potholes_178.jpg,pothole,Low,low,none,Dusty pinkish eroded surface with scattered shallow pits and a curved twig at right
+Testing/Pothole/Potholes_181.jpg,Training/Pothole/Potholes_181.jpg,pothole,Low,low,none,Yellow-brown worn strip with scattered small dark indentations and diffuse margins
+Testing/Pothole/Potholes_200.jpg,Training/Pothole/Potholes_200.jpg,pothole,Low,low,none,Rounded tan exposed patch with a scalloped dark upper rim and granular center
+Testing/Pothole/Potholes_204.jpg,Training/Pothole/Potholes_204.jpg,pothole,Low,low,none,Small angular surface break below branching fine cracks on gray asphalt
+Testing/Pothole/Potholes_214.jpg,Training/Pothole/Potholes_214.jpg,pothole,Low,low,none,Faint rounded depression outlined by a thin curved fissure on brown pavement
+Testing/Pothole/Potholes_220.jpg,Training/Pothole/Potholes_220.jpg,pothole,Low,low,none,Irregular granular scuff with a dark partial outline and faint fissures above
+Testing/Pothole/Potholes_226.jpg,Training/Pothole/Potholes_226.jpg,pothole,Low,low,none,Compact oval rough patch with a darker curved left boundary
+Testing/Pothole/Potholes_227.jpg,Training/Pothole/Potholes_227.jpg,pothole,Low,low,none,Pale mottled surface with dispersed tiny pits and a small dark ring at right
+Testing/Pothole/Potholes_239.jpg,Training/Pothole/Potholes_239.jpg,pothole,Low,low,none,Narrow winding pale abrasion below an isolated dark mark near upper right
+Testing/Pothole/Potholes_245.jpg,Training/Pothole/Potholes_245.jpg,pothole,Low,low,none,Elongated brown exposed patch enclosed partly by a curved dark seam
+Testing/Pothole/Potholes_247.jpg,Training/Pothole/Potholes_247.jpg,pothole,Low,low,none,Small dark-speckled oval abrasion on otherwise uniform gray surfacing
+Testing/Pothole/Potholes_255.jpg,Training/Pothole/Potholes_255.jpg,pothole,Low,low,none,Light irregular worn patch beside a broad shadow with a thin upper fissure
+Testing/Pothole/Potholes_260.jpg,Training/Pothole/Potholes_260.jpg,pothole,Low,low,none,Curving boundary of a dusty exposed area beneath mottled tree shadows
+Testing/Pothole/Potholes_264.jpg,Training/Pothole/Potholes_264.jpg,pothole,Low,low,none,Horizontal ragged transition to pale worn pavement with shadows obscuring relief
+Testing/Pothole/Potholes_272.jpg,Training/Pothole/Potholes_272.jpg,pothole,Low,low,none,Gray coarse surface with narrow elongated grooves and chipped flakes; no clear cavity wall
+Testing/Pothole/Potholes_274.jpg,Training/Pothole/Potholes_274.jpg,pothole,Low,low,none,Small reddish irregular aggregate patch with a dark fleck near its center
+Testing/Pothole/Potholes_276.jpg,Training/Pothole/Potholes_276.jpg,pothole,Low,low,none,Long uneven exposed strip alongside a pale smooth pavement remnant
+Testing/Pothole/Potholes_278.jpg,Training/Pothole/Potholes_278.jpg,pothole,Low,low,none,Jagged diagonal boundary between smooth pale surfacing and gravelly brown bed
+Testing/Pothole/Potholes_28.jpg,Training/Pothole/Potholes_28.jpg,pothole,Low,low,none,Faint crescent-shaped dark scuff amid fine gray aggregate
+Testing/Pothole/Potholes_282.jpg,Training/Pothole/Potholes_282.jpg,pothole,Low,low,none,Rounded eroded bed containing scattered stones beside a pale intact strip
+Testing/Pothole/Potholes_291.jpg,Training/Pothole/Potholes_291.jpg,pothole,Low,low,none,Broad dusty granular area with a lobed edge bordering smoother gray pavement
+Testing/Pothole/Potholes_298.jpg,Training/Pothole/Potholes_298.jpg,pothole,Low,low,none,Coarse exposed stones around a blue plastic strip; fine cracks above rim do not establish spreading breakup
+Testing/Pothole/Potholes_305.jpg,Training/Pothole/Potholes_305.jpg,pothole,Low,low,none,Narrow stone-filled bed beside a straight gray asphalt edge with a thin twig across it
+Testing/Pothole/Potholes_307.jpg,Training/Pothole/Potholes_307.jpg,pothole,Low,low,none,Irregular dark gravel pocket with scattered pale stones and a tapered upper end
+Testing/Pothole/Potholes_309.jpg,Training/Pothole/Potholes_309.jpg,pothole,Low,low,none,Elongated coarse aggregate strip with a defined right margin but no resolved steep wall
+Testing/Pothole/Potholes_315.jpg,Training/Pothole/Potholes_315.jpg,pothole,Low,low,none,Tapered rough patch with small pale stones beside a dark speck on smoother road
+Testing/Pothole/Potholes_318.jpg,Training/Pothole/Potholes_318.jpg,pothole,Low,low,none,Oblong exposed aggregate bed with a scalloped perimeter and scattered angular stones
+Testing/Pothole/Potholes_331.jpg,Training/Pothole/Potholes_331.jpg,pothole,Low,low,none,Diffuse pinkish worn area with parallel shallow-looking ridges and a darker lower patch
+Testing/Pothole/Potholes_335.jpg,Training/Pothole/Potholes_335.jpg,pothole,Low,low,none,Fine diagonal surface grooves cross a dusty pink-gray abrasion
+Testing/Pothole/Potholes_337.jpg,Training/Pothole/Potholes_337.jpg,pothole,Low,low,none,Oblique mottled surface with scattered small pale chips and indistinct cavity boundary
+Testing/Pothole/Potholes_350.jpg,Training/Pothole/Potholes_350.jpg,pothole,High,medium,P1,Dark recessed upper-left cavity wall casts a strong internal shadow over a pale gravel floor
+Testing/Pothole/Potholes_36.jpg,Training/Pothole/Potholes_36.jpg,pothole,Low,low,none,Broad pale scoured pavement with fine branching fissures near its upper edge
+Testing/Pothole/Potholes_362.jpg,Training/Pothole/Potholes_362.jpg,pothole,Low,low,none,Diffuse rusty abrasion with a small cluster of exposed stones below center
+Testing/Pothole/Potholes_367.jpg,Training/Pothole/Potholes_367.jpg,pothole,Low,low,none,Orange granular streaks run diagonally across blue-gray worn pavement
+Testing/Pothole/Potholes_380.jpg,Training/Pothole/Potholes_380.jpg,pothole,Low,low,none,Scattered ringlike aggregate impressions in a faint central brown patch
+Testing/Pothole/Potholes_381.jpg,Training/Pothole/Potholes_381.jpg,pothole,Low,low,none,Muted reddish worn patch with sparse dark pebbles and indistinct margin
+Testing/Pothole/Potholes_393.jpg,Training/Pothole/Potholes_393.jpg,pothole,Low,low,none,Small angular fragments clustered in a central chipped patch without clearly slab-sized detached pieces
+Testing/Pothole/Potholes_404.jpg,Training/Pothole/Potholes_404.jpg,pothole,Low,low,none,Oval dusty depression with a darker curved upper boundary and indistinct wall
+Testing/Pothole/Potholes_415.jpg,Training/Pothole/Potholes_415.jpg,pothole,Low,low,none,Scattered pale stones within an irregular mottled central abrasion
+Testing/Pothole/Potholes_43.jpg,Training/Pothole/Potholes_43.jpg,pothole,Low,low,none,Reddish textured surface with faint shallow-looking scuffs and parallel grooves
+Testing/Pothole/Potholes_438.jpg,Training/Pothole/Potholes_438.jpg,pothole,Low,low,none,Irregular pink aggregate exposure interrupted by small gray asphalt remnants
+Testing/Pothole/Potholes_439.jpg,Training/Pothole/Potholes_439.jpg,pothole,High,medium,P1,Prominent steep broken pavement face along the left side of a recessed channel with dark internal shadow
+Testing/Pothole/Potholes_445.jpg,Training/Pothole/Potholes_445.jpg,pothole,Low,low,none,Broad tan exposed bed with scattered dark stones and a feathered lower margin
+Testing/Pothole/Potholes_449.jpg,Training/Pothole/Potholes_449.jpg,pothole,Low,low,none,Small angular pinkish patch surrounded by rough gray pavement and scattered grit
+Testing/Pothole/Potholes_455.jpg,Training/Pothole/Potholes_455.jpg,pothole,Low,low,none,Vertically elongated oval of exposed coarse stones with a narrow dark chipped rim
+Testing/Pothole/Potholes_456.jpg,Training/Pothole/Potholes_456.jpg,pothole,Low,low,none,Compact rounded pink patch surrounded by dark gray asphalt and a few pale specks
+Testing/Pothole/Potholes_457.jpg,Training/Pothole/Potholes_457.jpg,pothole,Low,low,none,Rounded sandy cavity with loose pebbles and ragged left margin but no clear wall depth
+Testing/Pothole/Potholes_458.jpg,Training/Pothole/Potholes_458.jpg,pothole,Low,low,none,Elongated worn area follows a longitudinal road seam with ambiguous separation of damaged sections
+Testing/Pothole/Potholes_460.jpg,Training/Pothole/Potholes_460.jpg,pothole,Low,low,none,Pale irregular central abrasion with a dark broken upper edge and scattered aggregate
+Testing/Pothole/Potholes_464.jpg,Training/Pothole/Potholes_464.jpg,pothole,Low,low,none,Faint circular granular spot in otherwise dark mottled asphalt
+Testing/Pothole/Potholes_474.jpg,Training/Pothole/Potholes_474.jpg,pothole,Low,low,none,Rounded exposed aggregate bed with a dark upper rim and tiny yellow flecks; wall depth unclear
+Testing/Pothole/Potholes_478.jpg,Training/Pothole/Potholes_478.jpg,pothole,Low,low,none,Small tan exposed area amid irregular gray surface remnants and scattered pale scuffs
+Testing/Pothole/Potholes_48.jpg,Training/Pothole/Potholes_48.jpg,pothole,Low,low,none,Pale central worn patch blends into densely grooved gray road texture
+Testing/Pothole/Potholes_483.jpg,Training/Pothole/Potholes_483.jpg,pothole,Low,low,none,Broad reddish road surface with a dark transverse rough band near the top
+Testing/Pothole/Potholes_490.jpg,Training/Pothole/Potholes_490.jpg,pothole,Low,low,none,Irregular pale stone-filled patch beside smoother gray pavement at right
+Testing/Pothole/Potholes_495.jpg,Training/Pothole/Potholes_495.jpg,pothole,Low,low,none,Transverse strip of rough exposed material across a reddish road with faint tire tracks
+Testing/Pothole/Potholes_507.jpg,Training/Pothole/Potholes_507.jpg,pothole,Low,low,none,Small yellow-brown oval abrasion with a bright central speck and irregular rim
+Testing/Pothole/Potholes_516.jpg,Training/Pothole/Potholes_516.jpg,pothole,Low,low,none,Broad pale rounded worn area with a darker granular cluster at its lower-right edge
+Testing/Pothole/Potholes_517.jpg,Training/Pothole/Potholes_517.jpg,pothole,Low,low,none,Diffuse tan patch with a small twig and scattered dark pinholes beside darker pavement
+Testing/Pothole/Potholes_518.jpg,Training/Pothole/Potholes_518.jpg,pothole,Low,low,none,Faint elongated sandy wear area containing scattered small dark stones on gray pavement

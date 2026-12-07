@@ -1,0 +1,151 @@
+rel,path,cls,severity,confidence,criteria_met,cue
+Training/Pothole/Pothole_1515.jpg,Testing/Pothole/Pothole_1515.jpg,pothole,Low,low,none,Rounded tan bed with twig and dark upper rim
+Training/Pothole/Pothole_1518.jpg,Testing/Pothole/Pothole_1518.jpg,pothole,Low,low,none,Irregular vertical pale patch with fading bottom edge
+Training/Pothole/Pothole_1519.jpg,Training/Pothole/Pothole_1519.jpg,pothole,Low,medium,none,Thin horizontal oval exposing light grit
+Training/Pothole/Pothole_1522.jpg,Testing/Pothole/Pothole_1522.jpg,pothole,Low,medium,none,Small diagonal island beneath faint yellow line
+Training/Pothole/Pothole_1523.jpg,Validation/Pothole/Pothole_1523.jpg,pothole,Low,low,none,Broad oval with granular center near top
+Training/Pothole/Pothole_1524.jpg,Training/Pothole/Pothole_1524.jpg,pothole,Low,low,none,Squarish pale bed left of red speck
+Training/Pothole/Pothole_1526.jpg,Testing/Pothole/Pothole_1526.jpg,pothole,Low,low,none,Wide rocky lens with dark upper lip
+Training/Pothole/Pothole_1527.jpg,Validation/Pothole/Pothole_1527.jpg,pothole,Low,low,none,Oblique oval with distinct left boundary
+Training/Pothole/Pothole_1528.jpg,Training/Pothole/Pothole_1528.jpg,pothole,Low,medium,none,Small elongated scuff along faded stripe
+Training/Pothole/Pothole_1529.jpg,Testing/Pothole/Pothole_1529.jpg,pothole,Low,low,none,Rounded coarse patch with curved upper edge
+Training/Pothole/Pothole_1532.jpg,Validation/Pothole/Pothole_1532.jpg,pothole,Low,low,none,Slanted quadrilateral with dark left rim
+Training/Pothole/Pothole_1533.jpg,Training/Pothole/Pothole_1533.jpg,pothole,Low,low,none,Low contrast triangular bed below stripe
+Training/Pothole/Pothole_1535.jpg,Testing/Pothole/Pothole_1535.jpg,pothole,Low,low,none,Long diagonal exposed strip with curved asphalt intrusion
+Training/Pothole/Pothole_1537.jpg,Validation/Pothole/Pothole_1537.jpg,pothole,Low,medium,none,Small trapezoid with diffuse lower end
+Training/Pothole/Pothole_1538.jpg,Training/Pothole/Pothole_1538.jpg,pothole,Low,low,none,Horizontal pale patch containing dark stones
+Training/Pothole/Pothole_1539.jpg,Testing/Pothole/Pothole_1539.jpg,pothole,Low,low,none,Wide shallow-looking patch with scattered white chips
+Training/Pothole/Pothole_1540.jpg,Validation/Pothole/Pothole_1540.jpg,pothole,High,high,P1,Rectangular pale bed with distinct dark left wall
+Training/Pothole/Pothole_1541.jpg,Testing/Pothole/Pothole_1541.jpg,pothole,Low,low,none,Two faint tan areas separated by gray surface
+Training/Pothole/Pothole_1542.jpg,Training/Pothole/Pothole_1542.jpg,pothole,Low,low,none,Long triangular scrape aligned with road stripe
+Training/Pothole/Pothole_1543.jpg,Testing/Pothole/Pothole_1543.jpg,pothole,Low,medium,none,Faint oval near right border
+Training/Pothole/Pothole_1544.jpg,Validation/Pothole/Pothole_1544.jpg,pothole,Low,low,none,Oblique rough bed with sparse dark grains
+Training/Pothole/Pothole_1545.jpg,Training/Pothole/Pothole_1545.jpg,pothole,Low,low,none,Long pale diagonal strip fading into dusty surface
+Training/Pothole/Pothole_1549.jpg,Testing/Pothole/Pothole_1549.jpg,pothole,Low,low,none,Broad exposed area with scattered large pale stones
+Training/Pothole/Pothole_1550.jpg,Validation/Pothole/Pothole_1550.jpg,pothole,Low,low,none,Rounded left edge around reddish bed with tapering tail
+Training/Pothole/Pothole_1552.jpg,Training/Pothole/Pothole_1552.jpg,pothole,Low,low,none,Wide irregular pinkish patch with white angular grains
+Training/Pothole/Pothole_1554.jpg,Testing/Pothole/Pothole_1554.jpg,pothole,Low,medium,none,Small reddish rectangular patch surrounded by gray
+Training/Pothole/Pothole_1556.jpg,Validation/Pothole/Pothole_1556.jpg,pothole,Low,medium,none,Hook-shaped brown wear with indistinct lower boundary
+Training/Pothole/Pothole_1558.jpg,Training/Pothole/Pothole_1558.jpg,pothole,Low,medium,none,Oval brown patch with thin extension toward upper right
+Training/Pothole/Pothole_1559.jpg,Testing/Pothole/Pothole_1559.jpg,pothole,Low,low,none,Long dusty strip with a blue fleck below
+Training/Pothole/Pothole_1560.jpg,Validation/Pothole/Pothole_1560.jpg,pothole,Low,low,none,Triangular tan patch widening toward lower right
+Training/Pothole/Pothole_1561.jpg,Training/Pothole/Pothole_1561.jpg,pothole,Low,medium,none,Narrow triangular worn area on left
+Training/Pothole/Pothole_1562.jpg,Testing/Pothole/Pothole_1562.jpg,pothole,Low,low,none,Broad pointed brown area with small scattered stones
+Training/Pothole/Pothole_1563.jpg,Validation/Pothole/Pothole_1563.jpg,pothole,Low,low,none,Irregular wide bed with gray asphalt intrusion below
+Training/Pothole/Pothole_1564.jpg,Validation/Pothole/Pothole_1564.jpg,pothole,Low,low,none,Tan patch with curved notch and yellow flecks
+Training/Pothole/Pothole_1565.jpg,Testing/Pothole/Pothole_1565.jpg,pothole,Low,medium,none,Wide lobed granular patch with diffuse margins
+Training/Pothole/Pothole_1567.jpg,Validation/Pothole/Pothole_1567.jpg,pothole,Low,low,none,Coarse exposed bed cropped at left with dark upper boundary
+Training/Pothole/Pothole_1568.jpg,Training/Pothole/Pothole_1568.jpg,pothole,Low,low,none,Upright rectangular pale patch with dark left outline
+Training/Pothole/Pothole_1569.jpg,Testing/Pothole/Pothole_1569.jpg,pothole,Low,low,none,Forked exposed area around central intact asphalt tongue
+Training/Pothole/Pothole_1570.jpg,Validation/Pothole/Pothole_1570.jpg,pothole,Low,low,none,Long narrow bed with pale upper strip and rough lower edge
+Training/Pothole/Pothole_1572.jpg,Training/Pothole/Pothole_1572.jpg,pothole,Low,medium,none,Rounded pale patch below bright yellow marking
+Training/Pothole/Pothole_1574.jpg,Testing/Pothole/Pothole_1574.jpg,pothole,Low,low,none,Two lobes of exposed aggregate joined at narrow neck
+Training/Pothole/Pothole_1576.jpg,Validation/Pothole/Pothole_1576.jpg,pothole,Low,low,none,Wide coarse bed with distinct dark upper rim and red fragment
+Training/Pothole/Pothole_1577.jpg,Training/Pothole/Pothole_1577.jpg,pothole,Low,low,none,Angular broad patch with intact gray notch at right
+Training/Pothole/Pothole_1578.jpg,Testing/Pothole/Pothole_1578.jpg,pothole,Low,medium,none,Small isolated oblique granular oval
+Training/Pothole/Pothole_1580.jpg,Validation/Pothole/Pothole_1580.jpg,pothole,Low,low,none,Large square pale rocky bed with dark upper-left boundary
+Training/Pothole/Pothole_1581.jpg,Training/Pothole/Pothole_1581.jpg,pothole,Low,low,none,Coarse pale area cropped on left below faint stripe
+Training/Pothole/Pothole_1582.jpg,Testing/Pothole/Pothole_1582.jpg,pothole,Low,medium,none,Small diffuse pink patch left of center
+Training/Pothole/Pothole_1585.jpg,Validation/Pothole/Pothole_1585.jpg,pothole,High,high,P1,Wide irregular bed with pronounced dark upper-left rim
+Training/Pothole/Pothole_1586.jpg,Validation/Pothole/Pothole_1586.jpg,pothole,Low,low,none,Broad tan patch with gray indentation at lower left
+Training/Pothole/Pothole_1588.jpg,Validation/Pothole/Pothole_1588.jpg,pothole,Low,medium,none,Vertical rounded brown patch with thin dark perimeter
+Training/Pothole/Pothole_1589.jpg,Training/Pothole/Pothole_1589.jpg,pothole,Low,low,none,Small pale patch crossed by green stem
+Training/Pothole/Pothole_1592.jpg,Testing/Pothole/Pothole_1592.jpg,pothole,Low,low,none,Large coarse rectangular bed with crumbling-looking perimeter
+Training/Pothole/Pothole_1593.jpg,Validation/Pothole/Pothole_1593.jpg,pothole,High,high,P1,Triangular bed with large pale stones and defined left rim
+Training/Pothole/Pothole_1594.jpg,Training/Pothole/Pothole_1594.jpg,pothole,Low,medium,none,Faint upright tan patch near center
+Training/Pothole/Pothole_1595.jpg,Testing/Pothole/Pothole_1595.jpg,pothole,Low,low,none,Horizontal rectangular exposed strip across lower half
+Training/Pothole/Pothole_1596.jpg,Validation/Pothole/Pothole_1596.jpg,pothole,Low,medium,none,Low broad brown strip with fine dark upper outline
+Training/Pothole/Pothole_1597.jpg,Training/Pothole/Pothole_1597.jpg,pothole,Low,low,none,Rounded rectangular bed with scattered dark pebbles
+Training/Pothole/Pothole_1598.jpg,Testing/Pothole/Pothole_1598.jpg,pothole,Low,low,none,Wide irregular aggregate patch with dark upper boundary
+Training/Pothole/Pothole_1599.jpg,Validation/Pothole/Pothole_1599.jpg,pothole,Low,low,none,Tan patch narrowing downward beside gray notch
+Training/Pothole/Pothole_1600.jpg,Training/Pothole/Pothole_1600.jpg,pothole,Low,low,none,Two adjacent tan patches separated by gray strip
+Training/Pothole/Pothole_1602.jpg,Testing/Pothole/Pothole_1602.jpg,pothole,Low,low,none,Two rounded brown areas divided by intact gray pavement
+Training/Pothole/Pothole_1603.jpg,Validation/Pothole/Pothole_1603.jpg,pothole,Low,low,none,Elongated upper patch with irregular pale extension below
+Training/Pothole/Pothole_1605.jpg,Training/Pothole/Pothole_1605.jpg,pothole,Low,medium,none,Square tan patch beside green strand
+Training/Pothole/Pothole_1606.jpg,Testing/Pothole/Pothole_1606.jpg,pothole,Low,medium,none,Faint diagonal exposed patch near upper right
+Training/Pothole/Pothole_1607.jpg,Testing/Pothole/Pothole_1607.jpg,pothole,Low,low,none,Small rectangular pale bed with diffuse lower edge
+Training/Pothole/Pothole_1608.jpg,Training/Pothole/Pothole_1608.jpg,pothole,Low,low,none,Broad worn area cropped at left under white specks
+Training/Pothole/Pothole_1609.jpg,Testing/Pothole/Pothole_1609.jpg,pothole,Low,low,none,Horizontal coarse patch with round brown spot on right
+Training/Pothole/Pothole_1610.jpg,Validation/Pothole/Pothole_1610.jpg,pothole,Low,medium,none,Rounded low contrast bed above dark shadow tips
+Training/Pothole/Pothole_1611.jpg,Training/Pothole/Pothole_1611.jpg,pothole,Low,medium,none,Small upright brown patch below faded yellow stripe
+Training/Pothole/Pothole_1612.jpg,Testing/Pothole/Pothole_1612.jpg,pothole,High,high,P1,Large pale bed with exposed angular stones and dark left rim
+Training/Pothole/Pothole_1613.jpg,Validation/Pothole/Pothole_1613.jpg,pothole,Low,low,none,Wide flat-looking brown strip with sharply outlined top
+Training/Pothole/Pothole_1615.jpg,Training/Pothole/Pothole_1615.jpg,pothole,Low,low,none,Irregular broad tan patch with fading left extension
+Training/Pothole/Pothole_1616.jpg,Testing/Pothole/Pothole_1616.jpg,pothole,Low,low,none,Small sharply bounded brown depression with dark upper rim
+Training/Pothole/Pothole_1617.jpg,Validation/Pothole/Pothole_1617.jpg,pothole,Low,low,none,Curved elongated patch with dark notch near lower center
+Training/Pothole/Pothole_1619.jpg,Training/Pothole/Pothole_1619.jpg,pothole,Low,medium,none,Narrow upright pale strip surrounded by smooth gray
+Training/Pothole/Pothole_1620.jpg,Testing/Pothole/Pothole_1620.jpg,pothole,Low,medium,none,Rounded angular pale patch above equipment shadow
+Training/Pothole/Pothole_1621.jpg,Validation/Pothole/Pothole_1621.jpg,pothole,Low,low,none,Horizontal lobed patch with gray central island and twig
+Training/Pothole/Pothole_1622.jpg,Training/Pothole/Pothole_1622.jpg,pothole,Low,low,none,Narrow diagonal brown patch with coarse grains
+Training/Pothole/Pothole_1624.jpg,Testing/Pothole/Pothole_1624.jpg,pothole,Low,low,none,Large rounded brown area with diffuse scuffed extension
+Training/Pothole/Pothole_1628.jpg,Testing/Pothole/Pothole_1628.jpg,pothole,Low,medium,none,Small triangular patch with dark upper edge and twig
+Training/Pothole/Pothole_1631.jpg,Training/Pothole/Pothole_1631.jpg,pothole,Low,low,none,Rounded pale worn patch beside broad dusty shoulder
+Training/Pothole/Pothole_1633.jpg,Training/Pothole/Pothole_1633.jpg,pothole,Low,medium,none,Small squarish tan patch with white specks
+Training/Pothole/Pothole_1634.jpg,Training/Pothole/Pothole_1634.jpg,pothole,Low,medium,none,Large diffuse pinkish rectangular worn surface
+Training/Pothole/Pothole_1635.jpg,Training/Pothole/Pothole_1635.jpg,pothole,Low,low,none,Broad irregular coarse patch enclosing gray islands
+Training/Pothole/Pothole_1637.jpg,Training/Pothole/Pothole_1637.jpg,pothole,Low,medium,none,Reddish rectangular patch with small twig at right
+Training/Pothole/Pothole_1638.jpg,Training/Pothole/Pothole_1638.jpg,pothole,Low,low,none,Long brown edge strip with orange flecks
+Training/Pothole/Pothole_1639.jpg,Training/Pothole/Pothole_1639.jpg,pothole,Low,medium,none,Vertical rectangular brown strip with ragged left edge
+Training/Pothole/Pothole_1640.jpg,Training/Pothole/Pothole_1640.jpg,pothole,Low,medium,none,Narrow upright brown bed with leaf on right
+Training/Pothole/Pothole_1641.jpg,Training/Pothole/Pothole_1641.jpg,pothole,Low,low,none,Long pale strip partly obscured by blue tree shadow
+Training/Pothole/Pothole_1642.jpg,Training/Pothole/Pothole_1642.jpg,pothole,Low,low,none,Pale elongated patch on brightly lit pavement
+Training/Pothole/Pothole_1643.jpg,Training/Pothole/Pothole_1643.jpg,pothole,Low,low,none,Broad cropped rough area above reddish streak
+Training/Pothole/Pothole_1646.jpg,Training/Pothole/Pothole_1646.jpg,pothole,Low,medium,none,Upright tan patch with narrow upper tip
+Training/Pothole/Pothole_1647.jpg,Training/Pothole/Pothole_1647.jpg,pothole,Low,low,none,Long broad exposed strip with large gray stones
+Training/Pothole/Pothole_1648.jpg,Training/Pothole/Pothole_1648.jpg,pothole,Low,medium,none,Faded rectangular patch with diffuse left boundary
+Training/Pothole/Pothole_1651.jpg,Training/Pothole/Pothole_1651.jpg,pothole,Low,low,none,Large low contrast granular area with scattered white stones
+Training/Pothole/Pothole_1652.jpg,Training/Pothole/Pothole_1652.jpg,pothole,Low,low,none,Broad cropped pale patch with curved right margin
+Training/Pothole/Pothole_1654.jpg,Training/Pothole/Pothole_1654.jpg,pothole,Low,medium,none,Horizontal brown patch with pointed right end
+Training/Pothole/Pothole_1655.jpg,Training/Pothole/Pothole_1655.jpg,pothole,Low,medium,none,Small curved patch with narrow downward tail
+Training/Pothole/Pothole_1656.jpg,Training/Pothole/Pothole_1656.jpg,pothole,Low,medium,none,Tiny vertical brown patch above circular pale stain
+Training/Pothole/Pothole_1657.jpg,Training/Pothole/Pothole_1657.jpg,pothole,Low,low,none,Triangular coarse patch with defined upper border
+Training/Pothole/Pothole_1658.jpg,Training/Pothole/Pothole_1658.jpg,pothole,Low,low,none,Blurred pale patch cropped on left with lower tail
+Training/Pothole/Pothole_1660.jpg,Training/Pothole/Pothole_1660.jpg,pothole,High,high,P1,Small rocky cavity with strongly dark left rim below another patch
+Training/Pothole/Pothole_1661.jpg,Training/Pothole/Pothole_1661.jpg,pothole,High,high,P3,Two separate vertically aligned granular depressions
+Training/Pothole/Pothole_1662.jpg,Training/Pothole/Pothole_1662.jpg,pothole,Low,medium,none,Triangular patch pointing upward with dark right edge
+Training/Pothole/Pothole_1663.jpg,Training/Pothole/Pothole_1663.jpg,pothole,Low,low,none,Coarse bed cropped at bottom right below pebble
+Training/Pothole/Pothole_1664.jpg,Training/Pothole/Pothole_1664.jpg,pothole,Low,medium,none,Small oval tan patch above red streak
+Training/Pothole/Pothole_1665.jpg,Training/Pothole/Pothole_1665.jpg,pothole,Low,low,none,Three small aligned worn areas with weak rim definition
+Training/Pothole/Pothole_1667.jpg,Training/Pothole/Pothole_1667.jpg,pothole,Low,medium,none,Pink oval with fine dark outline on dusty surface
+Training/Pothole/Pothole_1669.jpg,Training/Pothole/Pothole_1669.jpg,pothole,Low,medium,none,Thin horizontal patch under faint shadow
+Training/Pothole/Pothole_1671.jpg,Training/Pothole/Pothole_1671.jpg,pothole,Low,low,none,Two adjacent pink lobes with diffuse margins
+Training/Pothole/Pothole_1672.jpg,Training/Pothole/Pothole_1672.jpg,pothole,Low,low,none,Large rectangular patch crossed by dark diagonal shadow
+Training/Pothole/Pothole_1674.jpg,Training/Pothole/Pothole_1674.jpg,pothole,Low,low,none,Upright tan patch with gray intrusion on left
+Training/Pothole/Pothole_1675.jpg,Testing/Pothole/Pothole_1675.jpg,pothole,Low,low,none,Long narrow granular bed beside faint brown mark
+Training/Pothole/Pothole_1676.jpg,Validation/Pothole/Pothole_1676.jpg,pothole,Low,low,none,Rounded coarse patch partly obscured by tree shadow
+Training/Pothole/Pothole_1677.jpg,Training/Pothole/Pothole_1677.jpg,pothole,Low,medium,none,Small angular granular patch between linear shadows
+Training/Pothole/Pothole_1679.jpg,Testing/Pothole/Pothole_1679.jpg,pothole,Low,low,none,Broad cropped rough strip left of yellow line
+Training/Pothole/Pothole_1680.jpg,Validation/Pothole/Pothole_1680.jpg,pothole,Low,low,none,Large coarse patch with gray notch and leaf below
+Training/Pothole/Pothole_1681.jpg,Training/Pothole/Pothole_1681.jpg,pothole,Low,low,none,Narrow irregular exposed strip with two wider lobes
+Training/Pothole/Pothole_1682.jpg,Testing/Pothole/Pothole_1682.jpg,pothole,Low,low,none,Broad pale bed with irregular upper indentation
+Training/Pothole/Pothole_1683.jpg,Validation/Pothole/Pothole_1683.jpg,pothole,Low,low,none,Two separated granular patches beside linear shadow
+Training/Pothole/Pothole_1684.jpg,Training/Pothole/Pothole_1684.jpg,pothole,Low,low,none,Broad coarse strip with scattered black grains left of stripe
+Training/Pothole/Pothole_1685.jpg,Testing/Pothole/Pothole_1685.jpg,pothole,Low,medium,none,Small angular brown patch with faint perimeter
+Training/Pothole/Pothole_1686.jpg,Validation/Pothole/Pothole_1686.jpg,pothole,Low,low,none,Wide pale granular strip with ragged right boundary
+Training/Pothole/Pothole_1687.jpg,Training/Pothole/Pothole_1687.jpg,pothole,Low,low,none,Upright brown rectangular patch below rough upper area
+Training/Pothole/Pothole_1688.jpg,Testing/Pothole/Pothole_1688.jpg,pothole,Low,medium,none,Small cropped tan patch near top beside shadow
+Training/Pothole/Pothole_1689.jpg,Validation/Pothole/Pothole_1689.jpg,pothole,High,high,P3,Two separated rocky cavities with cracked pavement between
+Training/Pothole/Pothole_1691.jpg,Validation/Pothole/Pothole_1691.jpg,pothole,Low,low,none,Long brown strip with narrow central waist and transverse cracks
+Training/Pothole/Pothole_1693.jpg,Testing/Pothole/Pothole_1693.jpg,pothole,Low,low,none,Elongated exposed rocky strip beside extensive surface cracks
+Training/Pothole/Pothole_1694.jpg,Validation/Pothole/Pothole_1694.jpg,pothole,Low,low,none,Curving narrow exposed strip with surrounding fine crack network
+Training/Pothole/Pothole_1698.jpg,Training/Pothole/Pothole_1698.jpg,pothole,High,high,P3,Two distinct exposed beds amid cracked pavement near yellow stripe
+Training/Pothole/Pothole_1699.jpg,Testing/Pothole/Pothole_1699.jpg,pothole,Low,medium,none,Small oblique granular patch left of yellow marking
+Training/Pothole/Pothole_1700.jpg,Validation/Pothole/Pothole_1700.jpg,pothole,Low,low,none,Narrow pointed patch with pale leaf below
+Training/Pothole/Pothole_1701.jpg,Training/Pothole/Pothole_1701.jpg,pothole,Low,low,none,Long coarse brown strip beside bright yellow line
+Training/Pothole/Pothole_1702.jpg,Testing/Pothole/Pothole_1702.jpg,pothole,Low,medium,none,Small isolated patch below faint worn area beside stripe
+Training/Pothole/Pothole_1704.jpg,Validation/Pothole/Pothole_1704.jpg,pothole,Low,low,none,Long narrow brown bed with jagged left edge
+Training/Pothole/Pothole_1705.jpg,Training/Pothole/Pothole_1705.jpg,pothole,Low,low,none,Broad coarse bed tapering downward beside stripe
+Training/Pothole/Pothole_1706.jpg,Testing/Pothole/Pothole_1706.jpg,pothole,Low,low,none,Upright pointed granular patch between faint yellow marks
+Training/Pothole/Pothole_1708.jpg,Validation/Pothole/Pothole_1708.jpg,pothole,Low,low,none,Two diffuse pale areas within dusty surface and fine cracks
+Training/Pothole/Pothole_1710.jpg,Training/Pothole/Pothole_1710.jpg,pothole,Low,low,none,Rounded coarse patch beside narrow pale vertical strip
+Training/Pothole/Pothole_1711.jpg,Training/Pothole/Pothole_1711.jpg,pothole,Low,low,none,Narrow curved brown patch left of yellow stripe
+Training/Pothole/Pothole_1712.jpg,Training/Pothole/Pothole_1712.jpg,pothole,Low,medium,none,Small crescent-shaped exposed patch beside faded stripe
+Training/Pothole/Pothole_1713.jpg,Training/Pothole/Pothole_1713.jpg,pothole,Low,low,none,Elongated granular bed with transverse cracks to right
+Training/Pothole/Pothole_1714.jpg,Training/Pothole/Pothole_1714.jpg,pothole,Low,low,none,Rounded rocky area surrounded by scattered loose-looking grit
+Training/Pothole/Pothole_1715.jpg,Training/Pothole/Pothole_1715.jpg,pothole,Low,low,none,Irregular small patch with dark upper notch
+Training/Pothole/Pothole_1716.jpg,Training/Pothole/Pothole_1716.jpg,pothole,Low,medium,none,Narrow vertical patch with diffuse lower extension
+Training/Pothole/Pothole_1717.jpg,Training/Pothole/Pothole_1717.jpg,pothole,Low,medium,none,Faint pale oval scuff beside dark vertical strip
+Training/Pothole/Pothole_1720.jpg,Training/Pothole/Pothole_1720.jpg,pothole,Low,low,none,Broad oval exposed bed with scattered pale chips and thin cracks
+Training/Pothole/Pothole_1721.jpg,Training/Pothole/Pothole_1721.jpg,pothole,High,high,P3,Two distinct coarse cavities separated by intact gray band
+Training/Pothole/Pothole_1722.jpg,Training/Pothole/Pothole_1722.jpg,pothole,Low,low,none,Long oblique granular patch beside narrow worn vertical strip
+Training/Pothole/Pothole_1723.jpg,Training/Pothole/Pothole_1723.jpg,pothole,Low,medium,none,Small horizontal oval with dark upper boundary
