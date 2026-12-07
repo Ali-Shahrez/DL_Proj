@@ -4,12 +4,7 @@ Dataset/
 *.jpeg
 *.png
 
-# Model weights and checkpoints
-*.pth
-*.pt
-*.h5
-*.keras
-checkpoints/
+
 
 # Python and Colab
 __pycache__/
