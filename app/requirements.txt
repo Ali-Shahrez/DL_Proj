@@ -1,0 +1,9 @@
+# Python 3.9 - 3.12. Install the CPU build of PyTorch first (Windows):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+# then:
+#   pip install -r requirements.txt
+customtkinter>=5.2
+pillow
+numpy
+torch
+torchvision
